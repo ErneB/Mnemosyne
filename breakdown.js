@@ -101,13 +101,45 @@
     ]) noun(...line.split("|"));
 
     const verbs = new Set("βούλομαι εἰμί ἔχω λέγω γράφω ἀκούω βλέπω γινώσκω μανθάνω διδάσκω ποιέω λαμβάνω δίδωμι ἔρχομαι πορεύομαι τρέχω φέρω ἐσθίω πίνω καθεύδω ζητέω".split(" ").map(key));
+    // Exact forms keep accent distinctions. Normalize grave to acute for running text.
+    const exact = s => s.normalize("NFC").toLowerCase().normalize("NFD")
+        .replace(/\u0300/g, "\u0301").normalize("NFC");
+    const lookup = new Map();
+    const picker = document.createElement("select");
+    picker.setAttribute("aria-label", "Declension table");
+    const credit = document.createElement("p");
+    credit.innerHTML = 'Case forms adapted from <a href="https://kaikki.org/dictionary/Ancient%20Greek/index.html" target="_blank" rel="noopener">Kaikki</a> · <a target="_blank" rel="noopener"></a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>';
+    byId("caseList").before(picker);
+    byId("caseList").after(credit);
+    let selected;
+    fetch("cases.json?v=1").then(response => {
+        if (!response.ok) throw new Error("Case data unavailable");
+        return response.json();
+    }).then(data => {
+        for (const [lemma, {gloss, tables}] of Object.entries(data.entries)) {
+            const group = Object.entries(tables).map(([number, words]) =>
+                ({lemma, meaning:gloss, number, words}));
+            for (const entry of group) {
+                entry.group = group;
+                for (const form of new Set(entry.words.map(exact))) {
+                    if (!lookup.has(form)) lookup.set(form, []);
+                    lookup.get(form).push(entry);
+                }
+            }
+        }
+        if (dialog.open && selected) select(selected);
+    }).catch(error => console.warn("Using built-in case data", error));
+
     function select(button) {
         for (const item of strip.querySelectorAll("button")) {
             item.setAttribute("aria-pressed", String(item === button));
         }
         const word = button.textContent;
         const k = /^(ἥ|ὅ|οἵ|αἵ|ὧ|ὅς|ἣ|ὃ)$/u.test(word) ? word : key(word);
-        const entries = forms.get(k) || [];
+        selected = button;
+        const entries = lookup.get(exact(word)) || forms.get(k) || [];
+        picker.hidden = credit.hidden = true;
+        picker.replaceChildren();
         const list = byId("caseList");
         list.replaceChildren();
         byId("activeWord").textContent = word;
@@ -123,32 +155,51 @@
                 : "This form hasn’t been added to the grammar dictionary yet.";
             return;
         }
+        const choices = [...new Set(entries.flatMap(e => e.group || [e]))];
         const matches = new Set();
-        cases.forEach(([name, hint], i) => {
-            const row = document.createElement("details");
-            const summary = document.createElement("summary");
-            summary.textContent = name;
-            const variants = [...new Set(entries.map(e => e.words[i]))];
-            if (variants.length) {
-                const label = document.createElement("span");
-                label.lang = "grc";
-                label.textContent = variants.join(" / ");
-                summary.append(label);
-            }
-            if (variants.some(v => key(v) === k)) {
-                row.className = "match";
-                for (const entry of entries) {
-                    if (key(entry.words[i]) === k) matches.add(name + " " + entry.number);
-                }
-            }
-            const explanation = document.createElement("p");
-            explanation.textContent = hint;
-            row.append(summary, explanation);
-            list.append(row);
-        });
+        const matchesWord = (entry, form) => entry.group
+            ? exact(form) === exact(word) : key(form) === k;
+        for (const e of entries) {
+            e.words.forEach((form, i) => {
+                if (matchesWord(e, form)) matches.add(cases[i][0] + " " + e.number);
+            });
+        }
         byId("wordParse").textContent = matches.size
             ? "Form matches " + [...matches].join(" or ")
             : other.has(k) ? "This word does not take a case." : "Case reference";
+        if (!entries.length) return;
+        for (const [i,e] of choices.entries()) {
+            const name = e.lemma || e.meaning;
+            picker.add(new Option(name + " · " + e.number, i));
+        }
+        picker.hidden = choices.length < 2;
+        picker.selectedIndex = choices.indexOf(entries[0]);
+        function render() {
+            const entry = choices[picker.selectedIndex];
+            list.replaceChildren();
+            credit.hidden = !entry.lemma;
+            if (entry.lemma) {
+                const link = credit.querySelectorAll("a")[1];
+                link.href = "https://en.wiktionary.org/wiki/" + encodeURIComponent(entry.lemma) + "#Ancient_Greek";
+                link.textContent = "Wiktionary contributors";
+            }
+            cases.forEach(([name,hint], i) => {
+                const row = document.createElement("details");
+                const summary = document.createElement("summary");
+                const label = document.createElement("span");
+                const explanation = document.createElement("p");
+                summary.textContent = name;
+                label.lang = "grc";
+                label.textContent = entry.words[i];
+                summary.append(label);
+                if (matchesWord(entry, entry.words[i])) row.className = "match";
+                explanation.textContent = hint;
+                row.append(summary, explanation);
+                list.append(row);
+            });
+        }
+        picker.onchange = render;
+        render();
     }
 
     function showBreakdown(index, card) {
