@@ -1,0 +1,35 @@
+.passageMode .studyButtons { display:grid; grid-template-columns:1fr 1fr; gap:10px }
+#breakdownOpen { color:#1d4ed8; background:#eaf1ff; border:1px solid #bed2fa; padding:8px }
+body:has(#breakdown[open]) { overflow:hidden }
+#breakdown {
+    width:min(620px, 94vw); max-width:none; max-height:90dvh; padding:0;
+    border:0; border-radius:var(--radius); color:var(--text);
+    background:var(--surface); box-shadow:0 20px 80px #0f172a33;
+}
+#breakdown::backdrop { background:#0f172a88; backdrop-filter:blur(3px) }
+#breakdown header {
+    display:flex; align-items:center; justify-content:space-between;
+    padding:8px 12px 8px 20px; border-bottom:1px solid var(--border);
+    position:sticky; top:0; background:var(--surface); z-index:1;
+}
+#breakdown h2 { margin:0; font-size:18px }
+#breakdown button {
+    border:0; border-radius:10px; background:var(--background);
+    min-height:44px; min-width:44px; color:inherit; font-size:22px;
+}
+#breakdown .analysisBody { padding:16px clamp(12px, 3vw, 24px) 22px; text-align:center }
+#breakdown [lang=grc] { font-family:Georgia, "Times New Roman", serif }
+#wordStrip { display:flex; justify-content:center; flex-wrap:wrap; gap:5px; align-items:center }
+#wordStrip button { font-family:inherit; padding:4px 9px; overflow-wrap:anywhere; max-width:100% }
+#wordStrip button[aria-pressed=true] { background:var(--blue); color:white }
+#breakdown p { margin:6px 0; line-height:1.45; color:#475569; font-size:15px }
+#breakdown #sentenceMeaning { margin:12px 0 16px }
+#breakdown section { padding:16px 6px; background:var(--background); border-radius:14px }
+#breakdown h3 { margin:0; font-weight:500; font-size:clamp(28px, 6vw, 38px); overflow-wrap:anywhere }
+#breakdown #wordParse { color:#1d4ed8; font-weight:600 }
+#caseList { margin-top:12px; text-align:left }
+#caseList details { border-bottom:1px solid var(--border) }
+#caseList summary { cursor:pointer; padding:13px 8px; font-size:15px; font-weight:600 }
+#caseList summary span { float:right; font-size:18px; font-weight:400 }
+#caseList .match { background:#eff6ff; border-radius:10px; color:#1d4ed8 }
+#caseList p { padding:0 8px 12px; margin:0; font-size:14px }
