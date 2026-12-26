@@ -404,6 +404,24 @@
         ["αἰτεῖν", ["αἰτέω · to ask / request", "Present active infinitive · no case"]],
         ["δέχεσθαι", ["δέχομαι · to receive / accept", "Present middle infinitive · no case"]]
     ]);
+    // Explicit forms from the reading deck. Endings alone can be ambiguous.
+    const passageInfinitives = new Set((
+        "αἴρειν φέρειν ἐκφέρειν βαδίζειν ἐπαίρειν καθεύδειν πονεῖν σπεύδειν θεωρεῖν ἰέναι πείθειν ἐπανιέναι καταβάλλειν ὁρᾶν γιγνώσκειν λέγειν " +
+        "ἀκούειν πέμπειν ἐσθίειν βοηθεῖν σῴζειν μένειν ἀποφεύγειν πλεῖν παρασκευάζειν εἰσβαίνειν εἰσιέναι ἕπεσθαι ποιεῖν θερμαίνειν ἅψεσθαι " +
+        "τιμᾶν ζητεῖν ἄγειν ἐργάζεσθαι θεᾶσθαι πορεύεσθαι εἶναι παύεσθαι καθίζεσθαι προχωρεῖν ὠνεῖσθαι ἀναβαίνειν καταβαίνειν παρέχειν " +
+        "κωμάζειν αἰτεῖν δέχεσθαι ὠφελεῖν κομίζειν εὔχεσθαι ἰᾶσθαι μάχεσθαι παρασχεῖν παρασκευάζεσθαι καταλιπεῖν χαίρειν ἀφικέσθαι " +
+        "ἀπορεῖν πλεύσεσθαι ῥίπτειν μαθεῖν καταστρέψασθαι πράττειν ἀμύνειν ἀποφεύξεσθαι προσβαλεῖν νικήσειν χρῆσθαι λαβεῖν φυλάττειν " +
+        "ἰδεῖν ἀγγέλλειν ἀντέχειν εἴκειν ἀποφυγεῖν συμβαλεῖν ἀποπλεῖν κλύειν ἐκφυγεῖν θνῄσκειν εἰσβιάζεσθαι καθαιρεῖν γίγνεσθαι ἐρέσσειν " +
+        "πήγνυσθαι ἀροῦν παρεῖναι ποιῆσαι λῦσαι πρᾶξαι ἀποπέμψαι νικῆσαι ἀναγκάσαι διαφθεῖραι ἐξεῖναι περιθεῖναι"
+    ).split(" "));
+
+    function caseNote(text = "") {
+        const line = byId("caseNote");
+        if (!line || dialog.dataset.mode !== "passage") return;
+        line.textContent = text ? "No case · " + text : "";
+        line.hidden = !text;
+    }
+
     const lookup = new Map();
     const picker = document.createElement("select");
     picker.setAttribute("aria-label", "Declension table");
@@ -452,16 +470,44 @@
         list.replaceChildren();
         byId("activeWord").textContent = button.textContent;
         translateWord(word);
+        caseNote();
         const note = notes.get(exact(word));
         if (note) {
             byId("wordMeaning").textContent = dialog.dataset.mode === "passage" && note[0].includes(" · ")
                 ? "Dictionary form · " + note[0].split(" · ")[0] : note[0];
             byId("wordParse").textContent = note[1];
+            if (dialog.dataset.mode === "passage") {
+                byId("wordParse").textContent = note[1].split(" · no case")[0];
+                if (exact(word) === "βοηθεῖν") {
+                    caseNote("An infinitive names an action. With βοηθέω, the person helped takes the dative. In βοηθεῖν ἡμῖν (“to help us”), ἡμῖν is dative plural.");
+                } else if (exact(word) === "εὔχου") {
+                    caseNote("This is a command to one person. Myrrhine tells her husband to pray. The gods he addresses, τοῖς θεοῖς, are in the dative plural.");
+                } else if (/infinitive/i.test(note[1])) {
+                    caseNote("An infinitive names an action and does not change for case.");
+                } else if (/imperative/i.test(note[1])) {
+                    caseNote("An imperative gives a command. Its ending marks person and number.");
+                } else if (/indicative/i.test(note[1])) {
+                    caseNote("This verb form marks person and number instead of case.");
+                } else if (/preposition/i.test(note[1])) {
+                    caseNote("A preposition can govern the case of its object while keeping its own form.");
+                } else if (/adverb|particle|conjunction|interjection/i.test(note[1])) {
+                    caseNote("This word is indeclinable. Its ending does not change for case.");
+                }
+            }
             return;
         }
         // Preserve case analyses for ambiguous forms such as μάχῃ.
         const verb = verbForms.get(exact(word));
-        if (verb && !entries.length) return renderVerb(verb, list);
+        if (verb && !entries.length) {
+            caseNote("This verb form marks person and number instead of case.");
+            return renderVerb(verb, list);
+        }
+        if (dialog.dataset.mode === "passage" && !entries.length && passageInfinitives.has(exact(word))) {
+            byId("wordMeaning").textContent = "";
+            byId("wordParse").textContent = "Infinitive";
+            caseNote("An infinitive names an action and does not change for case.");
+            return;
+        }
         byId("wordMeaning").textContent = entries.length
             ? [...new Set(entries.map(e => caseMeaning(e, word)))].join(" / ")
             : other.get(k) || (window.passageGlosses?.has(exact(word)) ? "" : "No analysis available for this form yet.");
