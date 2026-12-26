@@ -1,5 +1,3 @@
-.passageMode .studyButtons { display:grid; grid-template-columns:1fr 1fr; gap:10px }
-#breakdownOpen { color:#1d4ed8; background:#eaf1ff; border:1px solid #bed2fa; padding:8px }
 body:has(#breakdown[open]) { overflow:hidden }
 #breakdown {
     width:min(620px, 94vw); max-width:none; max-height:90dvh; padding:0;
