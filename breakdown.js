@@ -2,7 +2,6 @@
 (() => {
     const byId = id => document.getElementById(id);
     const dialog = byId("breakdown");
-    const open = byId("breakdownOpen");
     const strip = byId("wordStrip");
     const cases = [
         ["Nominative", "Usually the subject, or a description of the subject after ‘to be’."],
@@ -116,7 +115,6 @@
             : other.has(k) ? "This word does not take a case." : "Case reference";
     }
 
-    open.onclick = () => showBreakdown();
     function showBreakdown(index) {
         const sentence = currentPassage?.sentences[currentSentenceIndex];
         if (!sentence) return;
@@ -134,7 +132,7 @@
         }
         byId("sentenceMeaning").textContent = sentence.english;
         const buttons = [...strip.querySelectorAll("button")];
-        const first = buttons[index] || buttons.find(b => forms.has(key(b.textContent)) && b.textContent.length > 3) || buttons[0];
+        const first = buttons[index];
         if (!first) return;
         select(first);
         dialog.showModal();
@@ -159,7 +157,4 @@
             target.append(word);
         }
     };
-    const sync = () => { open.disabled = !currentPassage; };
-    new MutationObserver(sync).observe(byId("sentenceCounter"), {childList:true});
-    sync();
 })();
