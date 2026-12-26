@@ -106,6 +106,12 @@
     // Present indicative, singular then plural. Slash separates variants.
     const verbForms = new Map();
     for (const [lemma, gloss, line] of [
+        ["ἐκβαίνω","I step out","ἐκβαίνω ἐκβαίνεις ἐκβαίνει ἐκβαίνομεν ἐκβαίνετε ἐκβαίνουσι(ν)"],
+        ["ἐλαύνω","I drive","ἐλαύνω ἐλαύνεις ἐλαύνει ἐλαύνομεν ἐλαύνετε ἐλαύνουσι(ν)"],
+        ["σπεύδω","I hurry","σπεύδω σπεύδεις σπεύδει σπεύδομεν σπεύδετε σπεύδουσι(ν)"],
+        ["πάρειμι","I am present","πάρειμι πάρει πάρεστι(ν) πάρεσμεν πάρεστε πάρεισι(ν)"],
+        ["φημί","I say","φημί φῄς φησί(ν) φαμέν φατέ φασί(ν)"],
+        ["δοκέω","I seem / think","δοκῶ δοκεῖς δοκεῖ δοκοῦμεν δοκεῖτε δοκοῦσι(ν)"],
         ["βούλομαι","I want / I wish","βούλομαι βούλει/βούλῃ βούλεται βουλόμεθα βούλεσθε βούλονται"],
         ["εἰμί","I am","εἰμί εἶ ἐστί(ν) ἐσμέν ἐστέ εἰσί(ν)"],
         ["ἔχω","I have","ἔχω ἔχεις ἔχει ἔχομεν ἔχετε ἔχουσι(ν)"],
@@ -378,6 +384,7 @@
         });
     }
 
+    const notes = new Map();
     const lookup = new Map();
     const picker = document.createElement("select");
     picker.setAttribute("aria-label", "Declension table");
@@ -386,16 +393,18 @@
     byId("caseList").before(picker);
     byId("caseList").after(credit);
     let selected;
-    fetch("cases.json?v=1").then(response => {
+    fetch("cases.json?v=deck2").then(response => {
         if (!response.ok) throw new Error("Case data unavailable");
         return response.json();
     }).then(data => {
-        for (const [lemma, {gloss, tables}] of Object.entries(data.entries)) {
+        for (const [word, note] of Object.entries(data.notes || {})) notes.set(exact(word), note);
+        for (const [lemma, {gloss, tables, manual}] of Object.entries(data.entries)) {
             const group = Object.entries(tables).map(([number, words]) =>
-                ({lemma, meaning:gloss, number, words}));
+                ({lemma, manual, meaning:gloss, number, words}));
             for (const entry of group) {
                 entry.group = group;
                 for (const form of new Set(entry.words.map(exact))) {
+                    if (form === "–") continue;
                     if (!lookup.has(form)) lookup.set(form, []);
                     lookup.get(form).push(entry);
                 }
@@ -408,7 +417,7 @@
         for (const item of strip.querySelectorAll("button")) {
             item.setAttribute("aria-pressed", String(item === button));
         }
-        const word = button.textContent;
+        const word = button.textContent.replace(/\(ν\)$/u, "");
         const k = /^(ἥ|ὅ|οἵ|αἵ|ὧ|ὅς|ἣ|ὃ)$/u.test(word) ? word : key(word);
         selected = button;
         previewing = false;
@@ -417,7 +426,13 @@
         picker.replaceChildren();
         const list = byId("caseList");
         list.replaceChildren();
-        byId("activeWord").textContent = word;
+        byId("activeWord").textContent = button.textContent;
+        const note = notes.get(exact(word));
+        if (note) {
+            byId("wordMeaning").textContent = note[0];
+            byId("wordParse").textContent = note[1];
+            return;
+        }
         // Preserve case analyses for ambiguous forms such as μάχῃ.
         const verb = verbForms.get(exact(word));
         if (verb && !entries.length) return renderVerb(verb, list);
@@ -455,17 +470,19 @@
         function render(switchingTable = false) {
             const entry = choices[picker.selectedIndex];
             list.replaceChildren();
-            credit.hidden = !entry.lemma;
+            credit.hidden = !entry.lemma || !!entry.manual;
             if (entry.lemma) {
                 const link = credit.querySelectorAll("a")[1];
                 link.href = "https://en.wiktionary.org/wiki/" + encodeURIComponent(entry.lemma) + "#Ancient_Greek";
                 link.textContent = "Wiktionary contributors";
             }
             cases.forEach(([name,hint], i) => {
+                if (entry.words[i] === "–") return;
                 const row = document.createElement("details");
                 const summary = document.createElement("summary");
                 const label = document.createElement("span");
                 const explanation = document.createElement("p");
+                row.dataset.caseIndex = String(i);
                 summary.textContent = name;
                 label.lang = "grc";
                 label.textContent = entry.words[i];
@@ -480,8 +497,10 @@
                 list.append(row);
             });
             if (switchingTable) {
-                const i = Math.max(0, selectedCase);
-                preview(list.children[i], entry.words[i], entry.meaning, cases[i][0] + " " + entry.number);
+                const row = [...list.children].find(r => Number(r.dataset.caseIndex) === selectedCase) || list.children[0];
+                if (!row) return;
+                const i = Number(row.dataset.caseIndex);
+                preview(row, entry.words[i], entry.meaning, cases[i][0] + " " + entry.number);
             }
         }
         picker.onchange = () => render(true);
@@ -493,7 +512,7 @@
         if (!sentence) return;
         dialog.dataset.mode = card ? "vocabulary" : "passage";
         strip.replaceChildren();
-        const tokens = sentence.greek.match(/[\p{L}\p{M}]+|[^\p{L}\p{M}\s]+/gu) || [];
+        const tokens = sentence.greek.match(/[\p{L}\p{M}]+(?:\(ν\))?|[^\p{L}\p{M}\s]+/gu) || [];
         for (const token of tokens) {
             if (!/\p{L}/u.test(token)) {
                 strip.append(document.createTextNode(token));
@@ -517,7 +536,7 @@
     window.renderGreekWords = (target, greek, card) => {
         target.replaceChildren();
         let index = 0;
-        for (const token of greek.match(/[\p{L}\p{M}]+|[^\p{L}\p{M}]+/gu) || []) {
+        for (const token of greek.match(/[\p{L}\p{M}]+(?:\(ν\))?|[^\p{L}\p{M}]+/gu) || []) {
             if (!/\p{L}/u.test(token)) {
                 target.append(token);
                 continue;
