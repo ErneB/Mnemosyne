@@ -22,8 +22,10 @@
     
 <link rel="stylesheet" href="styles.css">
 
-<script src="vocabulary.js" defer></script>
 
+<link rel="stylesheet" href="breakdown.css?v=vocab1">
+<script src="breakdown.js?v=vocab1" defer></script>
+<script src="vocabulary.js?v=vocab1" defer></script>
 </head>
 
 <body>
@@ -174,13 +176,8 @@
         &#10094;
     </div>
 
-    <!-- CENTER: Reveal translation -->
-    <div
-        id="flashcardText"
-        onclick="flipCard()"
-    >
-        Loading...
-    </div>
+    <!-- Greek words open their own analysis. -->
+    <div id="flashcardText">Loading...</div>
 
     <!-- RIGHT: Next vocabulary word -->
     <div
@@ -269,5 +266,21 @@
 
     </main>
 
+<dialog id="breakdown" aria-labelledby="breakdownTitle">
+        <header>
+            <h2 id="breakdownTitle">Word breakdown</h2>
+            <form method="dialog"><button aria-label="Close breakdown" autofocus>×</button></form>
+        </header>
+        <div class="analysisBody">
+            <div id="wordStrip" lang="grc" aria-label="Select a Greek word"></div>
+            <p id="sentenceMeaning"></p>
+            <section aria-live="polite">
+                <h3 id="activeWord" lang="grc"></h3>
+                <p id="wordMeaning"></p>
+                <p id="wordParse"></p>
+            </section>
+            <div id="caseList"></div>
+        </div>
+    </dialog>
 </body>
 </html>
