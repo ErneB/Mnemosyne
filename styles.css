@@ -14,19 +14,20 @@
    ========================================== */
 
 :root {
-    --background: #f8fafc;
-    --surface: #ffffff;
-    --text: #0f172a;
-    --muted: #64748b;
-    --border: #e2e8f0;
+    --background: #090909;
+    --surface: #151514;
+    --text: #f8f3e7;
+    --muted: #beb8aa;
+    --border: #3d382d;
 
-    --blue: #2563eb;
-    --green: #16a34a;
-    --red: #dc2626;
-    --purple: #7c3aed;
+    color-scheme: dark;
+    --gold: #e8c36e;
+    --gold-soft: #292317;
+    --gold-line: #806839;
+    --ink: #110f09;
 
     --radius: 18px;
-    --shadow: 0 8px 30px rgba(15, 23, 42, 0.05);
+    --shadow: 0 8px 30px rgba(0, 0, 0, 0.28);
 }
 
 
@@ -83,7 +84,7 @@ button:focus-visible,
 select:focus-visible,
 .cardEdge:focus-visible,
 #flashcardText:focus-visible {
-    outline: 3px solid #93c5fd;
+    outline: 3px solid var(--gold);
     outline-offset: 3px;
 }
 
@@ -101,7 +102,7 @@ select:focus-visible,
 .eyebrow {
     margin: 0 0 5px;
 
-    color: var(--blue);
+    color: var(--gold);
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 2px;
@@ -109,6 +110,7 @@ select:focus-visible,
 }
 
 h1 {
+    color: var(--gold);
     margin: 0;
 
     font-size: clamp(32px, 6vw, 42px);
@@ -140,10 +142,10 @@ h1 {
     width: 112px;
     padding: 9px 7px;
 
-    color: var(--blue);
-    background: #eff6ff;
+    color: var(--gold);
+    background: var(--gold-soft);
 
-    border: 1px solid #bfdbfe;
+    border: 1px solid var(--gold-line);
     border-radius: 10px;
 
     font-size: 12px;
@@ -187,7 +189,7 @@ h1 {
     display: block;
     margin-bottom: 6px;
 
-    color: #475569;
+    color: var(--muted);
     font-size: 13px;
     font-weight: 700;
 }
@@ -199,10 +201,10 @@ h1 {
     min-width: 0;
     padding: 11px 9px;
 
-    color: #1d4ed8;
-    background: #eff6ff;
+    color: var(--gold);
+    background: var(--gold-soft);
 
-    border: 1px solid #bfdbfe;
+    border: 1px solid var(--gold-line);
     border-radius: 12px;
 
     font-size: 15px;
@@ -268,7 +270,7 @@ h1 {
     position: absolute;
     inset: 0;
 
-    background: var(--blue);
+    background: #ada99e;
     border-radius: 30px;
 
     pointer-events: none;
@@ -285,14 +287,14 @@ h1 {
     width: 22px;
     height: 22px;
 
-    background: white;
+    background: var(--ink);
     border-radius: 50%;
 
     transition: transform 0.2s;
 }
 
 .switch input:checked + .switchSlider {
-    background: var(--green);
+    background: var(--gold);
 }
 
 .switch input:checked + .switchSlider::before {
@@ -308,10 +310,10 @@ h1 {
     width: auto;
     padding: 10px 14px;
 
-    color: #6d28d9;
-    background: #f5f3ff;
+    color: var(--gold);
+    background: var(--gold-soft);
 
-    border: 1px solid #ddd6fe;
+    border: 1px solid var(--gold-line);
     border-radius: 11px;
 
     font-size: 14px;
@@ -359,7 +361,7 @@ h1 {
     overflow: hidden;
 
     background: var(--surface);
-    border: 1px solid #cbd5e1;
+    border: 1px solid var(--gold-line);
     border-radius: 22px;
     box-shadow: var(--shadow);
 }
@@ -505,7 +507,7 @@ h1 {
     height: 100%;
     padding: 0;
 
-    color: #94a3b8;
+    color: #b6a77f;
     background: transparent;
     border: 0;
 
@@ -526,8 +528,8 @@ h1 {
 }
 
 #flashcardBox .cardEdge:active {
-    color: var(--blue);
-    background: rgba(37, 99, 235, 0.10);
+    color: var(--gold);
+    background: var(--gold-soft);
 }
 
 
@@ -553,7 +555,7 @@ h1 {
     height: 6px;
 
     overflow: hidden;
-    background: #e2e8f0;
+    background: #3d382d;
     border-radius: 20px;
 }
 
@@ -561,7 +563,7 @@ h1 {
     width: 0;
     height: 100%;
 
-    background: var(--blue);
+    background: var(--gold);
     border-radius: 20px;
 
     transition: width 0.25s ease;
@@ -581,7 +583,7 @@ h1 {
     width: 100%;
     padding: 15px;
 
-    color: white;
+    color: var(--ink);
     border: 0;
     border-radius: 14px;
 
@@ -597,7 +599,7 @@ h1 {
 
 #revealButton,
 #translateButton {
-    background: var(--blue);
+    background: var(--gold);
 }
 
 .navigationButtons {
@@ -607,11 +609,11 @@ h1 {
 }
 
 #previousButton {
-    background: var(--red);
+    background: #cda657;
 }
 
 #nextButton {
-    background: var(--green);
+    background: var(--gold);
 }
 
 
@@ -688,8 +690,8 @@ h1 {
 }
 
 .activeSentence {
-    color: var(--text);
-    background: #bfdbfe;
+    color: #ffe4a1;
+    background: #483817;
 
     font-weight: inherit;
 
@@ -705,7 +707,7 @@ h1 {
 .appFooter {
     margin-top: 22px;
 
-    color: #94a3b8;
+    color: #b6a77f;
     font-size: 12px;
     letter-spacing: 0.5px;
     text-align: center;
