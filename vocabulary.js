@@ -470,9 +470,14 @@ function displayCard() {
     const showEnglish =
         englishFirst !== showingAnswer;
 
-    flashcard.textContent = showEnglish
-        ? currentCard.english
-        : currentCard.greek;
+    flashcard.lang = showEnglish ? "en" : "grc";
+    if (showEnglish || !window.renderGreekWords) {
+        flashcard.textContent = showEnglish ? currentCard.english : currentCard.greek;
+    } else {
+        const line = document.createElement("span");
+        renderGreekWords(line, currentCard.greek, currentCard);
+        flashcard.replaceChildren(line);
+    }
 
     flashcard.classList.toggle(
         "englishText",
