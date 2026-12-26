@@ -2,9 +2,9 @@ body:has(#breakdown[open]) { overflow:hidden }
 #breakdown {
     width:min(620px, 94vw); max-width:none; max-height:90dvh; padding:0;
     border:0; border-radius:var(--radius); color:var(--text);
-    background:var(--surface); box-shadow:0 20px 80px #0f172a33;
+    background:var(--surface); box-shadow:0 20px 80px #00000088;
 }
-#breakdown::backdrop { background:#0f172a88; backdrop-filter:blur(3px) }
+#breakdown::backdrop { background:#000000b3; backdrop-filter:blur(3px) }
 #breakdown header {
     display:flex; align-items:center; justify-content:space-between;
     padding:8px 12px 8px 20px; border-bottom:1px solid var(--border);
@@ -19,17 +19,17 @@ body:has(#breakdown[open]) { overflow:hidden }
 #breakdown [lang=grc] { font-family:Georgia, "Times New Roman", serif }
 #wordStrip { display:flex; justify-content:center; flex-wrap:wrap; gap:5px; align-items:center }
 #wordStrip button { font-family:inherit; padding:4px 9px; overflow-wrap:anywhere; max-width:100% }
-#wordStrip button[aria-pressed=true] { background:var(--blue); color:white }
-#breakdown p { margin:6px 0; line-height:1.45; color:#475569; font-size:15px }
+#wordStrip button[aria-pressed=true] { background:var(--gold); color:var(--ink) }
+#breakdown p { margin:6px 0; line-height:1.45; color:var(--muted); font-size:15px }
 #breakdown #sentenceMeaning { margin:12px 0 16px }
 #breakdown section { padding:16px 6px; background:var(--background); border-radius:14px }
-#breakdown h3 { margin:0; font-weight:500; font-size:clamp(28px, 6vw, 38px); overflow-wrap:anywhere }
-#breakdown #wordParse { color:#1d4ed8; font-weight:600 }
+#breakdown h3 { color:var(--gold); margin:0; font-weight:500; font-size:clamp(28px, 6vw, 38px); overflow-wrap:anywhere }
+#breakdown #wordParse { color:var(--gold); font-weight:600 }
 #caseList { margin-top:12px; text-align:left }
 #caseList details { border-bottom:1px solid var(--border) }
 #caseList summary { cursor:pointer; padding:13px 8px; font-size:15px; font-weight:600 }
 #caseList summary span { float:right; font-size:18px; font-weight:400 }
-#caseList .match { background:#eff6ff; border-radius:10px; color:#1d4ed8 }
+#caseList .match { background:var(--gold-soft); border-radius:10px; color:var(--gold) }
 #caseList p { padding:0 8px 12px; margin:0; font-size:14px }
 
 .passageMode #flashcardText { cursor:default }
@@ -39,5 +39,5 @@ body:has(#breakdown[open]) { overflow:hidden }
     max-width:100%; overflow-wrap:anywhere; cursor:pointer;
 }
 .passageMode .passageWord:is(:hover,:focus-visible,:active) {
-    color:#1d4ed8; background:#eaf1ff;
+    color:var(--gold); background:var(--gold-soft);
 }
