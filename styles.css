@@ -683,7 +683,20 @@ h1 {
     overflow-wrap: break-word;
 }
 
+.passageSentence:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+}
+
+@media (hover: hover) {
+    .passageSentence:hover {
+        text-decoration: underline;
+        text-underline-offset: 0.15em;
+    }
+}
+
 .passageSentence {
+    cursor: pointer;
     padding: 2px 3px;
     border-radius: 7px;
     font-family: inherit;
