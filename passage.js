@@ -292,10 +292,12 @@ function displaySentence() {
             "flashcardText"
         );
 
-    flashcardText.textContent =
-        showingTranslation
-            ? sentence.english
-            : sentence.greek;
+    flashcardText.lang = showingTranslation ? "en" : "grc";
+    if (showingTranslation) {
+        flashcardText.textContent = sentence.english;
+    } else {
+        renderGreekWords(flashcardText, sentence.greek);
+    }
 
     document.getElementById(
         "sentenceCounter"
@@ -409,26 +411,6 @@ function updateNavigationButtons() {
 
 
 /* =========================================
-   13. KEYBOARD TRANSLATION
-========================================= */
-
-function handleSentenceKeydown(event) {
-
-    if (
-        event.key === "Enter" ||
-        event.key === " "
-    ) {
-
-        event.preventDefault();
-
-        translateSentence();
-
-    }
-
-}
-
-
-/* =========================================
    14. BUILD FULL PASSAGE
 ========================================= */
 
@@ -501,4 +483,4 @@ function highlightSentence() {
    16. START APPLICATION
 ========================================= */
 
-loadPassages();
+document.addEventListener("DOMContentLoaded", loadPassages);
