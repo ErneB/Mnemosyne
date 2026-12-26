@@ -23,6 +23,8 @@
 
     <!-- Passage JavaScript -->
     <script src="passage.js" defer></script>
+    <link rel="stylesheet" href="breakdown.css">
+    <script src="breakdown.js" defer></script>
 </head>
 
 <body>
@@ -181,7 +183,7 @@
 
         <section
             class="studyButtons"
-            aria-label="Translation controls"
+            aria-label="Sentence controls"
         >
 
             <button
@@ -191,6 +193,9 @@
                 onclick="translateSentence()"
             >
                 Translate
+            </button>
+            <button type="button" class="actionButton" id="breakdownOpen" aria-haspopup="dialog" disabled>
+                Breakdown
             </button>
 
         </section>
@@ -220,5 +225,21 @@
 
     </main>
 
+    <dialog id="breakdown" aria-labelledby="breakdownTitle">
+        <header>
+            <h2 id="breakdownTitle">Sentence breakdown</h2>
+            <form method="dialog"><button aria-label="Close breakdown" autofocus>×</button></form>
+        </header>
+        <div class="analysisBody">
+            <div id="wordStrip" lang="grc" aria-label="Select a Greek word"></div>
+            <p id="sentenceMeaning"></p>
+            <section aria-live="polite">
+                <h3 id="activeWord" lang="grc"></h3>
+                <p id="wordMeaning"></p>
+                <p id="wordParse"></p>
+            </section>
+            <div id="caseList"></div>
+        </div>
+    </dialog>
 </body>
 </html>
