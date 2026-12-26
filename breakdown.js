@@ -74,6 +74,33 @@
         ["direct address · particle", "ὦ"]
     ]) for (const word of list.split(" ")) other.set(key(word), description);
 
+    // Singular and plural forms in nominative, genitive, dative, accusative, vocative order.
+    for (const line of [
+        "word|λόγος λόγου λόγῳ λόγον λόγε|λόγοι λόγων λόγοις λόγους λόγοι",
+        "god|θεός θεοῦ θεῷ θεόν θεέ|θεοί θεῶν θεοῖς θεούς θεοί",
+        "life|ζωή ζωῆς ζωῇ ζωήν ζωή|ζωαί ζωῶν ζωαῖς ζωάς ζωαί",
+        "death|θάνατος θανάτου θανάτῳ θάνατον θάνατε|θάνατοι θανάτων θανάτοις θανάτους θάνατοι",
+        "soul|ψυχή ψυχῆς ψυχῇ ψυχήν ψυχή|ψυχαί ψυχῶν ψυχαῖς ψυχάς ψυχαί",
+        "body|σῶμα σώματος σώματι σῶμα σῶμα|σώματα σωμάτων σώμασι σώματα σώματα",
+        "mind|νοῦς νοῦ νῷ νοῦν νοῦ|νοῖ νῶν νοῖς νοῦς νοῖ",
+        "heart|καρδία καρδίας καρδίᾳ καρδίαν καρδία|καρδίαι καρδιῶν καρδίαις καρδίας καρδίαι",
+        "head|κεφαλή κεφαλῆς κεφαλῇ κεφαλήν κεφαλή|κεφαλαί κεφαλῶν κεφαλαῖς κεφαλάς κεφαλαί",
+        "hand|χείρ χειρός χειρί χεῖρα χείρ|χεῖρες χειρῶν χερσί χεῖρας χεῖρες",
+        "foot|πούς ποδός ποδί πόδα πούς|πόδες ποδῶν ποσί πόδας πόδες",
+        "eye|ὀφθαλμός ὀφθαλμοῦ ὀφθαλμῷ ὀφθαλμόν ὀφθαλμέ|ὀφθαλμοί ὀφθαλμῶν ὀφθαλμοῖς ὀφθαλμούς ὀφθαλμοί",
+        "name|ὄνομα ὀνόματος ὀνόματι ὄνομα ὄνομα|ὀνόματα ὀνομάτων ὀνόμασι ὀνόματα ὀνόματα",
+        "son|υἱός υἱοῦ υἱῷ υἱόν υἱέ|υἱοί υἱῶν υἱοῖς υἱούς υἱοί",
+        "daughter|θυγάτηρ θυγατρός θυγατρί θυγατέρα θύγατερ|θυγατέρες θυγατέρων θυγατράσι θυγατέρας θυγατέρες",
+        "friend|φίλος φίλου φίλῳ φίλον φίλε|φίλοι φίλων φίλοις φίλους φίλοι",
+        "brother|ἀδελφός ἀδελφοῦ ἀδελφῷ ἀδελφόν ἀδελφέ|ἀδελφοί ἀδελφῶν ἀδελφοῖς ἀδελφούς ἀδελφοί",
+        "sister|ἀδελφή ἀδελφῆς ἀδελφῇ ἀδελφήν ἀδελφή|ἀδελφαί ἀδελφῶν ἀδελφαῖς ἀδελφάς ἀδελφαί",
+        "city|πόλις πόλεως πόλει πόλιν πόλι|πόλεις πόλεων πόλεσι πόλεις πόλεις",
+        "plow|ἄροτρον ἀρότρου ἀρότρῳ ἄροτρον ἄροτρον|ἄροτρα ἀρότρων ἀρότροις ἄροτρα ἄροτρα",
+        "tree|δένδρον δένδρου δένδρῳ δένδρον δένδρον|δένδρα δένδρων δένδροις δένδρα δένδρα",
+        "mountain|ὄρος ὄρους ὄρει ὄρος ὄρος|ὄρη ὀρῶν ὄρεσι ὄρη ὄρη"
+    ]) noun(...line.split("|"));
+
+    const verbs = new Set("βούλομαι εἰμί ἔχω λέγω γράφω ἀκούω βλέπω γινώσκω μανθάνω διδάσκω ποιέω λαμβάνω δίδωμι ἔρχομαι πορεύομαι τρέχω φέρω ἐσθίω πίνω καθεύδω ζητέω".split(" ").map(key));
     function select(button) {
         for (const item of strip.querySelectorAll("button")) {
             item.setAttribute("aria-pressed", String(item === button));
@@ -87,6 +114,15 @@
         byId("wordMeaning").textContent = entries.length
             ? [...new Set(entries.map(e => e.meaning))].join(" / ")
             : other.get(k) || "No analysis available for this form yet.";
+        const vocab = dialog.dataset.mode === "vocabulary";
+        if (vocab && !entries.length) {
+            const verb = verbs.has(k);
+            byId("wordMeaning").textContent = verb ? "Verb" : other.get(k) || "Analysis unavailable";
+            byId("wordParse").textContent = verb || other.has(k)
+                ? "This form does not take a case."
+                : "This form hasn’t been added to the grammar dictionary yet.";
+            return;
+        }
         const matches = new Set();
         cases.forEach(([name, hint], i) => {
             const row = document.createElement("details");
@@ -115,9 +151,10 @@
             : other.has(k) ? "This word does not take a case." : "Case reference";
     }
 
-    function showBreakdown(index) {
-        const sentence = currentPassage?.sentences[currentSentenceIndex];
+    function showBreakdown(index, card) {
+        const sentence = card || currentPassage?.sentences[currentSentenceIndex];
         if (!sentence) return;
+        dialog.dataset.mode = card ? "vocabulary" : "passage";
         strip.replaceChildren();
         const tokens = sentence.greek.match(/[\p{L}\p{M}]+|[^\p{L}\p{M}\s]+/gu) || [];
         for (const token of tokens) {
@@ -132,6 +169,7 @@
         }
         byId("sentenceMeaning").textContent = sentence.english;
         const buttons = [...strip.querySelectorAll("button")];
+        strip.style.display = card && buttons.length === 1 ? "none" : "";
         const first = buttons[index];
         if (!first) return;
         select(first);
@@ -139,7 +177,7 @@
         dialog.scrollTop = 0;
     };
     // Use the same word boundaries as the dialog, even for repeated words.
-    window.renderGreekWords = (target, greek) => {
+    window.renderGreekWords = (target, greek, card) => {
         target.replaceChildren();
         let index = 0;
         for (const token of greek.match(/[\p{L}\p{M}]+|[^\p{L}\p{M}]+/gu) || []) {
@@ -153,7 +191,7 @@
             word.className = "passageWord";
             word.setAttribute("aria-haspopup", "dialog");
             word.textContent = token;
-            word.onclick = () => showBreakdown(position);
+            word.onclick = () => showBreakdown(position, card);
             target.append(word);
         }
     };
