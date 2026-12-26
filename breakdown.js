@@ -116,7 +116,8 @@
             : other.has(k) ? "This word does not take a case." : "Case reference";
     }
 
-    open.onclick = () => {
+    open.onclick = () => showBreakdown();
+    function showBreakdown(index) {
         const sentence = currentPassage?.sentences[currentSentenceIndex];
         if (!sentence) return;
         strip.replaceChildren();
@@ -133,11 +134,30 @@
         }
         byId("sentenceMeaning").textContent = sentence.english;
         const buttons = [...strip.querySelectorAll("button")];
-        const first = buttons.find(b => forms.has(key(b.textContent)) && b.textContent.length > 3) || buttons[0];
+        const first = buttons[index] || buttons.find(b => forms.has(key(b.textContent)) && b.textContent.length > 3) || buttons[0];
         if (!first) return;
         select(first);
         dialog.showModal();
         dialog.scrollTop = 0;
+    };
+    // Use the same word boundaries as the dialog, even for repeated words.
+    window.renderGreekWords = (target, greek) => {
+        target.replaceChildren();
+        let index = 0;
+        for (const token of greek.match(/[\p{L}\p{M}]+|[^\p{L}\p{M}]+/gu) || []) {
+            if (!/\p{L}/u.test(token)) {
+                target.append(token);
+                continue;
+            }
+            const position = index++;
+            const word = document.createElement("button");
+            word.type = "button";
+            word.className = "passageWord";
+            word.setAttribute("aria-haspopup", "dialog");
+            word.textContent = token;
+            word.onclick = () => showBreakdown(position);
+            target.append(word);
+        }
     };
     const sync = () => { open.disabled = !currentPassage; };
     new MutationObserver(sync).observe(byId("sentenceCounter"), {childList:true});
