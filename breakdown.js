@@ -415,14 +415,33 @@
         "πήγνυσθαι ἀροῦν παρεῖναι ποιῆσαι λῦσαι πρᾶξαι ἀποπέμψαι νικῆσαι ἀναγκάσαι διαφθεῖραι ἐξεῖναι περιθεῖναι"
     ).split(" "));
 
-    function caseNote(text = "") {
+    function caseNote(text = "", title = "No case") {
         const line = byId("caseNote");
         if (!line || dialog.dataset.mode !== "passage") return;
-        line.textContent = text ? "No case · " + text : "";
+        line.textContent = text ? title + " · " + text : "";
         line.hidden = !text;
     }
 
     const lookup = new Map();
+    // Present middle participle of ἡγέομαι, in the same case order as nouns.
+    const leading = [
+        ["masculine singular", "ἡγούμενος ἡγουμένου ἡγουμένῳ ἡγούμενον ἡγούμενε"],
+        ["masculine plural", "ἡγούμενοι ἡγουμένων ἡγουμένοις ἡγουμένους ἡγούμενοι"],
+        ["feminine singular", "ἡγουμένη ἡγουμένης ἡγουμένῃ ἡγουμένην ἡγουμένη"],
+        ["feminine plural", "ἡγούμεναι ἡγουμένων ἡγουμέναις ἡγουμένας ἡγούμεναι"],
+        ["neuter singular", "ἡγούμενον ἡγουμένου ἡγουμένῳ ἡγούμενον ἡγούμενον"],
+        ["neuter plural", "ἡγούμενα ἡγουμένων ἡγουμένοις ἡγούμενα ἡγούμενα"]
+    ].map(([number, line]) => ({
+        lemma: "ἡγέομαι", manual: true, meaning: "ἡγέομαι · present middle participle · leading",
+        number, words: line.split(" ")
+    }));
+    for (const entry of leading) {
+        entry.group = leading;
+        for (const form of new Set(entry.words)) {
+            if (!lookup.has(form)) lookup.set(form, []);
+            lookup.get(form).push(entry);
+        }
+    }
     const picker = document.createElement("select");
     picker.setAttribute("aria-label", "Declension table");
     const credit = document.createElement("p");
@@ -519,6 +538,16 @@
                 : "This form hasn’t been added to the grammar dictionary yet.";
             return;
         }
+        const leadingHere = !vocab && exact(word) === "ἡγούμενοι"
+            && strip.querySelectorAll("button").length > 0
+            && [...strip.querySelectorAll("button")].some(b => exact(b.textContent) === "βαδίζουσι");
+        function explainLeading(form, i) {
+            if (leadingHere && i === 0 && form === "ἡγούμενοι") {
+                caseNote("The same people are walking (βαδίζουσι) and leading. The participle agrees with that implied “they.” With ἡγέομαι, the person being led is in the dative, so τῷ παιδί means “the boy.”", "In this sentence");
+            } else if (entries[0].group === leading) {
+                caseNote("This participle agrees in case, number and gender with the person or thing it describes.", "Participle");
+            }
+        }
         const choices = [...new Set(entries.flatMap(e => e.group || [e]))];
         const matches = new Set();
         const matchesWord = (entry, form) => entry.group
@@ -532,6 +561,8 @@
             ? "Form matches " + [...matches].join(" or ")
             : other.has(k) ? "This word does not take a case." : "This form hasn’t been added to the grammar dictionary yet.";
         if (!entries.length) return;
+        if (leadingHere) byId("wordParse").textContent = "Nominative masculine plural";
+        explainLeading(exact(word), 0);
         for (const [i,e] of choices.entries()) {
             const name = e.lemma || e.meaning;
             picker.add(new Option(name + " · " + e.number, i));
@@ -559,9 +590,10 @@
                 label.lang = "grc";
                 label.textContent = entry.words[i];
                 summary.append(label);
-                if (!switchingTable && matchesWord(entry, entry.words[i])) row.className = "match";
+                if (!switchingTable && (!leadingHere || i === 0) && matchesWord(entry, entry.words[i])) row.className = "match";
                 summary.onclick = () => {
                     selectedCase = i;
+                    explainLeading(entry.words[i], i);
                     preview(row, entry.words[i], caseMeaning(entry, entry.words[i]), name + " " + entry.number);
                 };
                 explanation.textContent = hint;
@@ -572,6 +604,7 @@
                 const row = [...list.children].find(r => Number(r.dataset.caseIndex) === selectedCase) || list.children[0];
                 if (!row) return;
                 const i = Number(row.dataset.caseIndex);
+                explainLeading(entry.words[i], i);
                 preview(row, entry.words[i], caseMeaning(entry, entry.words[i]), cases[i][0] + " " + entry.number);
             }
         }
