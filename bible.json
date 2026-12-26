@@ -10699,6 +10699,5527 @@
           ]
         }
       ]
+    },
+    {
+      "id": "john-3",
+      "title": "John 3",
+      "book": "John",
+      "chapter": 3,
+      "language": "Koine Greek",
+      "sentences": [
+        {
+          "id": "john-3-1",
+          "verse": 1,
+          "greek": "Ἦν δὲ ἄνθρωπος ἐκ τῶν Φαρισαίων, Νικόδημος ὄνομα αὐτῷ, ἄρχων τῶν Ἰουδαίων·",
+          "english": "Now there was a man from the Pharisees, named Nicodemus, a ruler of the Jews.",
+          "morphology": [
+            {
+              "lemma": "εἰμί",
+              "tag": "V-IAI-3S",
+              "formTag": "V-IAI-3S",
+              "parse": "Verb · imperfect · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "δέ",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "but, on the other hand, and",
+              "strongs": "G1161"
+            },
+            {
+              "lemma": "ἄνθρωπος",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "a man, one of the human race",
+              "strongs": "G444"
+            },
+            {
+              "lemma": "ἐκ",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "from out, out from among, from",
+              "strongs": "G1537"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GPM",
+              "formTag": "T-GPM",
+              "parse": "Definite article · genitive · plural · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "Φαρισαῖος",
+              "tag": "N-GPM",
+              "formTag": "N-GPM",
+              "parse": "Noun · genitive · plural · masculine",
+              "gloss": "a Pharisee",
+              "strongs": "G5330"
+            },
+            {
+              "lemma": "Νικόδημος",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "Nicodemus",
+              "strongs": "G3530"
+            },
+            {
+              "lemma": "ὄνομα",
+              "tag": "N-NSN",
+              "formTag": "N-NSN",
+              "parse": "Noun · nominative · singular · neuter",
+              "gloss": "name, character, reputation",
+              "strongs": "G3686"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-DSM",
+              "formTag": "P-DSM",
+              "parse": "Personal pronoun · dative · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "ἄρχων",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "a ruler, prince, leader",
+              "strongs": "G758"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GPM",
+              "formTag": "T-GPM",
+              "parse": "Definite article · genitive · plural · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "Ἰουδαῖος",
+              "tag": "A-GPM",
+              "formTag": "A-GPM",
+              "parse": "Adjective · genitive · plural · masculine",
+              "gloss": "Jewish",
+              "strongs": "G2453"
+            }
+          ]
+        },
+        {
+          "id": "john-3-2",
+          "verse": 2,
+          "greek": "οὗτος ἦλθεν πρὸς αὐτὸν νυκτὸς καὶ εἶπεν αὐτῷ Ῥαββεί, οἴδαμεν ὅτι ἀπὸ Θεοῦ ἐλήλυθας διδάσκαλος· οὐδεὶς γὰρ δύναται ταῦτα τὰ σημεῖα ποιεῖν ἃ σὺ ποιεῖς, ἐὰν μὴ ᾖ ὁ Θεὸς μετ’ αὐτοῦ.",
+          "english": "He came to him by night and said to him, ‘Rabbi, we know that you have come from God as a teacher, for no one can do these signs that you do unless God is with him.’",
+          "morphology": [
+            {
+              "lemma": "οὗτος",
+              "tag": "D-NSM",
+              "formTag": "D-NSM",
+              "parse": "Demonstrative pronoun · nominative · singular · masculine",
+              "gloss": "this, he, she, it",
+              "strongs": "G3778"
+            },
+            {
+              "lemma": "ἔρχομαι",
+              "tag": "V-2AAI-3S",
+              "formTag": "V-2AAI-3S",
+              "parse": "Verb · second aorist · active · indicative · third person · singular",
+              "gloss": "I come, go",
+              "strongs": "G2064"
+            },
+            {
+              "lemma": "πρός",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "to, towards, with",
+              "strongs": "G4314"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-ASM",
+              "formTag": "P-ASM",
+              "parse": "Personal pronoun · accusative · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "νύξ",
+              "tag": "N-GSF",
+              "formTag": "N-GSF",
+              "parse": "Noun · genitive · singular · feminine",
+              "gloss": "the night, night-time",
+              "strongs": "G3571"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "λέγω",
+              "tag": "V-2AAI-3S",
+              "formTag": "V-2AAI-3S",
+              "parse": "Verb · second aorist · active · indicative · third person · singular",
+              "gloss": "I say, speak",
+              "strongs": "G3004"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-DSM",
+              "formTag": "P-DSM",
+              "parse": "Personal pronoun · dative · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "ῥαββί",
+              "tag": "HEB",
+              "formTag": "HEB",
+              "parse": "Hebrew loanword",
+              "gloss": "Rabbi, my master, teacher",
+              "strongs": "G4461"
+            },
+            {
+              "lemma": "οἶδα",
+              "tag": "V-RAI-1P",
+              "formTag": "V-RAI-1P",
+              "parse": "Verb · perfect · active · indicative · first person · plural",
+              "gloss": "I know, remember",
+              "strongs": "G1492"
+            },
+            {
+              "lemma": "ὅτι",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "that, since, because",
+              "strongs": "G3754"
+            },
+            {
+              "lemma": "ἀπό",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "from, away from",
+              "strongs": "G575"
+            },
+            {
+              "lemma": "θεός",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "God, a god",
+              "strongs": "G2316"
+            },
+            {
+              "lemma": "ἔρχομαι",
+              "tag": "V-2RAI-2S",
+              "formTag": "V-2RAI-2S",
+              "parse": "Verb · second perfect · active · indicative · second person · singular",
+              "gloss": "I come, go",
+              "strongs": "G2064"
+            },
+            {
+              "lemma": "διδάσκαλος",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "a teacher",
+              "strongs": "G1320"
+            },
+            {
+              "lemma": "οὐδείς",
+              "tag": "A-NSM-N",
+              "formTag": "A-NSM-N",
+              "parse": "Adjective · nominative · singular · masculine · negative",
+              "gloss": "no one, none, nothing",
+              "strongs": "G3762"
+            },
+            {
+              "lemma": "γάρ",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "for",
+              "strongs": "G1063"
+            },
+            {
+              "lemma": "δύναμαι",
+              "tag": "V-PNI-3S",
+              "formTag": "V-PNI-3S",
+              "parse": "Verb · present · middle/passive deponent · indicative · third person · singular",
+              "gloss": "I am powerful, am able",
+              "strongs": "G1410"
+            },
+            {
+              "lemma": "οὗτος",
+              "tag": "D-APN",
+              "formTag": "D-APN",
+              "parse": "Demonstrative pronoun · accusative · plural · neuter",
+              "gloss": "this, he, she, it",
+              "strongs": "G3778"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-APN",
+              "formTag": "T-APN",
+              "parse": "Definite article · accusative · plural · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "σημεῖον",
+              "tag": "N-APN",
+              "formTag": "N-APN",
+              "parse": "Noun · accusative · plural · neuter",
+              "gloss": "a sign, miracle, indication",
+              "strongs": "G4592"
+            },
+            {
+              "lemma": "ποιέω",
+              "tag": "V-PAN",
+              "formTag": "V-PAN",
+              "parse": "Verb · present · active · infinitive",
+              "gloss": "I do, make",
+              "strongs": "G4160"
+            },
+            {
+              "lemma": "ὅς",
+              "tag": "R-APN",
+              "formTag": "R-APN",
+              "parse": "Relative pronoun · accusative · plural · neuter",
+              "gloss": "who, which, what, that",
+              "strongs": "G3739"
+            },
+            {
+              "lemma": "σύ",
+              "tag": "P-2NS",
+              "formTag": "P-2NS",
+              "parse": "Personal pronoun · second person · nominative · singular",
+              "gloss": "you",
+              "strongs": "G4771"
+            },
+            {
+              "lemma": "ποιέω",
+              "tag": "V-PAI-2S",
+              "formTag": "V-PAI-2S",
+              "parse": "Verb · present · active · indicative · second person · singular",
+              "gloss": "I do, make",
+              "strongs": "G4160"
+            },
+            {
+              "lemma": "ἐάν",
+              "tag": "COND",
+              "formTag": "COND",
+              "parse": "Conditional conjunction",
+              "gloss": "if",
+              "strongs": "G1437"
+            },
+            {
+              "lemma": "μή",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "not, lest",
+              "strongs": "G3361"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAS-3S",
+              "formTag": "V-PAS-3S",
+              "parse": "Verb · present · active · subjunctive · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "θεός",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "God, a god",
+              "strongs": "G2316"
+            },
+            {
+              "lemma": "μετά",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "with, after",
+              "strongs": "G3326"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-GSM",
+              "formTag": "P-GSM",
+              "parse": "Personal pronoun · genitive · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            }
+          ]
+        },
+        {
+          "id": "john-3-3",
+          "verse": 3,
+          "greek": "ἀπεκρίθη Ἰησοῦς καὶ εἶπεν αὐτῷ Ἀμὴν ἀμὴν λέγω σοι, ἐὰν μή τις γεννηθῇ ἄνωθεν, οὐ δύναται ἰδεῖν τὴν βασιλείαν τοῦ Θεοῦ.",
+          "english": "Jesus answered and said to him, ‘Truly, truly, I say to you, unless someone is born from above, he cannot see the kingdom of God.’",
+          "morphology": [
+            {
+              "lemma": "ἀποκρίνομαι",
+              "tag": "V-ADI-3S",
+              "formTag": "V-ADI-3S",
+              "parse": "Verb · aorist · middle deponent · indicative · third person · singular",
+              "gloss": "I answer, reply",
+              "strongs": "G611"
+            },
+            {
+              "lemma": "Ἰησοῦς",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "Jesus",
+              "strongs": "G2424"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "λέγω",
+              "tag": "V-2AAI-3S",
+              "formTag": "V-2AAI-3S",
+              "parse": "Verb · second aorist · active · indicative · third person · singular",
+              "gloss": "I say, speak",
+              "strongs": "G3004"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-DSM",
+              "formTag": "P-DSM",
+              "parse": "Personal pronoun · dative · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "ἀμήν",
+              "tag": "HEB",
+              "formTag": "HEB",
+              "parse": "Hebrew loanword",
+              "gloss": "verily, truly, amen, so let it be",
+              "strongs": "G281"
+            },
+            {
+              "lemma": "ἀμήν",
+              "tag": "HEB",
+              "formTag": "HEB",
+              "parse": "Hebrew loanword",
+              "gloss": "verily, truly, amen, so let it be",
+              "strongs": "G281"
+            },
+            {
+              "lemma": "λέγω",
+              "tag": "V-PAI-1S",
+              "formTag": "V-PAI-1S",
+              "parse": "Verb · present · active · indicative · first person · singular",
+              "gloss": "I say, speak",
+              "strongs": "G3004"
+            },
+            {
+              "lemma": "σύ",
+              "tag": "P-2DS",
+              "formTag": "P-2DS",
+              "parse": "Personal pronoun · second person · dative · singular",
+              "gloss": "you",
+              "strongs": "G4771"
+            },
+            {
+              "lemma": "ἐάν",
+              "tag": "COND",
+              "formTag": "COND",
+              "parse": "Conditional conjunction",
+              "gloss": "if",
+              "strongs": "G1437"
+            },
+            {
+              "lemma": "μή",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "not, lest",
+              "strongs": "G3361"
+            },
+            {
+              "lemma": "τὶς",
+              "tag": "X-NSM",
+              "formTag": "X-NSM",
+              "parse": "Indefinite pronoun · nominative · singular · masculine",
+              "gloss": "any one, some one",
+              "strongs": "G5100"
+            },
+            {
+              "lemma": "γεννάω",
+              "tag": "V-APS-3S",
+              "formTag": "V-APS-3S",
+              "parse": "Verb · aorist · passive · subjunctive · third person · singular",
+              "gloss": "I beget, bring forth, give birth to",
+              "strongs": "G1080"
+            },
+            {
+              "lemma": "ἄνωθεν",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "from above, from the beginning, again",
+              "strongs": "G509"
+            },
+            {
+              "lemma": "οὐ",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "no, not",
+              "strongs": "G3756"
+            },
+            {
+              "lemma": "δύναμαι",
+              "tag": "V-PNI-3S",
+              "formTag": "V-PNI-3S",
+              "parse": "Verb · present · middle/passive deponent · indicative · third person · singular",
+              "gloss": "I am powerful, am able",
+              "strongs": "G1410"
+            },
+            {
+              "lemma": "ὁράω",
+              "tag": "V-2AAN",
+              "formTag": "V-2AAN",
+              "parse": "Verb · second aorist · active · infinitive",
+              "gloss": "I see, look upon, experience",
+              "strongs": "G3708"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASF",
+              "formTag": "T-ASF",
+              "parse": "Definite article · accusative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "βασιλεία",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "kingship, sovereignty, authority, rule, kingdom",
+              "strongs": "G932"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSM",
+              "formTag": "T-GSM",
+              "parse": "Definite article · genitive · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "θεός",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "God, a god",
+              "strongs": "G2316"
+            }
+          ]
+        },
+        {
+          "id": "john-3-4",
+          "verse": 4,
+          "greek": "λέγει πρὸς αὐτὸν ὁ Νικόδημος Πῶς δύναται ἄνθρωπος γεννηθῆναι γέρων ὤν; μὴ δύναται εἰς τὴν κοιλίαν τῆς μητρὸς αὐτοῦ δεύτερον εἰσελθεῖν καὶ γεννηθῆναι;",
+          "english": "Nicodemus says to him, ‘How can a person be born when he is old? He cannot enter his mother's womb a second time and be born, can he?’",
+          "morphology": [
+            {
+              "lemma": "λέγω",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I say, speak",
+              "strongs": "G3004"
+            },
+            {
+              "lemma": "πρός",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "to, towards, with",
+              "strongs": "G4314"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-ASM",
+              "formTag": "P-ASM",
+              "parse": "Personal pronoun · accusative · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "Νικόδημος",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "Nicodemus",
+              "strongs": "G3530"
+            },
+            {
+              "lemma": "πῶς",
+              "tag": "ADV-I",
+              "formTag": "ADV-I",
+              "parse": "Adverb · interrogative",
+              "gloss": "how, in what manner",
+              "strongs": "G4459"
+            },
+            {
+              "lemma": "δύναμαι",
+              "tag": "V-PNI-3S",
+              "formTag": "V-PNI-3S",
+              "parse": "Verb · present · middle/passive deponent · indicative · third person · singular",
+              "gloss": "I am powerful, am able",
+              "strongs": "G1410"
+            },
+            {
+              "lemma": "ἄνθρωπος",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "a man, one of the human race",
+              "strongs": "G444"
+            },
+            {
+              "lemma": "γεννάω",
+              "tag": "V-APN",
+              "formTag": "V-APN",
+              "parse": "Verb · aorist · passive · infinitive",
+              "gloss": "I beget, bring forth, give birth to",
+              "strongs": "G1080"
+            },
+            {
+              "lemma": "γέρων",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "an old man",
+              "strongs": "G1088"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAP-NSM",
+              "formTag": "V-PAP-NSM",
+              "parse": "Verb · present · active · participle · nominative · singular · masculine",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "μή",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "not, lest",
+              "strongs": "G3361"
+            },
+            {
+              "lemma": "δύναμαι",
+              "tag": "V-PNI-3S",
+              "formTag": "V-PNI-3S",
+              "parse": "Verb · present · middle/passive deponent · indicative · third person · singular",
+              "gloss": "I am powerful, am able",
+              "strongs": "G1410"
+            },
+            {
+              "lemma": "εἰς",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "into, in, among, till, for",
+              "strongs": "G1519"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASF",
+              "formTag": "T-ASF",
+              "parse": "Definite article · accusative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "κοιλία",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "belly, womb, the inner man",
+              "strongs": "G2836"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSF",
+              "formTag": "T-GSF",
+              "parse": "Definite article · genitive · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "μήτηρ",
+              "tag": "N-GSF",
+              "formTag": "N-GSF",
+              "parse": "Noun · genitive · singular · feminine",
+              "gloss": "a mother",
+              "strongs": "G3384"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-GSM",
+              "formTag": "P-GSM",
+              "parse": "Personal pronoun · genitive · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "δεύτερος",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "second, in the second place, for the second time",
+              "strongs": "G1208"
+            },
+            {
+              "lemma": "εἰσέρχομαι",
+              "tag": "V-2AAN",
+              "formTag": "V-2AAN",
+              "parse": "Verb · second aorist · active · infinitive",
+              "gloss": "I go in, come in, enter",
+              "strongs": "G1525"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "γεννάω",
+              "tag": "V-APN",
+              "formTag": "V-APN",
+              "parse": "Verb · aorist · passive · infinitive",
+              "gloss": "I beget, bring forth, give birth to",
+              "strongs": "G1080"
+            }
+          ]
+        },
+        {
+          "id": "john-3-5",
+          "verse": 5,
+          "greek": "ἀπεκρίθη Ἰησοῦς Ἀμὴν ἀμὴν λέγω σοι, ἐὰν μή τις γεννηθῇ ἐξ ὕδατος καὶ Πνεύματος, οὐ δύναται εἰσελθεῖν εἰς τὴν βασιλείαν τοῦ Θεοῦ.",
+          "english": "Jesus answered, ‘Truly, truly, I say to you, unless someone is born of water and Spirit, he cannot enter the kingdom of God.’",
+          "morphology": [
+            {
+              "lemma": "ἀποκρίνομαι",
+              "tag": "V-ADI-3S",
+              "formTag": "V-ADI-3S",
+              "parse": "Verb · aorist · middle deponent · indicative · third person · singular",
+              "gloss": "I answer, reply",
+              "strongs": "G611"
+            },
+            {
+              "lemma": "Ἰησοῦς",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "Jesus",
+              "strongs": "G2424"
+            },
+            {
+              "lemma": "ἀμήν",
+              "tag": "HEB",
+              "formTag": "HEB",
+              "parse": "Hebrew loanword",
+              "gloss": "verily, truly, amen, so let it be",
+              "strongs": "G281"
+            },
+            {
+              "lemma": "ἀμήν",
+              "tag": "HEB",
+              "formTag": "HEB",
+              "parse": "Hebrew loanword",
+              "gloss": "verily, truly, amen, so let it be",
+              "strongs": "G281"
+            },
+            {
+              "lemma": "λέγω",
+              "tag": "V-PAI-1S",
+              "formTag": "V-PAI-1S",
+              "parse": "Verb · present · active · indicative · first person · singular",
+              "gloss": "I say, speak",
+              "strongs": "G3004"
+            },
+            {
+              "lemma": "σύ",
+              "tag": "P-2DS",
+              "formTag": "P-2DS",
+              "parse": "Personal pronoun · second person · dative · singular",
+              "gloss": "you",
+              "strongs": "G4771"
+            },
+            {
+              "lemma": "ἐάν",
+              "tag": "COND",
+              "formTag": "COND",
+              "parse": "Conditional conjunction",
+              "gloss": "if",
+              "strongs": "G1437"
+            },
+            {
+              "lemma": "μή",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "not, lest",
+              "strongs": "G3361"
+            },
+            {
+              "lemma": "τὶς",
+              "tag": "X-NSM",
+              "formTag": "X-NSM",
+              "parse": "Indefinite pronoun · nominative · singular · masculine",
+              "gloss": "any one, some one",
+              "strongs": "G5100"
+            },
+            {
+              "lemma": "γεννάω",
+              "tag": "V-APS-3S",
+              "formTag": "V-APS-3S",
+              "parse": "Verb · aorist · passive · subjunctive · third person · singular",
+              "gloss": "I beget, bring forth, give birth to",
+              "strongs": "G1080"
+            },
+            {
+              "lemma": "ἐκ",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "from out, out from among, from",
+              "strongs": "G1537"
+            },
+            {
+              "lemma": "ὕδωρ",
+              "tag": "N-GSN",
+              "formTag": "N-GSN",
+              "parse": "Noun · genitive · singular · neuter",
+              "gloss": "water",
+              "strongs": "G5204"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "πνεῦμα",
+              "tag": "N-GSN",
+              "formTag": "N-GSN",
+              "parse": "Noun · genitive · singular · neuter",
+              "gloss": "wind, breath, spirit",
+              "strongs": "G4151"
+            },
+            {
+              "lemma": "οὐ",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "no, not",
+              "strongs": "G3756"
+            },
+            {
+              "lemma": "δύναμαι",
+              "tag": "V-PNI-3S",
+              "formTag": "V-PNI-3S",
+              "parse": "Verb · present · middle/passive deponent · indicative · third person · singular",
+              "gloss": "I am powerful, am able",
+              "strongs": "G1410"
+            },
+            {
+              "lemma": "εἰσέρχομαι",
+              "tag": "V-2AAN",
+              "formTag": "V-2AAN",
+              "parse": "Verb · second aorist · active · infinitive",
+              "gloss": "I go in, come in, enter",
+              "strongs": "G1525"
+            },
+            {
+              "lemma": "εἰς",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "into, in, among, till, for",
+              "strongs": "G1519"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASF",
+              "formTag": "T-ASF",
+              "parse": "Definite article · accusative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "βασιλεία",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "kingship, sovereignty, authority, rule, kingdom",
+              "strongs": "G932"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSM",
+              "formTag": "T-GSM",
+              "parse": "Definite article · genitive · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "θεός",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "God, a god",
+              "strongs": "G2316"
+            }
+          ]
+        },
+        {
+          "id": "john-3-6",
+          "verse": 6,
+          "greek": "τὸ γεγεννημένον ἐκ τῆς σαρκὸς σάρξ ἐστιν, καὶ τὸ γεγεννημένον ἐκ τοῦ Πνεύματος πνεῦμά ἐστιν.",
+          "english": "That which is born of the flesh is flesh, and that which is born of the Spirit is spirit.",
+          "morphology": [
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSN",
+              "formTag": "T-NSN",
+              "parse": "Definite article · nominative · singular · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "γεννάω",
+              "tag": "V-RPP-NSN",
+              "formTag": "V-RPP-NSN",
+              "parse": "Verb · perfect · passive · participle · nominative · singular · neuter",
+              "gloss": "I beget, bring forth, give birth to",
+              "strongs": "G1080"
+            },
+            {
+              "lemma": "ἐκ",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "from out, out from among, from",
+              "strongs": "G1537"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSF",
+              "formTag": "T-GSF",
+              "parse": "Definite article · genitive · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "σάρξ",
+              "tag": "N-GSF",
+              "formTag": "N-GSF",
+              "parse": "Noun · genitive · singular · feminine",
+              "gloss": "flesh, body",
+              "strongs": "G4561"
+            },
+            {
+              "lemma": "σάρξ",
+              "tag": "N-NSF",
+              "formTag": "N-NSF",
+              "parse": "Noun · nominative · singular · feminine",
+              "gloss": "flesh, body",
+              "strongs": "G4561"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSN",
+              "formTag": "T-NSN",
+              "parse": "Definite article · nominative · singular · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "γεννάω",
+              "tag": "V-RPP-NSN",
+              "formTag": "V-RPP-NSN",
+              "parse": "Verb · perfect · passive · participle · nominative · singular · neuter",
+              "gloss": "I beget, bring forth, give birth to",
+              "strongs": "G1080"
+            },
+            {
+              "lemma": "ἐκ",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "from out, out from among, from",
+              "strongs": "G1537"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSN",
+              "formTag": "T-GSN",
+              "parse": "Definite article · genitive · singular · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "πνεῦμα",
+              "tag": "N-GSN",
+              "formTag": "N-GSN",
+              "parse": "Noun · genitive · singular · neuter",
+              "gloss": "wind, breath, spirit",
+              "strongs": "G4151"
+            },
+            {
+              "lemma": "πνεῦμα",
+              "tag": "N-NSN",
+              "formTag": "N-NSN",
+              "parse": "Noun · nominative · singular · neuter",
+              "gloss": "wind, breath, spirit",
+              "strongs": "G4151"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            }
+          ]
+        },
+        {
+          "id": "john-3-7",
+          "verse": 7,
+          "greek": "μὴ θαυμάσῃς ὅτι εἶπόν σοι Δεῖ ὑμᾶς γεννηθῆναι ἄνωθεν.",
+          "english": "Do not marvel that I said to you, ‘You must be born from above.’",
+          "morphology": [
+            {
+              "lemma": "μή",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "not, lest",
+              "strongs": "G3361"
+            },
+            {
+              "lemma": "θαυμάζω",
+              "tag": "V-AAS-2S",
+              "formTag": "V-AAS-2S",
+              "parse": "Verb · aorist · active · subjunctive · second person · singular",
+              "gloss": "I wonder, admire",
+              "strongs": "G2296"
+            },
+            {
+              "lemma": "ὅτι",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "that, since, because",
+              "strongs": "G3754"
+            },
+            {
+              "lemma": "λέγω",
+              "tag": "V-2AAI-1S",
+              "formTag": "V-2AAI-1S",
+              "parse": "Verb · second aorist · active · indicative · first person · singular",
+              "gloss": "I say, speak",
+              "strongs": "G3004"
+            },
+            {
+              "lemma": "σύ",
+              "tag": "P-2DS",
+              "formTag": "P-2DS",
+              "parse": "Personal pronoun · second person · dative · singular",
+              "gloss": "you",
+              "strongs": "G4771"
+            },
+            {
+              "lemma": "δεῖ",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "it is necessary, inevitable",
+              "strongs": "G1163"
+            },
+            {
+              "lemma": "σύ",
+              "tag": "P-2AP",
+              "formTag": "P-2AP",
+              "parse": "Personal pronoun · second person · accusative · plural",
+              "gloss": "you",
+              "strongs": "G4771"
+            },
+            {
+              "lemma": "γεννάω",
+              "tag": "V-APN",
+              "formTag": "V-APN",
+              "parse": "Verb · aorist · passive · infinitive",
+              "gloss": "I beget, bring forth, give birth to",
+              "strongs": "G1080"
+            },
+            {
+              "lemma": "ἄνωθεν",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "from above, from the beginning, again",
+              "strongs": "G509"
+            }
+          ]
+        },
+        {
+          "id": "john-3-8",
+          "verse": 8,
+          "greek": "τὸ πνεῦμα ὅπου θέλει πνεῖ, καὶ τὴν φωνὴν αὐτοῦ ἀκούεις, ἀλλ’ οὐκ οἶδας πόθεν ἔρχεται καὶ ποῦ ὑπάγει· οὕτως ἐστὶν πᾶς ὁ γεγεννημένος ἐκ τοῦ Πνεύματος.",
+          "english": "The wind blows where it wishes, and you hear its sound, but you do not know where it comes from or where it goes. So it is with everyone born of the Spirit.",
+          "morphology": [
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSN",
+              "formTag": "T-NSN",
+              "parse": "Definite article · nominative · singular · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "πνεῦμα",
+              "tag": "N-NSN",
+              "formTag": "N-NSN",
+              "parse": "Noun · nominative · singular · neuter",
+              "gloss": "wind, breath, spirit",
+              "strongs": "G4151"
+            },
+            {
+              "lemma": "ὅπου",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "where, whither",
+              "strongs": "G3699"
+            },
+            {
+              "lemma": "θέλω",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I will, wish, desire",
+              "strongs": "G2309"
+            },
+            {
+              "lemma": "πνέω",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I blow",
+              "strongs": "G4154"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASF",
+              "formTag": "T-ASF",
+              "parse": "Definite article · accusative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "φωνή",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "a sound, noise, voice",
+              "strongs": "G5456"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-GSN",
+              "formTag": "P-GSN",
+              "parse": "Personal pronoun · genitive · singular · neuter",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "ἀκούω",
+              "tag": "V-PAI-2S",
+              "formTag": "V-PAI-2S",
+              "parse": "Verb · present · active · indicative · second person · singular",
+              "gloss": "I hear, listen",
+              "strongs": "G191"
+            },
+            {
+              "lemma": "ἀλλά",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "but, except",
+              "strongs": "G235"
+            },
+            {
+              "lemma": "οὐ",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "no, not",
+              "strongs": "G3756"
+            },
+            {
+              "lemma": "οἶδα",
+              "tag": "V-RAI-2S",
+              "formTag": "V-RAI-2S",
+              "parse": "Verb · perfect · active · indicative · second person · singular",
+              "gloss": "I know, remember",
+              "strongs": "G1492"
+            },
+            {
+              "lemma": "πόθεν",
+              "tag": "ADV-I",
+              "formTag": "ADV-I",
+              "parse": "Adverb · interrogative",
+              "gloss": "whence",
+              "strongs": "G4159"
+            },
+            {
+              "lemma": "ἔρχομαι",
+              "tag": "V-PNI-3S",
+              "formTag": "V-PNI-3S",
+              "parse": "Verb · present · middle/passive deponent · indicative · third person · singular",
+              "gloss": "I come, go",
+              "strongs": "G2064"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "ποῦ",
+              "tag": "ADV-I",
+              "formTag": "ADV-I",
+              "parse": "Adverb · interrogative",
+              "gloss": "where, whither",
+              "strongs": "G4226"
+            },
+            {
+              "lemma": "ὑπάγω",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I go away, depart",
+              "strongs": "G5217"
+            },
+            {
+              "lemma": "οὕτω",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "thus, so, in this manner",
+              "strongs": "G3779"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "πᾶς",
+              "tag": "A-NSM",
+              "formTag": "A-NSM",
+              "parse": "Adjective · nominative · singular · masculine",
+              "gloss": "all, the whole, every kind of",
+              "strongs": "G3956"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "γεννάω",
+              "tag": "V-RPP-NSM",
+              "formTag": "V-RPP-NSM",
+              "parse": "Verb · perfect · passive · participle · nominative · singular · masculine",
+              "gloss": "I beget, bring forth, give birth to",
+              "strongs": "G1080"
+            },
+            {
+              "lemma": "ἐκ",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "from out, out from among, from",
+              "strongs": "G1537"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSN",
+              "formTag": "T-GSN",
+              "parse": "Definite article · genitive · singular · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "πνεῦμα",
+              "tag": "N-GSN",
+              "formTag": "N-GSN",
+              "parse": "Noun · genitive · singular · neuter",
+              "gloss": "wind, breath, spirit",
+              "strongs": "G4151"
+            }
+          ]
+        },
+        {
+          "id": "john-3-9",
+          "verse": 9,
+          "greek": "ἀπεκρίθη Νικόδημος καὶ εἶπεν αὐτῷ Πῶς δύναται ταῦτα γενέσθαι;",
+          "english": "Nicodemus answered and said to him, ‘How can these things happen?’",
+          "morphology": [
+            {
+              "lemma": "ἀποκρίνομαι",
+              "tag": "V-ADI-3S",
+              "formTag": "V-ADI-3S",
+              "parse": "Verb · aorist · middle deponent · indicative · third person · singular",
+              "gloss": "I answer, reply",
+              "strongs": "G611"
+            },
+            {
+              "lemma": "Νικόδημος",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "Nicodemus",
+              "strongs": "G3530"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "λέγω",
+              "tag": "V-2AAI-3S",
+              "formTag": "V-2AAI-3S",
+              "parse": "Verb · second aorist · active · indicative · third person · singular",
+              "gloss": "I say, speak",
+              "strongs": "G3004"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-DSM",
+              "formTag": "P-DSM",
+              "parse": "Personal pronoun · dative · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "πῶς",
+              "tag": "ADV-I",
+              "formTag": "ADV-I",
+              "parse": "Adverb · interrogative",
+              "gloss": "how, in what manner",
+              "strongs": "G4459"
+            },
+            {
+              "lemma": "δύναμαι",
+              "tag": "V-PNI-3S",
+              "formTag": "V-PNI-3S",
+              "parse": "Verb · present · middle/passive deponent · indicative · third person · singular",
+              "gloss": "I am powerful, am able",
+              "strongs": "G1410"
+            },
+            {
+              "lemma": "οὗτος",
+              "tag": "D-NPN",
+              "formTag": "D-NPN",
+              "parse": "Demonstrative pronoun · nominative · plural · neuter",
+              "gloss": "this, he, she, it",
+              "strongs": "G3778"
+            },
+            {
+              "lemma": "γίνομαι",
+              "tag": "V-2ADN",
+              "formTag": "V-2ADN",
+              "parse": "Verb · second aorist · middle deponent · infinitive",
+              "gloss": "I come into being, am born",
+              "strongs": "G1096"
+            }
+          ]
+        },
+        {
+          "id": "john-3-10",
+          "verse": 10,
+          "greek": "ἀπεκρίθη Ἰησοῦς καὶ εἶπεν αὐτῷ Σὺ εἶ ὁ διδάσκαλος τοῦ Ἰσραὴλ καὶ ταῦτα οὐ γινώσκεις;",
+          "english": "Jesus answered and said to him, ‘Are you the teacher of Israel and yet do not understand these things?’",
+          "morphology": [
+            {
+              "lemma": "ἀποκρίνομαι",
+              "tag": "V-ADI-3S",
+              "formTag": "V-ADI-3S",
+              "parse": "Verb · aorist · middle deponent · indicative · third person · singular",
+              "gloss": "I answer, reply",
+              "strongs": "G611"
+            },
+            {
+              "lemma": "Ἰησοῦς",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "Jesus",
+              "strongs": "G2424"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "λέγω",
+              "tag": "V-2AAI-3S",
+              "formTag": "V-2AAI-3S",
+              "parse": "Verb · second aorist · active · indicative · third person · singular",
+              "gloss": "I say, speak",
+              "strongs": "G3004"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-DSM",
+              "formTag": "P-DSM",
+              "parse": "Personal pronoun · dative · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "σύ",
+              "tag": "P-2NS",
+              "formTag": "P-2NS",
+              "parse": "Personal pronoun · second person · nominative · singular",
+              "gloss": "you",
+              "strongs": "G4771"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAI-2S",
+              "formTag": "V-PAI-2S",
+              "parse": "Verb · present · active · indicative · second person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "διδάσκαλος",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "a teacher",
+              "strongs": "G1320"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSM",
+              "formTag": "T-GSM",
+              "parse": "Definite article · genitive · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "Ἰσραήλ",
+              "tag": "N-PRI",
+              "formTag": "N-PRI",
+              "parse": "Proper noun · indeclinable",
+              "gloss": "Israel",
+              "strongs": "G2474"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "οὗτος",
+              "tag": "D-APN",
+              "formTag": "D-APN",
+              "parse": "Demonstrative pronoun · accusative · plural · neuter",
+              "gloss": "this, he, she, it",
+              "strongs": "G3778"
+            },
+            {
+              "lemma": "οὐ",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "no, not",
+              "strongs": "G3756"
+            },
+            {
+              "lemma": "γινώσκω",
+              "tag": "V-PAI-2S",
+              "formTag": "V-PAI-2S",
+              "parse": "Verb · present · active · indicative · second person · singular",
+              "gloss": "I come to know, learn, realize",
+              "strongs": "G1097"
+            }
+          ]
+        },
+        {
+          "id": "john-3-11",
+          "verse": 11,
+          "greek": "ἀμὴν ἀμὴν λέγω σοι ὅτι ὃ οἴδαμεν λαλοῦμεν καὶ ὃ ἑωράκαμεν μαρτυροῦμεν, καὶ τὴν μαρτυρίαν ἡμῶν οὐ λαμβάνετε.",
+          "english": "Truly, truly, I say to you, we speak what we know and testify to what we have seen, and you do not receive our testimony.",
+          "morphology": [
+            {
+              "lemma": "ἀμήν",
+              "tag": "HEB",
+              "formTag": "HEB",
+              "parse": "Hebrew loanword",
+              "gloss": "verily, truly, amen, so let it be",
+              "strongs": "G281"
+            },
+            {
+              "lemma": "ἀμήν",
+              "tag": "HEB",
+              "formTag": "HEB",
+              "parse": "Hebrew loanword",
+              "gloss": "verily, truly, amen, so let it be",
+              "strongs": "G281"
+            },
+            {
+              "lemma": "λέγω",
+              "tag": "V-PAI-1S",
+              "formTag": "V-PAI-1S",
+              "parse": "Verb · present · active · indicative · first person · singular",
+              "gloss": "I say, speak",
+              "strongs": "G3004"
+            },
+            {
+              "lemma": "σύ",
+              "tag": "P-2DS",
+              "formTag": "P-2DS",
+              "parse": "Personal pronoun · second person · dative · singular",
+              "gloss": "you",
+              "strongs": "G4771"
+            },
+            {
+              "lemma": "ὅτι",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "that, since, because",
+              "strongs": "G3754"
+            },
+            {
+              "lemma": "ὅς",
+              "tag": "R-ASN",
+              "formTag": "R-ASN",
+              "parse": "Relative pronoun · accusative · singular · neuter",
+              "gloss": "who, which, what, that",
+              "strongs": "G3739"
+            },
+            {
+              "lemma": "οἶδα",
+              "tag": "V-RAI-1P",
+              "formTag": "V-RAI-1P",
+              "parse": "Verb · perfect · active · indicative · first person · plural",
+              "gloss": "I know, remember",
+              "strongs": "G1492"
+            },
+            {
+              "lemma": "λαλέω",
+              "tag": "V-PAI-1P",
+              "formTag": "V-PAI-1P",
+              "parse": "Verb · present · active · indicative · first person · plural",
+              "gloss": "I speak, say",
+              "strongs": "G2980"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "ὅς",
+              "tag": "R-ASN",
+              "formTag": "R-ASN",
+              "parse": "Relative pronoun · accusative · singular · neuter",
+              "gloss": "who, which, what, that",
+              "strongs": "G3739"
+            },
+            {
+              "lemma": "ὁράω",
+              "tag": "V-RAI-1P-ATT",
+              "formTag": "V-RAI-1P-ATT",
+              "parse": "Verb · perfect · active · indicative · first person · plural · Attic form",
+              "gloss": "I see, look upon, experience",
+              "strongs": "G3708"
+            },
+            {
+              "lemma": "μαρτυρέω",
+              "tag": "V-PAI-1P",
+              "formTag": "V-PAI-1P",
+              "parse": "Verb · present · active · indicative · first person · plural",
+              "gloss": "I witness, testify",
+              "strongs": "G3140"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASF",
+              "formTag": "T-ASF",
+              "parse": "Definite article · accusative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "μαρτυρία",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "witness, evidence, testimony",
+              "strongs": "G3141"
+            },
+            {
+              "lemma": "ἐγώ",
+              "tag": "P-1GP",
+              "formTag": "P-1GP",
+              "parse": "Personal pronoun · first person · genitive · plural",
+              "gloss": "I",
+              "strongs": "G1473"
+            },
+            {
+              "lemma": "οὐ",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "no, not",
+              "strongs": "G3756"
+            },
+            {
+              "lemma": "λαμβάνω",
+              "tag": "V-PAI-2P",
+              "formTag": "V-PAI-2P",
+              "parse": "Verb · present · active · indicative · second person · plural",
+              "gloss": "I receive, take",
+              "strongs": "G2983"
+            }
+          ]
+        },
+        {
+          "id": "john-3-12",
+          "verse": 12,
+          "greek": "εἰ τὰ ἐπίγεια εἶπον ὑμῖν καὶ οὐ πιστεύετε, πῶς ἐὰν εἴπω ὑμῖν τὰ ἐπουράνια πιστεύσετε;",
+          "english": "If I told you earthly things and you do not believe, how will you believe if I tell you heavenly things?",
+          "morphology": [
+            {
+              "lemma": "εἰ",
+              "tag": "COND",
+              "formTag": "COND",
+              "parse": "Conditional conjunction",
+              "gloss": "if",
+              "strongs": "G1487"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-APN",
+              "formTag": "T-APN",
+              "parse": "Definite article · accusative · plural · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἐπίγειος",
+              "tag": "A-APN",
+              "formTag": "A-APN",
+              "parse": "Adjective · accusative · plural · neuter",
+              "gloss": "earthly",
+              "strongs": "G1919"
+            },
+            {
+              "lemma": "λέγω",
+              "tag": "V-2AAI-1S",
+              "formTag": "V-2AAI-1S",
+              "parse": "Verb · second aorist · active · indicative · first person · singular",
+              "gloss": "I say, speak",
+              "strongs": "G3004"
+            },
+            {
+              "lemma": "σύ",
+              "tag": "P-2DP",
+              "formTag": "P-2DP",
+              "parse": "Personal pronoun · second person · dative · plural",
+              "gloss": "you",
+              "strongs": "G4771"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "οὐ",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "no, not",
+              "strongs": "G3756"
+            },
+            {
+              "lemma": "πιστεύω",
+              "tag": "V-PAI-2P",
+              "formTag": "V-PAI-2P",
+              "parse": "Verb · present · active · indicative · second person · plural",
+              "gloss": "I believe, have faith in",
+              "strongs": "G4100"
+            },
+            {
+              "lemma": "πῶς",
+              "tag": "ADV-I",
+              "formTag": "ADV-I",
+              "parse": "Adverb · interrogative",
+              "gloss": "how, in what manner",
+              "strongs": "G4459"
+            },
+            {
+              "lemma": "ἐάν",
+              "tag": "COND",
+              "formTag": "COND",
+              "parse": "Conditional conjunction",
+              "gloss": "if",
+              "strongs": "G1437"
+            },
+            {
+              "lemma": "λέγω",
+              "tag": "V-2AAS-1S",
+              "formTag": "V-2AAS-1S",
+              "parse": "Verb · second aorist · active · subjunctive · first person · singular",
+              "gloss": "I say, speak",
+              "strongs": "G3004"
+            },
+            {
+              "lemma": "σύ",
+              "tag": "P-2DP",
+              "formTag": "P-2DP",
+              "parse": "Personal pronoun · second person · dative · plural",
+              "gloss": "you",
+              "strongs": "G4771"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-APN",
+              "formTag": "T-APN",
+              "parse": "Definite article · accusative · plural · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἐπουράνιος",
+              "tag": "A-APN",
+              "formTag": "A-APN",
+              "parse": "Adjective · accusative · plural · neuter",
+              "gloss": "heavenly, celestial",
+              "strongs": "G2032"
+            },
+            {
+              "lemma": "πιστεύω",
+              "tag": "V-FAI-2P",
+              "formTag": "V-FAI-2P",
+              "parse": "Verb · future · active · indicative · second person · plural",
+              "gloss": "I believe, have faith in",
+              "strongs": "G4100"
+            }
+          ]
+        },
+        {
+          "id": "john-3-13",
+          "verse": 13,
+          "greek": "καὶ οὐδεὶς ἀναβέβηκεν εἰς τὸν οὐρανὸν εἰ μὴ ὁ ἐκ τοῦ οὐρανοῦ καταβάς, ὁ Υἱὸς τοῦ ἀνθρώπου.",
+          "english": "And no one has ascended into heaven except the one who descended from heaven, the Son of Man.",
+          "morphology": [
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "οὐδείς",
+              "tag": "A-NSM-N",
+              "formTag": "A-NSM-N",
+              "parse": "Adjective · nominative · singular · masculine · negative",
+              "gloss": "no one, none, nothing",
+              "strongs": "G3762"
+            },
+            {
+              "lemma": "ἀναβαίνω",
+              "tag": "V-RAI-3S",
+              "formTag": "V-RAI-3S",
+              "parse": "Verb · perfect · active · indicative · third person · singular",
+              "gloss": "I go up, mount, ascend",
+              "strongs": "G305"
+            },
+            {
+              "lemma": "εἰς",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "into, in, among, till, for",
+              "strongs": "G1519"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASM",
+              "formTag": "T-ASM",
+              "parse": "Definite article · accusative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "οὐρανός",
+              "tag": "N-ASM",
+              "formTag": "N-ASM",
+              "parse": "Noun · accusative · singular · masculine",
+              "gloss": "the sky, the heaven",
+              "strongs": "G3772"
+            },
+            {
+              "lemma": "εἰ",
+              "tag": "COND",
+              "formTag": "COND",
+              "parse": "Conditional conjunction",
+              "gloss": "if",
+              "strongs": "G1487"
+            },
+            {
+              "lemma": "μή",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "not, lest",
+              "strongs": "G3361"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἐκ",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "from out, out from among, from",
+              "strongs": "G1537"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSM",
+              "formTag": "T-GSM",
+              "parse": "Definite article · genitive · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "οὐρανός",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "the sky, the heaven",
+              "strongs": "G3772"
+            },
+            {
+              "lemma": "καταβαίνω",
+              "tag": "V-2AAP-NSM",
+              "formTag": "V-2AAP-NSM",
+              "parse": "Verb · second aorist · active · participle · nominative · singular · masculine",
+              "gloss": "I go down, come down",
+              "strongs": "G2597"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "υἱός",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "a son, descendent",
+              "strongs": "G5207"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSM",
+              "formTag": "T-GSM",
+              "parse": "Definite article · genitive · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἄνθρωπος",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "a man, one of the human race",
+              "strongs": "G444"
+            }
+          ]
+        },
+        {
+          "id": "john-3-14",
+          "verse": 14,
+          "greek": "καὶ καθὼς Μωϋσῆς ὕψωσεν τὸν ὄφιν ἐν τῇ ἐρήμῳ, οὕτως ὑψωθῆναι δεῖ τὸν Υἱὸν τοῦ ἀνθρώπου,",
+          "english": "And just as Moses lifted up the serpent in the wilderness, so the Son of Man must be lifted up,",
+          "morphology": [
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "καθώς",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "just as, as",
+              "strongs": "G2531"
+            },
+            {
+              "lemma": "Μωϋσῆς",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "Moses",
+              "strongs": "G3475"
+            },
+            {
+              "lemma": "ὑψόω",
+              "tag": "V-AAI-3S",
+              "formTag": "V-AAI-3S",
+              "parse": "Verb · aorist · active · indicative · third person · singular",
+              "gloss": "I lift up, exalt",
+              "strongs": "G5312"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASM",
+              "formTag": "T-ASM",
+              "parse": "Definite article · accusative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ὄφις",
+              "tag": "N-ASM",
+              "formTag": "N-ASM",
+              "parse": "Noun · accusative · singular · masculine",
+              "gloss": "a serpent",
+              "strongs": "G3789"
+            },
+            {
+              "lemma": "ἐν",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "in, on, among",
+              "strongs": "G1722"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-DSF",
+              "formTag": "T-DSF",
+              "parse": "Definite article · dative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἔρημος",
+              "tag": "A-DSF",
+              "formTag": "A-DSF",
+              "parse": "Adjective · dative · singular · feminine",
+              "gloss": "deserted, desolate, a desert",
+              "strongs": "G2048"
+            },
+            {
+              "lemma": "οὕτω",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "thus, so, in this manner",
+              "strongs": "G3779"
+            },
+            {
+              "lemma": "ὑψόω",
+              "tag": "V-APN",
+              "formTag": "V-APN",
+              "parse": "Verb · aorist · passive · infinitive",
+              "gloss": "I lift up, exalt",
+              "strongs": "G5312"
+            },
+            {
+              "lemma": "δεῖ",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "it is necessary, inevitable",
+              "strongs": "G1163"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASM",
+              "formTag": "T-ASM",
+              "parse": "Definite article · accusative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "υἱός",
+              "tag": "N-ASM",
+              "formTag": "N-ASM",
+              "parse": "Noun · accusative · singular · masculine",
+              "gloss": "a son, descendent",
+              "strongs": "G5207"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSM",
+              "formTag": "T-GSM",
+              "parse": "Definite article · genitive · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἄνθρωπος",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "a man, one of the human race",
+              "strongs": "G444"
+            }
+          ]
+        },
+        {
+          "id": "john-3-15",
+          "verse": 15,
+          "greek": "ἵνα πᾶς ὁ πιστεύων ἐν αὐτῷ ἔχῃ ζωὴν αἰώνιον.",
+          "english": "so that everyone who believes may have eternal life in him.",
+          "morphology": [
+            {
+              "lemma": "ἵνα",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "in order that, so that",
+              "strongs": "G2443"
+            },
+            {
+              "lemma": "πᾶς",
+              "tag": "A-NSM",
+              "formTag": "A-NSM",
+              "parse": "Adjective · nominative · singular · masculine",
+              "gloss": "all, the whole, every kind of",
+              "strongs": "G3956"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "πιστεύω",
+              "tag": "V-PAP-NSM",
+              "formTag": "V-PAP-NSM",
+              "parse": "Verb · present · active · participle · nominative · singular · masculine",
+              "gloss": "I believe, have faith in",
+              "strongs": "G4100"
+            },
+            {
+              "lemma": "ἐν",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "in, on, among",
+              "strongs": "G1722"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-DSM",
+              "formTag": "P-DSM",
+              "parse": "Personal pronoun · dative · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "ἔχω",
+              "tag": "V-PAS-3S",
+              "formTag": "V-PAS-3S",
+              "parse": "Verb · present · active · subjunctive · third person · singular",
+              "gloss": "I have, hold, possess",
+              "strongs": "G2192"
+            },
+            {
+              "lemma": "ζωή",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "life",
+              "strongs": "G2222"
+            },
+            {
+              "lemma": "αἰώνιος",
+              "tag": "A-ASF",
+              "formTag": "A-ASF",
+              "parse": "Adjective · accusative · singular · feminine",
+              "gloss": "eternal, unending",
+              "strongs": "G166"
+            }
+          ]
+        },
+        {
+          "id": "john-3-16",
+          "verse": 16,
+          "greek": "Οὕτως γὰρ ἠγάπησεν ὁ Θεὸς τὸν κόσμον, ὥστε τὸν Υἱὸν τὸν μονογενῆ ἔδωκεν, ἵνα πᾶς ὁ πιστεύων εἰς αὐτὸν μὴ ἀπόληται ἀλλ’ ἔχῃ ζωὴν αἰώνιον.",
+          "english": "For God loved the world in this way: he gave his unique Son, so that everyone believing in him might not perish but have eternal life.",
+          "morphology": [
+            {
+              "lemma": "οὕτω",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "thus, so, in this manner",
+              "strongs": "G3779"
+            },
+            {
+              "lemma": "γάρ",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "for",
+              "strongs": "G1063"
+            },
+            {
+              "lemma": "ἀγαπάω",
+              "tag": "V-AAI-3S",
+              "formTag": "V-AAI-3S",
+              "parse": "Verb · aorist · active · indicative · third person · singular",
+              "gloss": "I love",
+              "strongs": "G25"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "θεός",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "God, a god",
+              "strongs": "G2316"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASM",
+              "formTag": "T-ASM",
+              "parse": "Definite article · accusative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "κόσμος",
+              "tag": "N-ASM",
+              "formTag": "N-ASM",
+              "parse": "Noun · accusative · singular · masculine",
+              "gloss": "the world, universe",
+              "strongs": "G2889"
+            },
+            {
+              "lemma": "ὥστε",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "so that, therefore",
+              "strongs": "G5620"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASM",
+              "formTag": "T-ASM",
+              "parse": "Definite article · accusative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "υἱός",
+              "tag": "N-ASM",
+              "formTag": "N-ASM",
+              "parse": "Noun · accusative · singular · masculine",
+              "gloss": "a son, descendent",
+              "strongs": "G5207"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASM",
+              "formTag": "T-ASM",
+              "parse": "Definite article · accusative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "μονογενής",
+              "tag": "A-ASM",
+              "formTag": "A-ASM",
+              "parse": "Adjective · accusative · singular · masculine",
+              "gloss": "only, only-begotten, unique",
+              "strongs": "G3439"
+            },
+            {
+              "lemma": "δίδωμι",
+              "tag": "V-AAI-3S",
+              "formTag": "V-AAI-3S",
+              "parse": "Verb · aorist · active · indicative · third person · singular",
+              "gloss": "I offer, give",
+              "strongs": "G1325"
+            },
+            {
+              "lemma": "ἵνα",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "in order that, so that",
+              "strongs": "G2443"
+            },
+            {
+              "lemma": "πᾶς",
+              "tag": "A-NSM",
+              "formTag": "A-NSM",
+              "parse": "Adjective · nominative · singular · masculine",
+              "gloss": "all, the whole, every kind of",
+              "strongs": "G3956"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "πιστεύω",
+              "tag": "V-PAP-NSM",
+              "formTag": "V-PAP-NSM",
+              "parse": "Verb · present · active · participle · nominative · singular · masculine",
+              "gloss": "I believe, have faith in",
+              "strongs": "G4100"
+            },
+            {
+              "lemma": "εἰς",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "into, in, among, till, for",
+              "strongs": "G1519"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-ASM",
+              "formTag": "P-ASM",
+              "parse": "Personal pronoun · accusative · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "μή",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "not, lest",
+              "strongs": "G3361"
+            },
+            {
+              "lemma": "ἀπόλλυμι",
+              "tag": "V-2AMS-3S",
+              "formTag": "V-2AMS-3S",
+              "parse": "Verb · second aorist · middle · subjunctive · third person · singular",
+              "gloss": "I destroy, lose, am perishing",
+              "strongs": "G622"
+            },
+            {
+              "lemma": "ἀλλά",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "but, except",
+              "strongs": "G235"
+            },
+            {
+              "lemma": "ἔχω",
+              "tag": "V-PAS-3S",
+              "formTag": "V-PAS-3S",
+              "parse": "Verb · present · active · subjunctive · third person · singular",
+              "gloss": "I have, hold, possess",
+              "strongs": "G2192"
+            },
+            {
+              "lemma": "ζωή",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "life",
+              "strongs": "G2222"
+            },
+            {
+              "lemma": "αἰώνιος",
+              "tag": "A-ASF",
+              "formTag": "A-ASF",
+              "parse": "Adjective · accusative · singular · feminine",
+              "gloss": "eternal, unending",
+              "strongs": "G166"
+            }
+          ]
+        },
+        {
+          "id": "john-3-17",
+          "verse": 17,
+          "greek": "οὐ γὰρ ἀπέστειλεν ὁ Θεὸς τὸν Υἱὸν εἰς τὸν κόσμον ἵνα κρίνῃ τὸν κόσμον, ἀλλ’ ἵνα σωθῇ ὁ κόσμος δι’ αὐτοῦ.",
+          "english": "For God did not send the Son into the world to judge the world, but so that the world might be saved through him.",
+          "morphology": [
+            {
+              "lemma": "οὐ",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "no, not",
+              "strongs": "G3756"
+            },
+            {
+              "lemma": "γάρ",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "for",
+              "strongs": "G1063"
+            },
+            {
+              "lemma": "ἀποστέλλω",
+              "tag": "V-AAI-3S",
+              "formTag": "V-AAI-3S",
+              "parse": "Verb · aorist · active · indicative · third person · singular",
+              "gloss": "I send forth, send, send away, dismiss",
+              "strongs": "G649"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "θεός",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "God, a god",
+              "strongs": "G2316"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASM",
+              "formTag": "T-ASM",
+              "parse": "Definite article · accusative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "υἱός",
+              "tag": "N-ASM",
+              "formTag": "N-ASM",
+              "parse": "Noun · accusative · singular · masculine",
+              "gloss": "a son, descendent",
+              "strongs": "G5207"
+            },
+            {
+              "lemma": "εἰς",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "into, in, among, till, for",
+              "strongs": "G1519"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASM",
+              "formTag": "T-ASM",
+              "parse": "Definite article · accusative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "κόσμος",
+              "tag": "N-ASM",
+              "formTag": "N-ASM",
+              "parse": "Noun · accusative · singular · masculine",
+              "gloss": "the world, universe",
+              "strongs": "G2889"
+            },
+            {
+              "lemma": "ἵνα",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "in order that, so that",
+              "strongs": "G2443"
+            },
+            {
+              "lemma": "κρίνω",
+              "tag": "V-PAS-3S",
+              "formTag": "V-PAS-3S",
+              "parse": "Verb · present · active · subjunctive · third person · singular",
+              "gloss": "I judge, decide, think good",
+              "strongs": "G2919"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASM",
+              "formTag": "T-ASM",
+              "parse": "Definite article · accusative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "κόσμος",
+              "tag": "N-ASM",
+              "formTag": "N-ASM",
+              "parse": "Noun · accusative · singular · masculine",
+              "gloss": "the world, universe",
+              "strongs": "G2889"
+            },
+            {
+              "lemma": "ἀλλά",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "but, except",
+              "strongs": "G235"
+            },
+            {
+              "lemma": "ἵνα",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "in order that, so that",
+              "strongs": "G2443"
+            },
+            {
+              "lemma": "σῴζω",
+              "tag": "V-APS-3S",
+              "formTag": "V-APS-3S",
+              "parse": "Verb · aorist · passive · subjunctive · third person · singular",
+              "gloss": "I save, heal",
+              "strongs": "G4982"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "κόσμος",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "the world, universe",
+              "strongs": "G2889"
+            },
+            {
+              "lemma": "διά",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "through, on account of",
+              "strongs": "G1223"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-GSM",
+              "formTag": "P-GSM",
+              "parse": "Personal pronoun · genitive · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            }
+          ]
+        },
+        {
+          "id": "john-3-18",
+          "verse": 18,
+          "greek": "ὁ πιστεύων εἰς αὐτὸν οὐ κρίνεται· ὁ μὴ πιστεύων ἤδη κέκριται, ὅτι μὴ πεπίστευκεν εἰς τὸ ὄνομα τοῦ μονογενοῦς Υἱοῦ τοῦ Θεοῦ.",
+          "english": "The one believing in him is not judged; the one not believing has already been judged, because he has not believed in the name of God's unique Son.",
+          "morphology": [
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "πιστεύω",
+              "tag": "V-PAP-NSM",
+              "formTag": "V-PAP-NSM",
+              "parse": "Verb · present · active · participle · nominative · singular · masculine",
+              "gloss": "I believe, have faith in",
+              "strongs": "G4100"
+            },
+            {
+              "lemma": "εἰς",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "into, in, among, till, for",
+              "strongs": "G1519"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-ASM",
+              "formTag": "P-ASM",
+              "parse": "Personal pronoun · accusative · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "οὐ",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "no, not",
+              "strongs": "G3756"
+            },
+            {
+              "lemma": "κρίνω",
+              "tag": "V-PPI-3S",
+              "formTag": "V-PEI-3S",
+              "parse": "Verb · present · passive · indicative · third person · singular",
+              "gloss": "I judge, decide, think good",
+              "strongs": "G2919"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "μή",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "not, lest",
+              "strongs": "G3361"
+            },
+            {
+              "lemma": "πιστεύω",
+              "tag": "V-PAP-NSM",
+              "formTag": "V-PAP-NSM",
+              "parse": "Verb · present · active · participle · nominative · singular · masculine",
+              "gloss": "I believe, have faith in",
+              "strongs": "G4100"
+            },
+            {
+              "lemma": "ἤδη",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "now, already",
+              "strongs": "G2235"
+            },
+            {
+              "lemma": "κρίνω",
+              "tag": "V-RPI-3S",
+              "formTag": "V-RPI-3S",
+              "parse": "Verb · perfect · passive · indicative · third person · singular",
+              "gloss": "I judge, decide, think good",
+              "strongs": "G2919"
+            },
+            {
+              "lemma": "ὅτι",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "that, since, because",
+              "strongs": "G3754"
+            },
+            {
+              "lemma": "μή",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "not, lest",
+              "strongs": "G3361"
+            },
+            {
+              "lemma": "πιστεύω",
+              "tag": "V-RAI-3S",
+              "formTag": "V-RAI-3S",
+              "parse": "Verb · perfect · active · indicative · third person · singular",
+              "gloss": "I believe, have faith in",
+              "strongs": "G4100"
+            },
+            {
+              "lemma": "εἰς",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "into, in, among, till, for",
+              "strongs": "G1519"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASN",
+              "formTag": "T-ASN",
+              "parse": "Definite article · accusative · singular · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ὄνομα",
+              "tag": "N-ASN",
+              "formTag": "N-ASN",
+              "parse": "Noun · accusative · singular · neuter",
+              "gloss": "name, character, reputation",
+              "strongs": "G3686"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSM",
+              "formTag": "T-GSM",
+              "parse": "Definite article · genitive · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "μονογενής",
+              "tag": "A-GSM",
+              "formTag": "A-GSM",
+              "parse": "Adjective · genitive · singular · masculine",
+              "gloss": "only, only-begotten, unique",
+              "strongs": "G3439"
+            },
+            {
+              "lemma": "υἱός",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "a son, descendent",
+              "strongs": "G5207"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSM",
+              "formTag": "T-GSM",
+              "parse": "Definite article · genitive · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "θεός",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "God, a god",
+              "strongs": "G2316"
+            }
+          ]
+        },
+        {
+          "id": "john-3-19",
+          "verse": 19,
+          "greek": "αὕτη δέ ἐστιν ἡ κρίσις, ὅτι τὸ φῶς ἐλήλυθεν εἰς τὸν κόσμον καὶ ἠγάπησαν οἱ ἄνθρωποι μᾶλλον τὸ σκότος ἢ τὸ φῶς· ἦν γὰρ αὐτῶν πονηρὰ τὰ ἔργα.",
+          "english": "And this is the judgment: the light has come into the world, and people loved the darkness rather than the light, because their deeds were evil.",
+          "morphology": [
+            {
+              "lemma": "οὗτος",
+              "tag": "D-NSF",
+              "formTag": "D-NSF",
+              "parse": "Demonstrative pronoun · nominative · singular · feminine",
+              "gloss": "this, he, she, it",
+              "strongs": "G3778"
+            },
+            {
+              "lemma": "δέ",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "but, on the other hand, and",
+              "strongs": "G1161"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSF",
+              "formTag": "T-NSF",
+              "parse": "Definite article · nominative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "κρίσις",
+              "tag": "N-NSF",
+              "formTag": "N-NSF",
+              "parse": "Noun · nominative · singular · feminine",
+              "gloss": "judging, divine judgment",
+              "strongs": "G2920"
+            },
+            {
+              "lemma": "ὅτι",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "that, since, because",
+              "strongs": "G3754"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSN",
+              "formTag": "T-NSN",
+              "parse": "Definite article · nominative · singular · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "φῶς",
+              "tag": "N-NSN",
+              "formTag": "N-NSN",
+              "parse": "Noun · nominative · singular · neuter",
+              "gloss": "light, a source of light",
+              "strongs": "G5457"
+            },
+            {
+              "lemma": "ἔρχομαι",
+              "tag": "V-2RAI-3S",
+              "formTag": "V-2RAI-3S",
+              "parse": "Verb · second perfect · active · indicative · third person · singular",
+              "gloss": "I come, go",
+              "strongs": "G2064"
+            },
+            {
+              "lemma": "εἰς",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "into, in, among, till, for",
+              "strongs": "G1519"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASM",
+              "formTag": "T-ASM",
+              "parse": "Definite article · accusative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "κόσμος",
+              "tag": "N-ASM",
+              "formTag": "N-ASM",
+              "parse": "Noun · accusative · singular · masculine",
+              "gloss": "the world, universe",
+              "strongs": "G2889"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "ἀγαπάω",
+              "tag": "V-AAI-3P",
+              "formTag": "V-AAI-3P",
+              "parse": "Verb · aorist · active · indicative · third person · plural",
+              "gloss": "I love",
+              "strongs": "G25"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NPM",
+              "formTag": "T-NPM",
+              "parse": "Definite article · nominative · plural · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἄνθρωπος",
+              "tag": "N-NPM",
+              "formTag": "N-NPM",
+              "parse": "Noun · nominative · plural · masculine",
+              "gloss": "a man, one of the human race",
+              "strongs": "G444"
+            },
+            {
+              "lemma": "μᾶλλον",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "more, rather",
+              "strongs": "G3123"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASN",
+              "formTag": "T-ASN",
+              "parse": "Definite article · accusative · singular · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "σκότος",
+              "tag": "N-ASN",
+              "formTag": "N-ASN",
+              "parse": "Noun · accusative · singular · neuter",
+              "gloss": "darkness",
+              "strongs": "G4655"
+            },
+            {
+              "lemma": "ἤ",
+              "tag": "PRT",
+              "formTag": "PRT",
+              "parse": "Particle",
+              "gloss": "or, than",
+              "strongs": "G2228"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASN",
+              "formTag": "T-ASN",
+              "parse": "Definite article · accusative · singular · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "φῶς",
+              "tag": "N-ASN",
+              "formTag": "N-ASN",
+              "parse": "Noun · accusative · singular · neuter",
+              "gloss": "light, a source of light",
+              "strongs": "G5457"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-IAI-3S",
+              "formTag": "V-IAI-3S",
+              "parse": "Verb · imperfect · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "γάρ",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "for",
+              "strongs": "G1063"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-GPM",
+              "formTag": "P-GPM",
+              "parse": "Personal pronoun · genitive · plural · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "πονηρός",
+              "tag": "A-NPN",
+              "formTag": "A-NPN",
+              "parse": "Adjective · nominative · plural · neuter",
+              "gloss": "evil, bad, wicked",
+              "strongs": "G4190"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NPN",
+              "formTag": "T-NPN",
+              "parse": "Definite article · nominative · plural · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἔργον",
+              "tag": "N-NPN",
+              "formTag": "N-NPN",
+              "parse": "Noun · nominative · plural · neuter",
+              "gloss": "work, labor, action, deed",
+              "strongs": "G2041"
+            }
+          ]
+        },
+        {
+          "id": "john-3-20",
+          "verse": 20,
+          "greek": "πᾶς γὰρ ὁ φαῦλα πράσσων μισεῖ τὸ φῶς καὶ οὐκ ἔρχεται πρὸς τὸ φῶς, ἵνα μὴ ἐλεγχθῇ τὰ ἔργα αὐτοῦ·",
+          "english": "For everyone who does wicked things hates the light and does not come to the light, lest his deeds be exposed.",
+          "morphology": [
+            {
+              "lemma": "πᾶς",
+              "tag": "A-NSM",
+              "formTag": "A-NSM",
+              "parse": "Adjective · nominative · singular · masculine",
+              "gloss": "all, the whole, every kind of",
+              "strongs": "G3956"
+            },
+            {
+              "lemma": "γάρ",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "for",
+              "strongs": "G1063"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "φαῦλος",
+              "tag": "A-APN",
+              "formTag": "A-APN",
+              "parse": "Adjective · accusative · plural · neuter",
+              "gloss": "worthless, wicked, base",
+              "strongs": "G5337"
+            },
+            {
+              "lemma": "πράσσω",
+              "tag": "V-PAP-NSM",
+              "formTag": "V-PAP-NSM",
+              "parse": "Verb · present · active · participle · nominative · singular · masculine",
+              "gloss": "I do, fare, require",
+              "strongs": "G4238"
+            },
+            {
+              "lemma": "μισέω",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I hate, detest",
+              "strongs": "G3404"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASN",
+              "formTag": "T-ASN",
+              "parse": "Definite article · accusative · singular · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "φῶς",
+              "tag": "N-ASN",
+              "formTag": "N-ASN",
+              "parse": "Noun · accusative · singular · neuter",
+              "gloss": "light, a source of light",
+              "strongs": "G5457"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "οὐ",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "no, not",
+              "strongs": "G3756"
+            },
+            {
+              "lemma": "ἔρχομαι",
+              "tag": "V-PNI-3S",
+              "formTag": "V-PNI-3S",
+              "parse": "Verb · present · middle/passive deponent · indicative · third person · singular",
+              "gloss": "I come, go",
+              "strongs": "G2064"
+            },
+            {
+              "lemma": "πρός",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "to, towards, with",
+              "strongs": "G4314"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASN",
+              "formTag": "T-ASN",
+              "parse": "Definite article · accusative · singular · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "φῶς",
+              "tag": "N-ASN",
+              "formTag": "N-ASN",
+              "parse": "Noun · accusative · singular · neuter",
+              "gloss": "light, a source of light",
+              "strongs": "G5457"
+            },
+            {
+              "lemma": "ἵνα",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "in order that, so that",
+              "strongs": "G2443"
+            },
+            {
+              "lemma": "μή",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "not, lest",
+              "strongs": "G3361"
+            },
+            {
+              "lemma": "ἐλέγχω",
+              "tag": "V-APS-3S",
+              "formTag": "V-APS-3S",
+              "parse": "Verb · aorist · passive · subjunctive · third person · singular",
+              "gloss": "I rebuke, expose",
+              "strongs": "G1651"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NPN",
+              "formTag": "T-NPN",
+              "parse": "Definite article · nominative · plural · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἔργον",
+              "tag": "N-NPN",
+              "formTag": "N-NPN",
+              "parse": "Noun · nominative · plural · neuter",
+              "gloss": "work, labor, action, deed",
+              "strongs": "G2041"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-GSM",
+              "formTag": "P-GSM",
+              "parse": "Personal pronoun · genitive · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            }
+          ]
+        },
+        {
+          "id": "john-3-21",
+          "verse": 21,
+          "greek": "ὁ δὲ ποιῶν τὴν ἀλήθειαν ἔρχεται πρὸς τὸ φῶς, ἵνα φανερωθῇ αὐτοῦ τὰ ἔργα ὅτι ἐν Θεῷ ἐστιν εἰργασμένα.",
+          "english": "But the one who does the truth comes to the light, so that his deeds may be made known as having been done in God.",
+          "morphology": [
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "δέ",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "but, on the other hand, and",
+              "strongs": "G1161"
+            },
+            {
+              "lemma": "ποιέω",
+              "tag": "V-PAP-NSM",
+              "formTag": "V-PAP-NSM",
+              "parse": "Verb · present · active · participle · nominative · singular · masculine",
+              "gloss": "I do, make",
+              "strongs": "G4160"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASF",
+              "formTag": "T-ASF",
+              "parse": "Definite article · accusative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἀλήθεια",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "truth",
+              "strongs": "G225"
+            },
+            {
+              "lemma": "ἔρχομαι",
+              "tag": "V-PNI-3S",
+              "formTag": "V-PNI-3S",
+              "parse": "Verb · present · middle/passive deponent · indicative · third person · singular",
+              "gloss": "I come, go",
+              "strongs": "G2064"
+            },
+            {
+              "lemma": "πρός",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "to, towards, with",
+              "strongs": "G4314"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASN",
+              "formTag": "T-ASN",
+              "parse": "Definite article · accusative · singular · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "φῶς",
+              "tag": "N-ASN",
+              "formTag": "N-ASN",
+              "parse": "Noun · accusative · singular · neuter",
+              "gloss": "light, a source of light",
+              "strongs": "G5457"
+            },
+            {
+              "lemma": "ἵνα",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "in order that, so that",
+              "strongs": "G2443"
+            },
+            {
+              "lemma": "φανερόω",
+              "tag": "V-APS-3S",
+              "formTag": "V-APS-3S",
+              "parse": "Verb · aorist · passive · subjunctive · third person · singular",
+              "gloss": "I make clear, visible, or manifest",
+              "strongs": "G5319"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-GSM",
+              "formTag": "P-GSM",
+              "parse": "Personal pronoun · genitive · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NPN",
+              "formTag": "T-NPN",
+              "parse": "Definite article · nominative · plural · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἔργον",
+              "tag": "N-NPN",
+              "formTag": "N-NPN",
+              "parse": "Noun · nominative · plural · neuter",
+              "gloss": "work, labor, action, deed",
+              "strongs": "G2041"
+            },
+            {
+              "lemma": "ὅτι",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "that, since, because",
+              "strongs": "G3754"
+            },
+            {
+              "lemma": "ἐν",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "in, on, among",
+              "strongs": "G1722"
+            },
+            {
+              "lemma": "θεός",
+              "tag": "N-DSM",
+              "formTag": "N-DSM",
+              "parse": "Noun · dative · singular · masculine",
+              "gloss": "God, a god",
+              "strongs": "G2316"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "ἐργάζομαι",
+              "tag": "V-RPP-NPN",
+              "formTag": "V-RPP-NPN",
+              "parse": "Verb · perfect · passive · participle · nominative · plural · neuter",
+              "gloss": "I word, trade, do",
+              "strongs": "G2038"
+            }
+          ]
+        },
+        {
+          "id": "john-3-22",
+          "verse": 22,
+          "greek": "Μετὰ ταῦτα ἦλθεν ὁ Ἰησοῦς καὶ οἱ μαθηταὶ αὐτοῦ εἰς τὴν Ἰουδαίαν γῆν, καὶ ἐκεῖ διέτριβεν μετ’ αὐτῶν καὶ ἐβάπτιζεν.",
+          "english": "After these things Jesus and his disciples went into the Judean countryside, and there he stayed with them and baptized.",
+          "morphology": [
+            {
+              "lemma": "μετά",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "with, after",
+              "strongs": "G3326"
+            },
+            {
+              "lemma": "οὗτος",
+              "tag": "D-APN",
+              "formTag": "D-APN",
+              "parse": "Demonstrative pronoun · accusative · plural · neuter",
+              "gloss": "this, he, she, it",
+              "strongs": "G3778"
+            },
+            {
+              "lemma": "ἔρχομαι",
+              "tag": "V-2AAI-3S",
+              "formTag": "V-2AAI-3S",
+              "parse": "Verb · second aorist · active · indicative · third person · singular",
+              "gloss": "I come, go",
+              "strongs": "G2064"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "Ἰησοῦς",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "Jesus",
+              "strongs": "G2424"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NPM",
+              "formTag": "T-NPM",
+              "parse": "Definite article · nominative · plural · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "μαθητής",
+              "tag": "N-NPM",
+              "formTag": "N-NPM",
+              "parse": "Noun · nominative · plural · masculine",
+              "gloss": "a learner, disciple, pupil",
+              "strongs": "G3101"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-GSM",
+              "formTag": "P-GSM",
+              "parse": "Personal pronoun · genitive · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "εἰς",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "into, in, among, till, for",
+              "strongs": "G1519"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASF",
+              "formTag": "T-ASF",
+              "parse": "Definite article · accusative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "Ἰουδαῖος",
+              "tag": "A-ASF",
+              "formTag": "A-ASF",
+              "parse": "Adjective · accusative · singular · feminine",
+              "gloss": "Jewish",
+              "strongs": "G2453"
+            },
+            {
+              "lemma": "γῆ",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "the earth, soil, land",
+              "strongs": "G1093"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "ἐκεῖ",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "there, yonder, thither",
+              "strongs": "G1563"
+            },
+            {
+              "lemma": "διατρίβω",
+              "tag": "V-IAI-3S",
+              "formTag": "V-IAI-3S",
+              "parse": "Verb · imperfect · active · indicative · third person · singular",
+              "gloss": "I tarry, continue, stay",
+              "strongs": "G1304"
+            },
+            {
+              "lemma": "μετά",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "with, after",
+              "strongs": "G3326"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-GPM",
+              "formTag": "P-GPM",
+              "parse": "Personal pronoun · genitive · plural · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "βαπτίζω",
+              "tag": "V-IAI-3S",
+              "formTag": "V-IAI-3S",
+              "parse": "Verb · imperfect · active · indicative · third person · singular",
+              "gloss": "I dip, submerge, baptize",
+              "strongs": "G907"
+            }
+          ]
+        },
+        {
+          "id": "john-3-23",
+          "verse": 23,
+          "greek": "ἦν δὲ καὶ Ἰωάνης βαπτίζων ἐν Αἰνὼν ἐγγὺς τοῦ Σαλείμ, ὅτι ὕδατα πολλὰ ἦν ἐκεῖ, καὶ παρεγίνοντο καὶ ἐβαπτίζοντο·",
+          "english": "John was also baptizing in Aenon near Salim, because there was much water there; and people were coming and being baptized.",
+          "morphology": [
+            {
+              "lemma": "εἰμί",
+              "tag": "V-IAI-3S",
+              "formTag": "V-IAI-3S",
+              "parse": "Verb · imperfect · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "δέ",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "but, on the other hand, and",
+              "strongs": "G1161"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "Ἰωάννης",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "John",
+              "strongs": "G2491"
+            },
+            {
+              "lemma": "βαπτίζω",
+              "tag": "V-PAP-NSM",
+              "formTag": "V-PAP-NSM",
+              "parse": "Verb · present · active · participle · nominative · singular · masculine",
+              "gloss": "I dip, submerge, baptize",
+              "strongs": "G907"
+            },
+            {
+              "lemma": "ἐν",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "in, on, among",
+              "strongs": "G1722"
+            },
+            {
+              "lemma": "Αἰνών",
+              "tag": "N-PRI",
+              "formTag": "N-PRI",
+              "parse": "Proper noun · indeclinable",
+              "gloss": "Aenon",
+              "strongs": "G137"
+            },
+            {
+              "lemma": "ἐγγύς",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "near",
+              "strongs": "G1451"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSN",
+              "formTag": "T-GSN",
+              "parse": "Definite article · genitive · singular · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "Σαλείμ",
+              "tag": "N-PRI",
+              "formTag": "N-PRI",
+              "parse": "Proper noun · indeclinable",
+              "gloss": "Salim, a place near Aenon",
+              "strongs": "G4530"
+            },
+            {
+              "lemma": "ὅτι",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "that, since, because",
+              "strongs": "G3754"
+            },
+            {
+              "lemma": "ὕδωρ",
+              "tag": "N-NPN",
+              "formTag": "N-NPN",
+              "parse": "Noun · nominative · plural · neuter",
+              "gloss": "water",
+              "strongs": "G5204"
+            },
+            {
+              "lemma": "πολύς",
+              "tag": "A-NPN",
+              "formTag": "A-NPN",
+              "parse": "Adjective · nominative · plural · neuter",
+              "gloss": "much, many, often",
+              "strongs": "G4183"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-IAI-3S",
+              "formTag": "V-IAI-3S",
+              "parse": "Verb · imperfect · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "ἐκεῖ",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "there, yonder, thither",
+              "strongs": "G1563"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "παραγίνομαι",
+              "tag": "V-IDI-3P",
+              "formTag": "V-INI-3P",
+              "parse": "Verb · imperfect · middle deponent · indicative · third person · plural",
+              "gloss": "I appear, come, arrive at",
+              "strongs": "G3854"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "βαπτίζω",
+              "tag": "V-IPI-3P",
+              "formTag": "V-IEI-3P",
+              "parse": "Verb · imperfect · passive · indicative · third person · plural",
+              "gloss": "I dip, submerge, baptize",
+              "strongs": "G907"
+            }
+          ]
+        },
+        {
+          "id": "john-3-24",
+          "verse": 24,
+          "greek": "οὔπω γὰρ ἦν βεβλημένος εἰς τὴν φυλακὴν Ἰωάνης.",
+          "english": "For John had not yet been thrown into prison.",
+          "morphology": [
+            {
+              "lemma": "οὔπω",
+              "tag": "ADV-N",
+              "formTag": "ADV-N",
+              "parse": "Adverb · negative",
+              "gloss": "not yet",
+              "strongs": "G3768"
+            },
+            {
+              "lemma": "γάρ",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "for",
+              "strongs": "G1063"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-IAI-3S",
+              "formTag": "V-IAI-3S",
+              "parse": "Verb · imperfect · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "βάλλω",
+              "tag": "V-RPP-NSM",
+              "formTag": "V-RPP-NSM",
+              "parse": "Verb · perfect · passive · participle · nominative · singular · masculine",
+              "gloss": "I cast, throw, rush, put, place, drop",
+              "strongs": "G906"
+            },
+            {
+              "lemma": "εἰς",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "into, in, among, till, for",
+              "strongs": "G1519"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASF",
+              "formTag": "T-ASF",
+              "parse": "Definite article · accusative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "φυλακή",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "a watching, guard, prison, imprisonment",
+              "strongs": "G5438"
+            },
+            {
+              "lemma": "Ἰωάννης",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "John",
+              "strongs": "G2491"
+            }
+          ]
+        },
+        {
+          "id": "john-3-25",
+          "verse": 25,
+          "greek": "Ἐγένετο οὖν ζήτησις ἐκ τῶν μαθητῶν Ἰωάνου μετὰ Ἰουδαίου περὶ καθαρισμοῦ.",
+          "english": "Therefore a dispute arose between John's disciples and a Jew concerning purification.",
+          "morphology": [
+            {
+              "lemma": "γίνομαι",
+              "tag": "V-2ADI-3S",
+              "formTag": "V-2ADI-3S",
+              "parse": "Verb · second aorist · middle deponent · indicative · third person · singular",
+              "gloss": "I come into being, am born",
+              "strongs": "G1096"
+            },
+            {
+              "lemma": "οὖν",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "therefore, then",
+              "strongs": "G3767"
+            },
+            {
+              "lemma": "ζήτησις",
+              "tag": "N-NSF",
+              "formTag": "N-NSF",
+              "parse": "Noun · nominative · singular · feminine",
+              "gloss": "a question, debate, controversy",
+              "strongs": "G2214"
+            },
+            {
+              "lemma": "ἐκ",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "from out, out from among, from",
+              "strongs": "G1537"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GPM",
+              "formTag": "T-GPM",
+              "parse": "Definite article · genitive · plural · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "μαθητής",
+              "tag": "N-GPM",
+              "formTag": "N-GPM",
+              "parse": "Noun · genitive · plural · masculine",
+              "gloss": "a learner, disciple, pupil",
+              "strongs": "G3101"
+            },
+            {
+              "lemma": "Ἰωάννης",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "John",
+              "strongs": "G2491"
+            },
+            {
+              "lemma": "μετά",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "with, after",
+              "strongs": "G3326"
+            },
+            {
+              "lemma": "Ἰουδαῖος",
+              "tag": "A-GSM",
+              "formTag": "A-GSM",
+              "parse": "Adjective · genitive · singular · masculine",
+              "gloss": "Jewish",
+              "strongs": "G2453"
+            },
+            {
+              "lemma": "περί",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "about, concerning, around",
+              "strongs": "G4012"
+            },
+            {
+              "lemma": "καθαρισμός",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "cleansing, purifying, purification",
+              "strongs": "G2512"
+            }
+          ]
+        },
+        {
+          "id": "john-3-26",
+          "verse": 26,
+          "greek": "καὶ ἦλθον πρὸς τὸν Ἰωάνην καὶ εἶπαν αὐτῷ Ῥαββεί, ὃς ἦν μετὰ σοῦ πέραν τοῦ Ἰορδάνου, ᾧ σὺ μεμαρτύρηκας, ἴδε οὗτος βαπτίζει καὶ πάντες ἔρχονται πρὸς αὐτόν.",
+          "english": "And they came to John and said to him, ‘Rabbi, the one who was with you beyond the Jordan, to whom you have testified, look, he is baptizing, and everyone is coming to him!’",
+          "morphology": [
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "ἔρχομαι",
+              "tag": "V-2AAI-3P",
+              "formTag": "V-2AAI-3P",
+              "parse": "Verb · second aorist · active · indicative · third person · plural",
+              "gloss": "I come, go",
+              "strongs": "G2064"
+            },
+            {
+              "lemma": "πρός",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "to, towards, with",
+              "strongs": "G4314"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASM",
+              "formTag": "T-ASM",
+              "parse": "Definite article · accusative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "Ἰωάννης",
+              "tag": "N-ASM",
+              "formTag": "N-ASM",
+              "parse": "Noun · accusative · singular · masculine",
+              "gloss": "John",
+              "strongs": "G2491"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "λέγω",
+              "tag": "V-2AAI-3P",
+              "formTag": "V-2AAI-3P",
+              "parse": "Verb · second aorist · active · indicative · third person · plural",
+              "gloss": "I say, speak",
+              "strongs": "G3004"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-DSM",
+              "formTag": "P-DSM",
+              "parse": "Personal pronoun · dative · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "ῥαββί",
+              "tag": "HEB",
+              "formTag": "HEB",
+              "parse": "Hebrew loanword",
+              "gloss": "Rabbi, my master, teacher",
+              "strongs": "G4461"
+            },
+            {
+              "lemma": "ὅς",
+              "tag": "R-NSM",
+              "formTag": "R-NSM",
+              "parse": "Relative pronoun · nominative · singular · masculine",
+              "gloss": "who, which, what, that",
+              "strongs": "G3739"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-IAI-3S",
+              "formTag": "V-IAI-3S",
+              "parse": "Verb · imperfect · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "μετά",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "with, after",
+              "strongs": "G3326"
+            },
+            {
+              "lemma": "σύ",
+              "tag": "P-2GS",
+              "formTag": "P-2GS",
+              "parse": "Personal pronoun · second person · genitive · singular",
+              "gloss": "you",
+              "strongs": "G4771"
+            },
+            {
+              "lemma": "πέραν",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "over, beyond",
+              "strongs": "G4008"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSM",
+              "formTag": "T-GSM",
+              "parse": "Definite article · genitive · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "Ἰορδάνης",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "the Jordan",
+              "strongs": "G2446"
+            },
+            {
+              "lemma": "ὅς",
+              "tag": "R-DSM",
+              "formTag": "R-DSM",
+              "parse": "Relative pronoun · dative · singular · masculine",
+              "gloss": "who, which, what, that",
+              "strongs": "G3739"
+            },
+            {
+              "lemma": "σύ",
+              "tag": "P-2NS",
+              "formTag": "P-2NS",
+              "parse": "Personal pronoun · second person · nominative · singular",
+              "gloss": "you",
+              "strongs": "G4771"
+            },
+            {
+              "lemma": "μαρτυρέω",
+              "tag": "V-RAI-2S",
+              "formTag": "V-RAI-2S",
+              "parse": "Verb · perfect · active · indicative · second person · singular",
+              "gloss": "I witness, testify",
+              "strongs": "G3140"
+            },
+            {
+              "lemma": "ὁράω",
+              "tag": "V-2AAM-2S",
+              "formTag": "V-2AAM-2S",
+              "parse": "Verb · second aorist · active · imperative · second person · singular",
+              "gloss": "I see, look upon, experience",
+              "strongs": "G3708"
+            },
+            {
+              "lemma": "οὗτος",
+              "tag": "D-NSM",
+              "formTag": "D-NSM",
+              "parse": "Demonstrative pronoun · nominative · singular · masculine",
+              "gloss": "this, he, she, it",
+              "strongs": "G3778"
+            },
+            {
+              "lemma": "βαπτίζω",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I dip, submerge, baptize",
+              "strongs": "G907"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "πᾶς",
+              "tag": "A-NPM",
+              "formTag": "A-NPM",
+              "parse": "Adjective · nominative · plural · masculine",
+              "gloss": "all, the whole, every kind of",
+              "strongs": "G3956"
+            },
+            {
+              "lemma": "ἔρχομαι",
+              "tag": "V-PNI-3P",
+              "formTag": "V-PNI-3P",
+              "parse": "Verb · present · middle/passive deponent · indicative · third person · plural",
+              "gloss": "I come, go",
+              "strongs": "G2064"
+            },
+            {
+              "lemma": "πρός",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "to, towards, with",
+              "strongs": "G4314"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-ASM",
+              "formTag": "P-ASM",
+              "parse": "Personal pronoun · accusative · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            }
+          ]
+        },
+        {
+          "id": "john-3-27",
+          "verse": 27,
+          "greek": "ἀπεκρίθη Ἰωάνης καὶ εἶπεν Οὐ δύναται ἄνθρωπος λαμβάνειν οὐδὲν ἐὰν μὴ ᾖ δεδομένον αὐτῷ ἐκ τοῦ οὐρανοῦ.",
+          "english": "John answered and said, ‘A person cannot receive anything unless it has been given to him from heaven.’",
+          "morphology": [
+            {
+              "lemma": "ἀποκρίνομαι",
+              "tag": "V-ADI-3S",
+              "formTag": "V-ADI-3S",
+              "parse": "Verb · aorist · middle deponent · indicative · third person · singular",
+              "gloss": "I answer, reply",
+              "strongs": "G611"
+            },
+            {
+              "lemma": "Ἰωάννης",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "John",
+              "strongs": "G2491"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "λέγω",
+              "tag": "V-2AAI-3S",
+              "formTag": "V-2AAI-3S",
+              "parse": "Verb · second aorist · active · indicative · third person · singular",
+              "gloss": "I say, speak",
+              "strongs": "G3004"
+            },
+            {
+              "lemma": "οὐ",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "no, not",
+              "strongs": "G3756"
+            },
+            {
+              "lemma": "δύναμαι",
+              "tag": "V-PNI-3S",
+              "formTag": "V-PNI-3S",
+              "parse": "Verb · present · middle/passive deponent · indicative · third person · singular",
+              "gloss": "I am powerful, am able",
+              "strongs": "G1410"
+            },
+            {
+              "lemma": "ἄνθρωπος",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "a man, one of the human race",
+              "strongs": "G444"
+            },
+            {
+              "lemma": "λαμβάνω",
+              "tag": "V-PAN",
+              "formTag": "V-PAN",
+              "parse": "Verb · present · active · infinitive",
+              "gloss": "I receive, take",
+              "strongs": "G2983"
+            },
+            {
+              "lemma": "οὐδείς",
+              "tag": "A-ASN-N",
+              "formTag": "A-ASN-N",
+              "parse": "Adjective · accusative · singular · neuter · negative",
+              "gloss": "no one, none, nothing",
+              "strongs": "G3762"
+            },
+            {
+              "lemma": "ἐάν",
+              "tag": "COND",
+              "formTag": "COND",
+              "parse": "Conditional conjunction",
+              "gloss": "if",
+              "strongs": "G1437"
+            },
+            {
+              "lemma": "μή",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "not, lest",
+              "strongs": "G3361"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAS-3S",
+              "formTag": "V-PAS-3S",
+              "parse": "Verb · present · active · subjunctive · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "δίδωμι",
+              "tag": "V-RPP-NSN",
+              "formTag": "V-RPP-NSN",
+              "parse": "Verb · perfect · passive · participle · nominative · singular · neuter",
+              "gloss": "I offer, give",
+              "strongs": "G1325"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-DSM",
+              "formTag": "P-DSM",
+              "parse": "Personal pronoun · dative · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "ἐκ",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "from out, out from among, from",
+              "strongs": "G1537"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSM",
+              "formTag": "T-GSM",
+              "parse": "Definite article · genitive · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "οὐρανός",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "the sky, the heaven",
+              "strongs": "G3772"
+            }
+          ]
+        },
+        {
+          "id": "john-3-28",
+          "verse": 28,
+          "greek": "αὐτοὶ ὑμεῖς μοι μαρτυρεῖτε ὅτι εἶπον Οὐκ εἰμὶ ἐγὼ ὁ Χριστός, ἀλλ’ ὅτι Ἀπεσταλμένος εἰμὶ ἔμπροσθεν ἐκείνου.",
+          "english": "You yourselves testify for me that I said, ‘I am not the Christ,’ but that ‘I have been sent before him.’",
+          "morphology": [
+            {
+              "lemma": "αὐτός",
+              "tag": "P-NPM",
+              "formTag": "P-NPM",
+              "parse": "Personal pronoun · nominative · plural · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "σύ",
+              "tag": "P-2NP",
+              "formTag": "P-2NP",
+              "parse": "Personal pronoun · second person · nominative · plural",
+              "gloss": "you",
+              "strongs": "G4771"
+            },
+            {
+              "lemma": "ἐγώ",
+              "tag": "P-1DS",
+              "formTag": "P-1DS",
+              "parse": "Personal pronoun · first person · dative · singular",
+              "gloss": "I",
+              "strongs": "G1473"
+            },
+            {
+              "lemma": "μαρτυρέω",
+              "tag": "V-PAI-2P",
+              "formTag": "V-PAI-2P",
+              "parse": "Verb · present · active · indicative · second person · plural",
+              "gloss": "I witness, testify",
+              "strongs": "G3140"
+            },
+            {
+              "lemma": "ὅτι",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "that, since, because",
+              "strongs": "G3754"
+            },
+            {
+              "lemma": "λέγω",
+              "tag": "V-2AAI-1S",
+              "formTag": "V-2AAI-1S",
+              "parse": "Verb · second aorist · active · indicative · first person · singular",
+              "gloss": "I say, speak",
+              "strongs": "G3004"
+            },
+            {
+              "lemma": "οὐ",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "no, not",
+              "strongs": "G3756"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAI-1S",
+              "formTag": "V-PAI-1S",
+              "parse": "Verb · present · active · indicative · first person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "ἐγώ",
+              "tag": "P-1NS",
+              "formTag": "P-1NS",
+              "parse": "Personal pronoun · first person · nominative · singular",
+              "gloss": "I",
+              "strongs": "G1473"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "Χριστός",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "anointed, the Messiah, the Christ",
+              "strongs": "G5547"
+            },
+            {
+              "lemma": "ἀλλά",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "but, except",
+              "strongs": "G235"
+            },
+            {
+              "lemma": "ὅτι",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "that, since, because",
+              "strongs": "G3754"
+            },
+            {
+              "lemma": "ἀποστέλλω",
+              "tag": "V-RPP-NSM",
+              "formTag": "V-RPP-NSM",
+              "parse": "Verb · perfect · passive · participle · nominative · singular · masculine",
+              "gloss": "I send forth, send, send away, dismiss",
+              "strongs": "G649"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAI-1S",
+              "formTag": "V-PAI-1S",
+              "parse": "Verb · present · active · indicative · first person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "ἔμπροσθεν",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "in front, before the face",
+              "strongs": "G1715"
+            },
+            {
+              "lemma": "ἐκεῖνος",
+              "tag": "D-GSM",
+              "formTag": "D-GSM",
+              "parse": "Demonstrative pronoun · genitive · singular · masculine",
+              "gloss": "that, that one there, yonder",
+              "strongs": "G1565"
+            }
+          ]
+        },
+        {
+          "id": "john-3-29",
+          "verse": 29,
+          "greek": "Ὁ ἔχων τὴν νύμφην νυμφίος ἐστίν· ὁ δὲ φίλος τοῦ νυμφίου ὁ ἑστηκὼς καὶ ἀκούων αὐτοῦ, χαρᾷ χαίρει διὰ τὴν φωνὴν τοῦ νυμφίου. αὕτη οὖν ἡ χαρὰ ἡ ἐμὴ πεπλήρωται.",
+          "english": "The one who has the bride is the bridegroom; but the friend of the bridegroom, who stands and listens to him, rejoices greatly at the bridegroom's voice. Therefore this joy of mine has been made complete.",
+          "morphology": [
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἔχω",
+              "tag": "V-PAP-NSM",
+              "formTag": "V-PAP-NSM",
+              "parse": "Verb · present · active · participle · nominative · singular · masculine",
+              "gloss": "I have, hold, possess",
+              "strongs": "G2192"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASF",
+              "formTag": "T-ASF",
+              "parse": "Definite article · accusative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "νύμφη",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "a bride, daughter-in-law",
+              "strongs": "G3565"
+            },
+            {
+              "lemma": "νυμφίος",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "a bridegroom",
+              "strongs": "G3566"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "δέ",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "but, on the other hand, and",
+              "strongs": "G1161"
+            },
+            {
+              "lemma": "φίλος",
+              "tag": "A-NSM",
+              "formTag": "A-NSM",
+              "parse": "Adjective · nominative · singular · masculine",
+              "gloss": "friendly, a friend",
+              "strongs": "G5384"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSM",
+              "formTag": "T-GSM",
+              "parse": "Definite article · genitive · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "νυμφίος",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "a bridegroom",
+              "strongs": "G3566"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἵστημι",
+              "tag": "V-RAP-NSM",
+              "formTag": "V-RAP-NSM",
+              "parse": "Verb · perfect · active · participle · nominative · singular · masculine",
+              "gloss": "I cause to stand, stand",
+              "strongs": "G2476"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "ἀκούω",
+              "tag": "V-PAP-NSM",
+              "formTag": "V-PAP-NSM",
+              "parse": "Verb · present · active · participle · nominative · singular · masculine",
+              "gloss": "I hear, listen",
+              "strongs": "G191"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-GSM",
+              "formTag": "P-GSM",
+              "parse": "Personal pronoun · genitive · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "χαρά",
+              "tag": "N-DSF",
+              "formTag": "N-DSF",
+              "parse": "Noun · dative · singular · feminine",
+              "gloss": "joy, gladness",
+              "strongs": "G5479"
+            },
+            {
+              "lemma": "χαίρω",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I rejoice, am glad",
+              "strongs": "G5463"
+            },
+            {
+              "lemma": "διά",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "through, on account of",
+              "strongs": "G1223"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASF",
+              "formTag": "T-ASF",
+              "parse": "Definite article · accusative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "φωνή",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "a sound, noise, voice",
+              "strongs": "G5456"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSM",
+              "formTag": "T-GSM",
+              "parse": "Definite article · genitive · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "νυμφίος",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "a bridegroom",
+              "strongs": "G3566"
+            },
+            {
+              "lemma": "οὗτος",
+              "tag": "D-NSF",
+              "formTag": "D-NSF",
+              "parse": "Demonstrative pronoun · nominative · singular · feminine",
+              "gloss": "this, he, she, it",
+              "strongs": "G3778"
+            },
+            {
+              "lemma": "οὖν",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "therefore, then",
+              "strongs": "G3767"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSF",
+              "formTag": "T-NSF",
+              "parse": "Definite article · nominative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "χαρά",
+              "tag": "N-NSF",
+              "formTag": "N-NSF",
+              "parse": "Noun · nominative · singular · feminine",
+              "gloss": "joy, gladness",
+              "strongs": "G5479"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSF",
+              "formTag": "T-NSF",
+              "parse": "Definite article · nominative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἐμός",
+              "tag": "S-1SNSF",
+              "formTag": "S-1SNSF",
+              "parse": "Possessive pronoun · first person · singular possessor · nominative · singular · feminine",
+              "gloss": "mine",
+              "strongs": "G1699"
+            },
+            {
+              "lemma": "πληρόω",
+              "tag": "V-RPI-3S",
+              "formTag": "V-RPI-3S",
+              "parse": "Verb · perfect · passive · indicative · third person · singular",
+              "gloss": "I fill, fulfill, complete",
+              "strongs": "G4137"
+            }
+          ]
+        },
+        {
+          "id": "john-3-30",
+          "verse": 30,
+          "greek": "ἐκεῖνον δεῖ αὐξάνειν, ἐμὲ δὲ ἐλαττοῦσθαι.",
+          "english": "He must increase, but I must decrease.",
+          "morphology": [
+            {
+              "lemma": "ἐκεῖνος",
+              "tag": "D-ASM",
+              "formTag": "D-ASM",
+              "parse": "Demonstrative pronoun · accusative · singular · masculine",
+              "gloss": "that, that one there, yonder",
+              "strongs": "G1565"
+            },
+            {
+              "lemma": "δεῖ",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "it is necessary, inevitable",
+              "strongs": "G1163"
+            },
+            {
+              "lemma": "αὐξάνω",
+              "tag": "V-PAN",
+              "formTag": "V-PAN",
+              "parse": "Verb · present · active · infinitive",
+              "gloss": "I cause to increase, become greater, grow",
+              "strongs": "G837"
+            },
+            {
+              "lemma": "ἐγώ",
+              "tag": "P-1AS",
+              "formTag": "P-1AS",
+              "parse": "Personal pronoun · first person · accusative · singular",
+              "gloss": "I",
+              "strongs": "G1473"
+            },
+            {
+              "lemma": "δέ",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "but, on the other hand, and",
+              "strongs": "G1161"
+            },
+            {
+              "lemma": "ἐλαττόω",
+              "tag": "V-PPN",
+              "formTag": "V-PEN",
+              "parse": "Verb · present · passive · infinitive",
+              "gloss": "I make less, make inferior",
+              "strongs": "G1642"
+            }
+          ]
+        },
+        {
+          "id": "john-3-31",
+          "verse": 31,
+          "greek": "Ὁ ἄνωθεν ἐρχόμενος ἐπάνω πάντων ἐστίν· ὁ ὢν ἐκ τῆς γῆς ἐκ τῆς γῆς ἐστιν καὶ ἐκ τῆς γῆς λαλεῖ. ὁ ἐκ τοῦ οὐρανοῦ ἐρχόμενος ἐπάνω πάντων ἐστίν·",
+          "english": "The one coming from above is above all. The one who is from the earth is of the earth and speaks from the earth. The one coming from heaven is above all.",
+          "morphology": [
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἄνωθεν",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "from above, from the beginning, again",
+              "strongs": "G509"
+            },
+            {
+              "lemma": "ἔρχομαι",
+              "tag": "V-PNP-NSM",
+              "formTag": "V-PNP-NSM",
+              "parse": "Verb · present · middle/passive deponent · participle · nominative · singular · masculine",
+              "gloss": "I come, go",
+              "strongs": "G2064"
+            },
+            {
+              "lemma": "ἐπάνω",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "on the top, above, superior to",
+              "strongs": "G1883"
+            },
+            {
+              "lemma": "πᾶς",
+              "tag": "A-GPN",
+              "formTag": "A-GPN",
+              "parse": "Adjective · genitive · plural · neuter",
+              "gloss": "all, the whole, every kind of",
+              "strongs": "G3956"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAP-NSM",
+              "formTag": "V-PAP-NSM",
+              "parse": "Verb · present · active · participle · nominative · singular · masculine",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "ἐκ",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "from out, out from among, from",
+              "strongs": "G1537"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSF",
+              "formTag": "T-GSF",
+              "parse": "Definite article · genitive · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "γῆ",
+              "tag": "N-GSF",
+              "formTag": "N-GSF",
+              "parse": "Noun · genitive · singular · feminine",
+              "gloss": "the earth, soil, land",
+              "strongs": "G1093"
+            },
+            {
+              "lemma": "ἐκ",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "from out, out from among, from",
+              "strongs": "G1537"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSF",
+              "formTag": "T-GSF",
+              "parse": "Definite article · genitive · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "γῆ",
+              "tag": "N-GSF",
+              "formTag": "N-GSF",
+              "parse": "Noun · genitive · singular · feminine",
+              "gloss": "the earth, soil, land",
+              "strongs": "G1093"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "ἐκ",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "from out, out from among, from",
+              "strongs": "G1537"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSF",
+              "formTag": "T-GSF",
+              "parse": "Definite article · genitive · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "γῆ",
+              "tag": "N-GSF",
+              "formTag": "N-GSF",
+              "parse": "Noun · genitive · singular · feminine",
+              "gloss": "the earth, soil, land",
+              "strongs": "G1093"
+            },
+            {
+              "lemma": "λαλέω",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I speak, say",
+              "strongs": "G2980"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ἐκ",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "from out, out from among, from",
+              "strongs": "G1537"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSM",
+              "formTag": "T-GSM",
+              "parse": "Definite article · genitive · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "οὐρανός",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "the sky, the heaven",
+              "strongs": "G3772"
+            },
+            {
+              "lemma": "ἔρχομαι",
+              "tag": "V-PNP-NSM",
+              "formTag": "V-PNP-NSM",
+              "parse": "Verb · present · middle/passive deponent · participle · nominative · singular · masculine",
+              "gloss": "I come, go",
+              "strongs": "G2064"
+            },
+            {
+              "lemma": "ἐπάνω",
+              "tag": "ADV",
+              "formTag": "ADV",
+              "parse": "Adverb",
+              "gloss": "on the top, above, superior to",
+              "strongs": "G1883"
+            },
+            {
+              "lemma": "πᾶς",
+              "tag": "A-GPN",
+              "formTag": "A-GPN",
+              "parse": "Adjective · genitive · plural · neuter",
+              "gloss": "all, the whole, every kind of",
+              "strongs": "G3956"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            }
+          ]
+        },
+        {
+          "id": "john-3-32",
+          "verse": 32,
+          "greek": "ὃ ἑώρακεν καὶ ἤκουσεν, τοῦτο μαρτυρεῖ, καὶ τὴν μαρτυρίαν αὐτοῦ οὐδεὶς λαμβάνει.",
+          "english": "What he has seen and heard, this he testifies, and no one receives his testimony.",
+          "morphology": [
+            {
+              "lemma": "ὅς",
+              "tag": "R-ASN",
+              "formTag": "R-ASN",
+              "parse": "Relative pronoun · accusative · singular · neuter",
+              "gloss": "who, which, what, that",
+              "strongs": "G3739"
+            },
+            {
+              "lemma": "ὁράω",
+              "tag": "V-RAI-3S-ATT",
+              "formTag": "V-RAI-3S-ATT",
+              "parse": "Verb · perfect · active · indicative · third person · singular · Attic form",
+              "gloss": "I see, look upon, experience",
+              "strongs": "G3708"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "ἀκούω",
+              "tag": "V-AAI-3S",
+              "formTag": "V-AAI-3S",
+              "parse": "Verb · aorist · active · indicative · third person · singular",
+              "gloss": "I hear, listen",
+              "strongs": "G191"
+            },
+            {
+              "lemma": "οὗτος",
+              "tag": "D-ASN",
+              "formTag": "D-ASN",
+              "parse": "Demonstrative pronoun · accusative · singular · neuter",
+              "gloss": "this, he, she, it",
+              "strongs": "G3778"
+            },
+            {
+              "lemma": "μαρτυρέω",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I witness, testify",
+              "strongs": "G3140"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASF",
+              "formTag": "T-ASF",
+              "parse": "Definite article · accusative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "μαρτυρία",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "witness, evidence, testimony",
+              "strongs": "G3141"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-GSM",
+              "formTag": "P-GSM",
+              "parse": "Personal pronoun · genitive · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "οὐδείς",
+              "tag": "A-NSM-N",
+              "formTag": "A-NSM-N",
+              "parse": "Adjective · nominative · singular · masculine · negative",
+              "gloss": "no one, none, nothing",
+              "strongs": "G3762"
+            },
+            {
+              "lemma": "λαμβάνω",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I receive, take",
+              "strongs": "G2983"
+            }
+          ]
+        },
+        {
+          "id": "john-3-33",
+          "verse": 33,
+          "greek": "ὁ λαβὼν αὐτοῦ τὴν μαρτυρίαν ἐσφράγισεν ὅτι ὁ Θεὸς ἀληθής ἐστιν.",
+          "english": "The one who has received his testimony has set his seal that God is true.",
+          "morphology": [
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "λαμβάνω",
+              "tag": "V-2AAP-NSM",
+              "formTag": "V-2AAP-NSM",
+              "parse": "Verb · second aorist · active · participle · nominative · singular · masculine",
+              "gloss": "I receive, take",
+              "strongs": "G2983"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-GSM",
+              "formTag": "P-GSM",
+              "parse": "Personal pronoun · genitive · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASF",
+              "formTag": "T-ASF",
+              "parse": "Definite article · accusative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "μαρτυρία",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "witness, evidence, testimony",
+              "strongs": "G3141"
+            },
+            {
+              "lemma": "σφραγίζω",
+              "tag": "V-AAI-3S",
+              "formTag": "V-AAI-3S",
+              "parse": "Verb · aorist · active · indicative · third person · singular",
+              "gloss": "I set a seal upon",
+              "strongs": "G4972"
+            },
+            {
+              "lemma": "ὅτι",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "that, since, because",
+              "strongs": "G3754"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "θεός",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "God, a god",
+              "strongs": "G2316"
+            },
+            {
+              "lemma": "ἀληθής",
+              "tag": "A-NSM",
+              "formTag": "A-NSM",
+              "parse": "Adjective · nominative · singular · masculine",
+              "gloss": "unconcealed, true",
+              "strongs": "G227"
+            },
+            {
+              "lemma": "εἰμί",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I am, exist",
+              "strongs": "G1510"
+            }
+          ]
+        },
+        {
+          "id": "john-3-34",
+          "verse": 34,
+          "greek": "ὃν γὰρ ἀπέστειλεν ὁ Θεὸς τὰ ῥήματα τοῦ Θεοῦ λαλεῖ· οὐ γὰρ ἐκ μέτρου δίδωσιν τὸ Πνεῦμα.",
+          "english": "For the one whom God sent speaks the words of God, for he gives the Spirit without measure.",
+          "morphology": [
+            {
+              "lemma": "ὅς",
+              "tag": "R-ASM",
+              "formTag": "R-ASM",
+              "parse": "Relative pronoun · accusative · singular · masculine",
+              "gloss": "who, which, what, that",
+              "strongs": "G3739"
+            },
+            {
+              "lemma": "γάρ",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "for",
+              "strongs": "G1063"
+            },
+            {
+              "lemma": "ἀποστέλλω",
+              "tag": "V-AAI-3S",
+              "formTag": "V-AAI-3S",
+              "parse": "Verb · aorist · active · indicative · third person · singular",
+              "gloss": "I send forth, send, send away, dismiss",
+              "strongs": "G649"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "θεός",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "God, a god",
+              "strongs": "G2316"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-APN",
+              "formTag": "T-APN",
+              "parse": "Definite article · accusative · plural · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ῥῆμα",
+              "tag": "N-APN",
+              "formTag": "N-APN",
+              "parse": "Noun · accusative · plural · neuter",
+              "gloss": "a thing spoken",
+              "strongs": "G4487"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSM",
+              "formTag": "T-GSM",
+              "parse": "Definite article · genitive · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "θεός",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "God, a god",
+              "strongs": "G2316"
+            },
+            {
+              "lemma": "λαλέω",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I speak, say",
+              "strongs": "G2980"
+            },
+            {
+              "lemma": "οὐ",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "no, not",
+              "strongs": "G3756"
+            },
+            {
+              "lemma": "γάρ",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "for",
+              "strongs": "G1063"
+            },
+            {
+              "lemma": "ἐκ",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "from out, out from among, from",
+              "strongs": "G1537"
+            },
+            {
+              "lemma": "μέτρον",
+              "tag": "N-GSN",
+              "formTag": "N-GSN",
+              "parse": "Noun · genitive · singular · neuter",
+              "gloss": "a measure, measuring rod",
+              "strongs": "G3358"
+            },
+            {
+              "lemma": "δίδωμι",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I offer, give",
+              "strongs": "G1325"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASN",
+              "formTag": "T-ASN",
+              "parse": "Definite article · accusative · singular · neuter",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "πνεῦμα",
+              "tag": "N-ASN",
+              "formTag": "N-ASN",
+              "parse": "Noun · accusative · singular · neuter",
+              "gloss": "wind, breath, spirit",
+              "strongs": "G4151"
+            }
+          ]
+        },
+        {
+          "id": "john-3-35",
+          "verse": 35,
+          "greek": "ὁ Πατὴρ ἀγαπᾷ τὸν Υἱόν, καὶ πάντα δέδωκεν ἐν τῇ χειρὶ αὐτοῦ.",
+          "english": "The Father loves the Son and has given all things into his hand.",
+          "morphology": [
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "πατήρ",
+              "tag": "N-NSM",
+              "formTag": "N-NSM",
+              "parse": "Noun · nominative · singular · masculine",
+              "gloss": "father, Father, ancestor",
+              "strongs": "G3962"
+            },
+            {
+              "lemma": "ἀγαπάω",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I love",
+              "strongs": "G25"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASM",
+              "formTag": "T-ASM",
+              "parse": "Definite article · accusative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "υἱός",
+              "tag": "N-ASM",
+              "formTag": "N-ASM",
+              "parse": "Noun · accusative · singular · masculine",
+              "gloss": "a son, descendent",
+              "strongs": "G5207"
+            },
+            {
+              "lemma": "καί",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "and, even, also, namely",
+              "strongs": "G2532"
+            },
+            {
+              "lemma": "πᾶς",
+              "tag": "A-APN",
+              "formTag": "A-APN",
+              "parse": "Adjective · accusative · plural · neuter",
+              "gloss": "all, the whole, every kind of",
+              "strongs": "G3956"
+            },
+            {
+              "lemma": "δίδωμι",
+              "tag": "V-RAI-3S",
+              "formTag": "V-RAI-3S",
+              "parse": "Verb · perfect · active · indicative · third person · singular",
+              "gloss": "I offer, give",
+              "strongs": "G1325"
+            },
+            {
+              "lemma": "ἐν",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "in, on, among",
+              "strongs": "G1722"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-DSF",
+              "formTag": "T-DSF",
+              "parse": "Definite article · dative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "χείρ",
+              "tag": "N-DSF",
+              "formTag": "N-DSF",
+              "parse": "Noun · dative · singular · feminine",
+              "gloss": "a hand",
+              "strongs": "G5495"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-GSM",
+              "formTag": "P-GSM",
+              "parse": "Personal pronoun · genitive · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            }
+          ]
+        },
+        {
+          "id": "john-3-36",
+          "verse": 36,
+          "greek": "ὁ πιστεύων εἰς τὸν Υἱὸν ἔχει ζωὴν αἰώνιον· ὁ δὲ ἀπειθῶν τῷ Υἱῷ οὐκ ὄψεται ζωήν, ἀλλ’ ἡ ὀργὴ τοῦ Θεοῦ μένει ἐπ’ αὐτόν.",
+          "english": "The one believing in the Son has eternal life; but the one disobeying the Son will not see life. Rather, the wrath of God remains upon him.",
+          "morphology": [
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "πιστεύω",
+              "tag": "V-PAP-NSM",
+              "formTag": "V-PAP-NSM",
+              "parse": "Verb · present · active · participle · nominative · singular · masculine",
+              "gloss": "I believe, have faith in",
+              "strongs": "G4100"
+            },
+            {
+              "lemma": "εἰς",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "into, in, among, till, for",
+              "strongs": "G1519"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-ASM",
+              "formTag": "T-ASM",
+              "parse": "Definite article · accusative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "υἱός",
+              "tag": "N-ASM",
+              "formTag": "N-ASM",
+              "parse": "Noun · accusative · singular · masculine",
+              "gloss": "a son, descendent",
+              "strongs": "G5207"
+            },
+            {
+              "lemma": "ἔχω",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I have, hold, possess",
+              "strongs": "G2192"
+            },
+            {
+              "lemma": "ζωή",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "life",
+              "strongs": "G2222"
+            },
+            {
+              "lemma": "αἰώνιος",
+              "tag": "A-ASF",
+              "formTag": "A-ASF",
+              "parse": "Adjective · accusative · singular · feminine",
+              "gloss": "eternal, unending",
+              "strongs": "G166"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSM",
+              "formTag": "T-NSM",
+              "parse": "Definite article · nominative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "δέ",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "but, on the other hand, and",
+              "strongs": "G1161"
+            },
+            {
+              "lemma": "ἀπειθέω",
+              "tag": "V-PAP-NSM",
+              "formTag": "V-PAP-NSM",
+              "parse": "Verb · present · active · participle · nominative · singular · masculine",
+              "gloss": "I disobey, rebel, am disloyal",
+              "strongs": "G544"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-DSM",
+              "formTag": "T-DSM",
+              "parse": "Definite article · dative · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "υἱός",
+              "tag": "N-DSM",
+              "formTag": "N-DSM",
+              "parse": "Noun · dative · singular · masculine",
+              "gloss": "a son, descendent",
+              "strongs": "G5207"
+            },
+            {
+              "lemma": "οὐ",
+              "tag": "PRT-N",
+              "formTag": "PRT-N",
+              "parse": "Particle · negative",
+              "gloss": "no, not",
+              "strongs": "G3756"
+            },
+            {
+              "lemma": "ὁράω",
+              "tag": "V-FDI-3S",
+              "formTag": "V-FDI-3S",
+              "parse": "Verb · future · middle deponent · indicative · third person · singular",
+              "gloss": "I see, look upon, experience",
+              "strongs": "G3708"
+            },
+            {
+              "lemma": "ζωή",
+              "tag": "N-ASF",
+              "formTag": "N-ASF",
+              "parse": "Noun · accusative · singular · feminine",
+              "gloss": "life",
+              "strongs": "G2222"
+            },
+            {
+              "lemma": "ἀλλά",
+              "tag": "CONJ",
+              "formTag": "CONJ",
+              "parse": "Conjunction",
+              "gloss": "but, except",
+              "strongs": "G235"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-NSF",
+              "formTag": "T-NSF",
+              "parse": "Definite article · nominative · singular · feminine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "ὀργή",
+              "tag": "N-NSF",
+              "formTag": "N-NSF",
+              "parse": "Noun · nominative · singular · feminine",
+              "gloss": "anger, wrath, passion",
+              "strongs": "G3709"
+            },
+            {
+              "lemma": "ὁ",
+              "tag": "T-GSM",
+              "formTag": "T-GSM",
+              "parse": "Definite article · genitive · singular · masculine",
+              "gloss": "the",
+              "strongs": "G3588"
+            },
+            {
+              "lemma": "θεός",
+              "tag": "N-GSM",
+              "formTag": "N-GSM",
+              "parse": "Noun · genitive · singular · masculine",
+              "gloss": "God, a god",
+              "strongs": "G2316"
+            },
+            {
+              "lemma": "μένω",
+              "tag": "V-PAI-3S",
+              "formTag": "V-PAI-3S",
+              "parse": "Verb · present · active · indicative · third person · singular",
+              "gloss": "I remain, abide",
+              "strongs": "G3306"
+            },
+            {
+              "lemma": "ἐπί",
+              "tag": "PREP",
+              "formTag": "PREP",
+              "parse": "Preposition",
+              "gloss": "on, to, against, on the basis of, at",
+              "strongs": "G1909"
+            },
+            {
+              "lemma": "αὐτός",
+              "tag": "P-ASM",
+              "formTag": "P-ASM",
+              "parse": "Personal pronoun · accusative · singular · masculine",
+              "gloss": "he, she, it, they, them, same",
+              "strongs": "G846"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -26,7 +26,7 @@ async function loadPassages() {
     try {
 
         const response = await fetch(
-            "bible.json?v=john2"
+            "bible.json?v=john3"
         );
 
         if (!response.ok) {
