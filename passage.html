@@ -32,9 +32,6 @@
             font: 600 clamp(1.2rem, 4.5vw, 1.55rem)/1.4 system-ui, sans-serif;
             color: var(--text); overflow-wrap: anywhere; text-align: center;
         }
-        #breakdown .soundKey { margin: 6px auto; color: var(--muted); font-size: 1rem }
-        #breakdown .soundKey summary { cursor: pointer; padding: 6px }
-        #breakdown .soundKey p { font-size: 1rem; text-align: left; padding: 0 10px }
         
     </style>
 </head>
@@ -236,12 +233,6 @@
             <section aria-live="polite">
                 <h3 id="activeWord" lang="grc"></h3>
                 <p id="wordPronunciation" aria-label="Erasmian pronunciation" hidden></p>
-                <details class="soundKey">
-                    <summary>Erasmian sound key</summary>
-                    <p>Hyphens divide syllables. Capitals mark written accents. This guide uses approximate English sounds.</p>
-                    <p>ah as in father, eh as in bed, ay as in day, ee as in see, o as in cot, oh as in go, oo as in moon. For ü, round your lips while saying ee.</p>
-                    <p>ai as in aisle, ow as in cow, oy as in boy, yoo as in you. Use a hard g as in go, th as in thin, and kh as in Scottish loch.</p>
-                </details>
                 <p id="wordTranslation" lang="en" aria-label="Word translation" hidden
                    style="font-size:1.5rem; font-weight:600; color:var(--text); overflow-wrap:anywhere"></p>
                 <p id="wordMeaning"></p>
