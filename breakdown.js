@@ -338,6 +338,18 @@
         verbForms.set(form, verbForms.get("ἐστί"));
     }
 
+    // Preview a form without changing the source card or passage token.
+    let previewing = false;
+    function preview(row, form, meaning, parse) {
+        previewing = true;
+        for (const item of byId("caseList").children) {
+            item.className = item === row ? "match" : "";
+        }
+        byId("activeWord").textContent = form;
+        byId("wordMeaning").textContent = meaning;
+        byId("wordParse").textContent = parse;
+    }
+
     function renderVerb({lemma, gloss, forms, index}, list) {
         const persons = ["1st singular", "2nd singular", "3rd singular",
                          "1st plural", "2nd plural", "3rd plural"];
@@ -358,6 +370,9 @@
             hint.textContent = lemma === "βούλομαι"
                 ? ["I want", "You want (singular)", "He, she or it wants", "We want", "You want (plural)", "They want"][i]
                 : "Subject · " + subjects[i];
+            summary.onclick = () => preview(row, label.textContent,
+                lemma + " · " + (lemma === "βούλομαι" ? hint.textContent : gloss),
+                "Present indicative · " + voice + " · " + persons[i]);
             row.append(summary, hint);
             list.append(row);
         });
@@ -386,7 +401,7 @@
                 }
             }
         }
-        if (dialog.open && selected) select(selected);
+        if (dialog.open && selected && !previewing) select(selected);
     }).catch(error => console.warn("Using built-in case data", error));
 
     function select(button) {
@@ -396,6 +411,7 @@
         const word = button.textContent;
         const k = /^(ἥ|ὅ|οἵ|αἵ|ὧ|ὅς|ἣ|ὃ)$/u.test(word) ? word : key(word);
         selected = button;
+        previewing = false;
         const entries = lookup.get(exact(word)) || forms.get(k) || [];
         picker.hidden = credit.hidden = true;
         picker.replaceChildren();
@@ -435,7 +451,8 @@
         }
         picker.hidden = choices.length < 2;
         picker.selectedIndex = choices.indexOf(entries[0]);
-        function render() {
+        let selectedCase = entries[0].words.findIndex(form => matchesWord(entries[0], form));
+        function render(switchingTable = false) {
             const entry = choices[picker.selectedIndex];
             list.replaceChildren();
             credit.hidden = !entry.lemma;
@@ -453,13 +470,21 @@
                 label.lang = "grc";
                 label.textContent = entry.words[i];
                 summary.append(label);
-                if (matchesWord(entry, entry.words[i])) row.className = "match";
+                if (!switchingTable && matchesWord(entry, entry.words[i])) row.className = "match";
+                summary.onclick = () => {
+                    selectedCase = i;
+                    preview(row, entry.words[i], entry.meaning, name + " " + entry.number);
+                };
                 explanation.textContent = hint;
                 row.append(summary, explanation);
                 list.append(row);
             });
+            if (switchingTable) {
+                const i = Math.max(0, selectedCase);
+                preview(list.children[i], entry.words[i], entry.meaning, cases[i][0] + " " + entry.number);
+            }
         }
-        picker.onchange = render;
+        picker.onchange = () => render(true);
         render();
     }
 
