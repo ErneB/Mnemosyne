@@ -384,7 +384,16 @@
         });
     }
 
-    const notes = new Map();
+    // Passage forms outside the six finite present indicative forms.
+    const notes = new Map([
+        ["βοηθεῖν", ["βοηθέω · to help", "Present active infinitive · no case. The person helped is in the dative, as in βοηθεῖν ἡμῖν (“to help us”)."]],
+        ["εὔχου", ["εὔχομαι · pray!", "Present middle imperative · 2nd singular"]],
+        ["ποιεῖν", ["ποιέω · to do / make", "Present active infinitive · no case"]],
+        ["φέρειν", ["φέρω · to carry / bring", "Present active infinitive · no case"]],
+        ["σπεύδειν", ["σπεύδω · to hurry", "Present active infinitive · no case"]],
+        ["αἰτεῖν", ["αἰτέω · to ask / request", "Present active infinitive · no case"]],
+        ["δέχεσθαι", ["δέχομαι · to receive / accept", "Present middle infinitive · no case"]]
+    ]);
     const lookup = new Map();
     const picker = document.createElement("select");
     picker.setAttribute("aria-label", "Declension table");
@@ -413,6 +422,11 @@
         if (dialog.open && selected && !previewing) select(selected);
     }).catch(error => console.warn("Using built-in case data", error));
 
+    function caseMeaning(entry, form) {
+        if (exact(form) === "ἡμῖν") return "ἡμεῖς · us / to us / for us";
+        return entry.meaning;
+    }
+
     function select(button) {
         for (const item of strip.querySelectorAll("button")) {
             item.setAttribute("aria-pressed", String(item === button));
@@ -437,7 +451,7 @@
         const verb = verbForms.get(exact(word));
         if (verb && !entries.length) return renderVerb(verb, list);
         byId("wordMeaning").textContent = entries.length
-            ? [...new Set(entries.map(e => e.meaning))].join(" / ")
+            ? [...new Set(entries.map(e => caseMeaning(e, word)))].join(" / ")
             : other.get(k) || "No analysis available for this form yet.";
         const vocab = dialog.dataset.mode === "vocabulary";
         if (vocab && !entries.length) {
@@ -458,7 +472,7 @@
         }
         byId("wordParse").textContent = matches.size
             ? "Form matches " + [...matches].join(" or ")
-            : other.has(k) ? "This word does not take a case." : "Case reference";
+            : other.has(k) ? "This word does not take a case." : "This form hasn’t been added to the grammar dictionary yet.";
         if (!entries.length) return;
         for (const [i,e] of choices.entries()) {
             const name = e.lemma || e.meaning;
@@ -490,7 +504,7 @@
                 if (!switchingTable && matchesWord(entry, entry.words[i])) row.className = "match";
                 summary.onclick = () => {
                     selectedCase = i;
-                    preview(row, entry.words[i], entry.meaning, name + " " + entry.number);
+                    preview(row, entry.words[i], caseMeaning(entry, entry.words[i]), name + " " + entry.number);
                 };
                 explanation.textContent = hint;
                 row.append(summary, explanation);
@@ -500,7 +514,7 @@
                 const row = [...list.children].find(r => Number(r.dataset.caseIndex) === selectedCase) || list.children[0];
                 if (!row) return;
                 const i = Number(row.dataset.caseIndex);
-                preview(row, entry.words[i], entry.meaning, cases[i][0] + " " + entry.number);
+                preview(row, entry.words[i], caseMeaning(entry, entry.words[i]), cases[i][0] + " " + entry.number);
             }
         }
         picker.onchange = () => render(true);
