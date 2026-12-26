@@ -28,7 +28,8 @@ async function loadPassages() {
         // Keep previously published chapters separate from newly added chapter data.
         const chapterSources = [
             "bible.json?v=john3",
-            ...Array.from({length: 7}, (_, index) => `bible-john-${index + 4}.json?v=john10`)
+            ...Array.from({length: 7}, (_, index) => `bible-john-${index + 4}.json?v=john10`),
+            ...Array.from({length: 11}, (_, index) => `bible-john-${index + 11}.json?v=john21`)
         ];
         const groups = await Promise.all(chapterSources.map(async source => {
             const response = await fetch(source);
