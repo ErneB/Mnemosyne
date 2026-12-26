@@ -44,3 +44,9 @@ body:has(#breakdown[open]) { overflow:hidden }
 
 .vocabularyMode #flashcardText { cursor:default }
 .vocabularyMode #flashcardText .passageWord { font:inherit; white-space:inherit }
+#breakdown select:not([hidden]) { display:block; margin:12px auto; max-width:100%; width:100%; border:1px solid var(--gold-line); background:var(--gold-soft); color:var(--gold); border-radius:10px; padding:10px; font:inherit }
+#breakdown [hidden] { display:none }
+#breakdown a { color:var(--gold) }
+#breakdown .analysisBody > p:last-child { font-size:12px; margin-top:16px }
+#caseList summary { display:list-item; overflow:auto }
+#caseList summary span { overflow-wrap:anywhere; max-width:59% }
