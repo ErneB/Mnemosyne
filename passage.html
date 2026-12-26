@@ -24,7 +24,8 @@
     <!-- Passage JavaScript -->
     <script src="passage.js?v=1679b79a" defer></script>
     <link rel="stylesheet" href="breakdown.css?v=3c47c719">
-    <script src="breakdown.js?v=ed05a897" defer></script>
+    <script src="passage-glosses.js?v=f5af8192" defer></script>
+    <script src="breakdown.js?v=dd9aa95f" defer></script>
 </head>
 
 <body>
@@ -223,6 +224,8 @@
             <p id="sentenceMeaning"></p>
             <section aria-live="polite">
                 <h3 id="activeWord" lang="grc"></h3>
+                <p id="wordTranslation" lang="en" aria-label="Word translation" hidden
+                   style="font-size:1.5rem; font-weight:600; color:var(--text); overflow-wrap:anywhere"></p>
                 <p id="wordMeaning"></p>
                 <p id="wordParse"></p>
             </section>
