@@ -26,7 +26,7 @@ async function loadPassages() {
     try {
 
         const response = await fetch(
-            "bible.json?v=john1"
+            "bible.json?v=john2"
         );
 
         if (!response.ok) {
@@ -57,10 +57,12 @@ async function loadPassages() {
 
         populateSectionSelect(firstChapter);
 
-        const firstSection =
-            document.getElementById(
-                "sectionSelect"
-            ).value;
+        const chapterPicker = document.getElementById("sectionSelect");
+        const requested = new URLSearchParams(window.location.search).get("chapter");
+        if (requested && [...chapterPicker.options].some(option => option.value === requested)) {
+            chapterPicker.value = requested;
+        }
+        const firstSection = chapterPicker.value;
 
         selectPassage(
             firstChapter,
