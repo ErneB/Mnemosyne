@@ -345,6 +345,15 @@
     }
 
     // Preview a form without changing the source card or passage token.
+    // Keep the selected form's translation separate from the dictionary entry.
+    function translateWord(form) {
+        const line = byId("wordTranslation");
+        if (!line || dialog.dataset.mode !== "passage") return;
+        const gloss = window.passageGlosses?.get(exact(form));
+        line.textContent = gloss || "";
+        line.hidden = !gloss;
+    }
+
     let previewing = false;
     function preview(row, form, meaning, parse) {
         previewing = true;
@@ -352,6 +361,7 @@
             item.className = item === row ? "match" : "";
         }
         byId("activeWord").textContent = form;
+        translateWord(form);
         byId("wordMeaning").textContent = meaning;
         byId("wordParse").textContent = parse;
     }
@@ -361,7 +371,7 @@
                          "1st plural", "2nd plural", "3rd plural"];
         const subjects = ["I", "You (one person)", "He, she or it", "We", "You (several people)", "They"];
         const voice = lemma.endsWith("μαι") ? "middle/passive forms" : "active";
-        byId("wordMeaning").textContent = lemma + " · " + gloss;
+        byId("wordMeaning").textContent = (dialog.dataset.mode === "passage" ? "Dictionary entry · " : "") + lemma + " · " + gloss;
         byId("wordParse").textContent = "Present indicative · " + voice + " · " + persons[index];
         forms.forEach((form, i) => {
             const row = document.createElement("details");
@@ -441,9 +451,11 @@
         const list = byId("caseList");
         list.replaceChildren();
         byId("activeWord").textContent = button.textContent;
+        translateWord(word);
         const note = notes.get(exact(word));
         if (note) {
-            byId("wordMeaning").textContent = note[0];
+            byId("wordMeaning").textContent = dialog.dataset.mode === "passage" && note[0].includes(" · ")
+                ? "Dictionary form · " + note[0].split(" · ")[0] : note[0];
             byId("wordParse").textContent = note[1];
             return;
         }
@@ -452,7 +464,7 @@
         if (verb && !entries.length) return renderVerb(verb, list);
         byId("wordMeaning").textContent = entries.length
             ? [...new Set(entries.map(e => caseMeaning(e, word)))].join(" / ")
-            : other.get(k) || "No analysis available for this form yet.";
+            : other.get(k) || (window.passageGlosses?.has(exact(word)) ? "" : "No analysis available for this form yet.");
         const vocab = dialog.dataset.mode === "vocabulary";
         if (vocab && !entries.length) {
             byId("wordMeaning").textContent = other.get(k) || "Analysis unavailable";
