@@ -33,11 +33,14 @@ body:has(#breakdown[open]) { overflow:hidden }
 #caseList p { padding:0 8px 12px; margin:0; font-size:14px }
 
 .passageMode #flashcardText { cursor:default }
-.passageMode .passageWord {
+.passageWord {
     display:inline; padding:0; margin:0; border:0; border-radius:5px;
     font:inherit; color:inherit; background:transparent; vertical-align:baseline;
     max-width:100%; overflow-wrap:anywhere; cursor:pointer;
 }
-.passageMode .passageWord:is(:hover,:focus-visible,:active) {
+.passageWord:is(:hover,:focus-visible,:active) {
     color:var(--gold); background:var(--gold-soft);
 }
+
+.vocabularyMode #flashcardText { cursor:default }
+.vocabularyMode #flashcardText .passageWord { font:inherit; white-space:inherit }
