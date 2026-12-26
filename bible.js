@@ -25,17 +25,21 @@ async function loadPassages() {
 
     try {
 
-        const response = await fetch(
-            "bible.json?v=john3"
-        );
-
-        if (!response.ok) {
-            throw new Error(
-                "Could not load Bible text"
-            );
-        }
-
-        const data = await response.json();
+        // Keep previously published chapters separate from newly added chapter data.
+        const chapterSources = [
+            "bible.json?v=john3",
+            ...Array.from({length: 7}, (_, index) => `bible-john-${index + 4}.json?v=john10`)
+        ];
+        const groups = await Promise.all(chapterSources.map(async source => {
+            const response = await fetch(source);
+            if (!response.ok) throw new Error("Could not load " + source);
+            const group = await response.json();
+            if (!Array.isArray(group.passages) || !group.passages.length) {
+                throw new Error("No Bible chapters in " + source);
+            }
+            return group.passages;
+        }));
+        const data = { passages: groups.flat() };
 
         if (
             !Array.isArray(data.passages) ||
@@ -312,6 +316,11 @@ function displaySentence() {
         showingTranslation
             ? "ENGLISH"
             : "GREEK";
+
+    const studyNote = document.getElementById("bibleStudyNote");
+    const source = sentence.englishSource || "Original study translation";
+    studyNote.textContent = [showingTranslation ? "English: " + source : "", sentence.note || ""].filter(Boolean).join(" · ");
+    studyNote.hidden = !studyNote.textContent;
 
     highlightSentence();
     updateNavigationButtons();
