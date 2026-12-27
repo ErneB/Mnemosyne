@@ -108,22 +108,23 @@
     const verbTables = new Map();
     function registerVerbTable(lemma, gloss, line, tense = "Present indicative",
                                voice = lemma.endsWith("μαι") ? "middle/passive forms" : "active",
-                               translations = null) {
+                               translations = null, infinitive = null, infinitiveGloss = null) {
         const forms = line.split(" ");
-        const table = {lemma, gloss, forms, tense, voice, translations};
+        const table = {lemma, gloss, forms, tense, voice, translations, infinitive, infinitiveGloss};
         if (!verbTables.has(lemma)) verbTables.set(lemma, []);
         const tables = verbTables.get(lemma);
         const prior = tables.findIndex(t => t.tense === tense && t.voice === voice);
         if (prior === -1) tables.push(table);
         else tables[prior] = table;
         const register = (word, index) => verbForms.set(exact(word), {...table, index});
-        if (tense === "Present indicative") register(lemma, 0);
+        if (tense === "Present indicative" && (!verbForms.has(exact(lemma)) || voice === "active")) register(lemma, 0);
         forms.forEach((form, i) => {
             for (const variant of form.split("/")) {
                 register(variant.replace("(ν)", ""), i);
                 if (variant.endsWith("(ν)")) register(variant.replace("(ν)", "ν"), i);
             }
         });
+        if (infinitive) register(infinitive, null);
     }
     for (const [lemma, gloss, line] of [
         ["ἐκβαίνω","I step out","ἐκβαίνω ἐκβαίνεις ἐκβαίνει ἐκβαίνομεν ἐκβαίνετε ἐκβαίνουσι(ν)"],
@@ -288,7 +289,6 @@
         ["αἱρέω","I take / Capture","αἱρῶ αἱρεῖς αἱρεῖ αἱροῦμεν αἱρεῖτε αἱροῦσι(ν)"],
         ["ἐξαίρω","I lift / Raise","ἐξαίρω ἐξαίρεις ἐξαίρει ἐξαίρομεν ἐξαίρετε ἐξαίρουσι(ν)"],
         ["κελεύω","I order / Command / Tell someone to do something","κελεύω κελεύεις κελεύει κελεύομεν κελεύετε κελεύουσι(ν)"],
-        ["παρασκευάζω","I prepare","παρασκευάζω παρασκευάζεις παρασκευάζει παρασκευάζομεν παρασκευάζετε παρασκευάζουσι(ν)"],
         ["περαίνω","I finish / Complete","περαίνω περαίνεις περαίνει περαίνομεν περαίνετε περαίνουσι(ν)"],
         ["δακρύω","I cry / Weep","δακρύω δακρύεις δακρύει δακρύομεν δακρύετε δακρύουσι(ν)"],
         ["ὑπέχω","I undergo / Endure","ὑπέχω ὑπέχεις ὑπέχει ὑπέχομεν ὑπέχετε ὑπέχουσι(ν)"],
@@ -357,6 +357,18 @@
         "Aorist indicative", "active",
         ["I ordered", "You ordered (singular)", "He, she or it ordered",
          "We ordered", "You ordered (plural)", "They ordered"]);
+    // παρασκευάζω: active and middle/passive present paradigms, plus non-finite aliases.
+    // Scaife ATLAS lemma 31 and the regular thematic present endings.
+    registerVerbTable("παρασκευάζω", "I prepare / Get ready",
+        "παρασκευάζω παρασκευάζεις παρασκευάζει παρασκευάζομεν παρασκευάζετε παρασκευάζουσι(ν)",
+        "Present indicative", "active",
+        ["I prepare", "You prepare (singular)", "He, she or it prepares", "We prepare", "You prepare (plural)", "They prepare"],
+        "παρασκευάζειν", "to prepare");
+    registerVerbTable("παρασκευάζω", "I get ready / I am prepared",
+        "παρασκευάζομαι παρασκευάζῃ παρασκευάζεται παρασκευαζόμεθα παρασκευάζεσθε παρασκευάζονται",
+        "Present indicative", "middle/passive",
+        ["I get ready", "You get ready (singular)", "He, she or it gets ready", "We get ready", "You get ready (plural)", "They get ready"],
+        "παρασκευάζεσθαι", "to get ready / to be prepared");
     for (const form of ["ἐστι", "ἐστιν", "ἔστι", "ἔστιν"]) {
         verbForms.set(form, verbForms.get("ἐστί"));
     }
@@ -390,22 +402,25 @@
         const subjects = ["I", "You (one person)", "He, she or it", "We", "You (several people)", "They"];
         const choices = verbTables.get(lemma) || [verb];
         let currentIndex = index;
-        const parse = (table, i) => table.tense + " · " + table.voice + " · " + persons[i];
+        const parse = (table, i) => i === null
+            ? table.tense.replace(" indicative", "") + " " + table.voice + " infinitive"
+            : table.tense + " · " + table.voice + " · " + persons[i];
         function draw(table, switching = false) {
             list.replaceChildren();
+            if (currentIndex === null && !table.infinitive) currentIndex = 0;
             byId("wordMeaning").textContent = (dialog.dataset.mode === "passage" ? "Dictionary entry · " : "") + lemma + " · " + table.gloss;
             byId("wordParse").textContent = parse(table, currentIndex);
-            table.forms.forEach((form, i) => {
+            const appendForm = (form, i) => {
                 const row = document.createElement("details");
                 const summary = document.createElement("summary");
                 const label = document.createElement("span");
                 const hint = document.createElement("p");
-                summary.textContent = persons[i];
+                summary.textContent = i === null ? "Infinitive" : persons[i];
                 label.lang = "grc";
                 label.textContent = form.replace("/", " / ");
                 summary.append(label);
                 if (i === currentIndex) row.className = "match";
-                hint.textContent = table.translations?.[i] || (lemma === "βούλομαι"
+                hint.textContent = i === null ? table.infinitiveGloss : table.translations?.[i] || (lemma === "βούλομαι"
                     ? ["I want", "You want (singular)", "He, she or it wants", "We want", "You want (plural)", "They want"][i]
                     : "Subject · " + subjects[i]);
                 const meaning = lemma + " · " + (table.translations || lemma === "βούλομαι" ? hint.textContent : table.gloss);
@@ -418,7 +433,9 @@
                 if (switching && i === currentIndex) {
                     preview(row, label.textContent, meaning, parse(table, i));
                 }
-            });
+            };
+            if (table.infinitive) appendForm(table.infinitive, null);
+            table.forms.forEach(appendForm);
         }
         picker.setAttribute("aria-label", "Conjugation table");
         if (choices.length > 1) {
@@ -561,6 +578,12 @@
             if (dialog.dataset.mode === "passage" && verb.lemma === "κελεύω" &&
                 previousWord && exact(previousWord) === "χαίρειν") {
                 caseNote("Literally ‘he bade [them] rejoice’; χαίρειν κελεύω is an idiom meaning to greet or bid farewell. Here he bids farewell. The finite verb is conjugated for person and number.", "In this sentence");
+            } else if (verb.index === null) {
+                if (exact(word) === "παρασκευάζεσθαι" && previousWord && ["ἐκέλευσε", "ἐκέλευσεν"].includes(exact(previousWord))) {
+                    caseNote("Here the middle infinitive means ‘to get ready’. It completes the order expressed by κελεύω; πάντας is the people ordered to get ready. An infinitive has no person or number.", "In this sentence");
+                } else {
+                    caseNote("An infinitive names an action and does not have person, number or case.");
+                }
             } else {
                 caseNote("This verb form marks person and number instead of case.");
             }
