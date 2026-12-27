@@ -527,6 +527,139 @@
         return entry.meaning;
     }
 
+    // Additional source-backed paradigms for Passage Mode. Keep the existing
+    // hand-curated tables and contextual notes, and fill gaps without guessing
+    // a single context-specific parse for an ambiguous surface form.
+    let additionalMorphology = null;
+    const sourceCredit = document.createElement("p");
+    sourceCredit.hidden = true;
+    credit.after(sourceCredit);
+    const sourceLinks = {
+        kaikki: ["Wiktionary via Kaikki · CC BY-SA 4.0", "https://kaikki.org/dictionary/Ancient%20Greek/index.html"],
+        morpheus: ["Perseus Morpheus · generated analysis", "https://github.com/perseids-tools/morpheus"],
+        manual: ["Manually reviewed paradigm", "morphology-sources.md"]
+    };
+    function showSource(table) {
+        const source = sourceLinks[table.source] || sourceLinks.kaikki;
+        sourceCredit.replaceChildren();
+        const link = document.createElement("a");
+        link.textContent = source[0];
+        link.href = source[1];
+        link.target = "_blank";
+        link.rel = "noopener";
+        sourceCredit.append(link);
+        if (table.source === "kaikki" && table.headword) {
+            const contributor = document.createElement("a");
+            contributor.href = "https://en.wiktionary.org/wiki/" + encodeURIComponent(table.headword) + "#Ancient_Greek";
+            contributor.textContent = "Wiktionary entry";
+            contributor.target = "_blank";
+            contributor.rel = "noopener";
+            sourceCredit.append(" · ", contributor);
+        }
+        const details = document.createElement("a");
+        details.href = "morphology-sources.md";
+        details.textContent = "Data and attribution";
+        sourceCredit.append(" · ", details);
+        sourceCredit.hidden = false;
+    }
+    if (document.querySelector(".passageMode")) {
+        Promise.all(Array.from({length: 8}, (_, i) =>
+            fetch("passage-morphology-" + i + ".json?v=f4b9213f").then(response => {
+                if (!response.ok) throw new Error("Additional morphology unavailable");
+                return response.json();
+            })
+        )).then(parts => {
+            additionalMorphology = {words: {}, tables: {}, lexical: {}, wordNotes: {}, accentFallback: new Set()};
+            for (const part of parts) {
+                Object.assign(additionalMorphology.words, part.words);
+                Object.assign(additionalMorphology.tables, part.tables);
+                Object.assign(additionalMorphology.lexical, part.lexical);
+                Object.assign(additionalMorphology.wordNotes, part.wordNotes || {});
+                for (const word of part.accentFallback || []) additionalMorphology.accentFallback.add(word);
+            }
+            if (dialog.open && selected && !previewing) select(selected);
+        }).catch(error => console.warn("Using existing grammar dictionary", error));
+    }
+    function renderAdditional(word, list, note) {
+        const token = exact(word);
+        const data = additionalMorphology;
+        if (!data) return false;
+        const refs = (data.words[token] || []).filter(([id]) => data.tables[id]);
+        if (!refs.length) return false;
+        const choices = refs.map(([id, match]) => ({table: data.tables[id], match}));
+        // Prefer the manually provided dictionary form when a note disambiguates it.
+        if (note) {
+            const lemma = exact(note[0].split(" · ")[0]);
+            choices.sort((a,b) => Number(exact(b.table.lemma) === lemma) - Number(exact(a.table.lemma) === lemma));
+        }
+        const accentVariant = data.accentFallback.has(token);
+        const ambiguous = choices.length > 1;
+        const original = byId("activeWord").textContent;
+        picker.setAttribute("aria-label", "Grammar paradigm");
+        for (const [i, {table}] of choices.entries()) {
+            picker.add(new Option(table.lemma + " · " + table.label, i));
+        }
+        picker.hidden = choices.length < 2;
+        picker.selectedIndex = 0;
+        function draw(switching = false) {
+            const {table, match} = choices[picker.selectedIndex];
+            list.replaceChildren();
+            showSource(table);
+            const meaning = (table.headword !== table.lemma ? table.headword + " ← " : "") +
+                table.lemma + (table.gloss ? " · " + table.gloss : "");
+            byId("activeWord").textContent = original;
+            translateWord(word);
+            byId("wordMeaning").textContent = !switching && note
+                ? "Dictionary entry · " + note[0] : "Dictionary entry · " + meaning;
+            byId("wordParse").textContent = !switching && note
+                ? note[1].split(" · no case")[0]
+                : (ambiguous || accentVariant || data.wordNotes[token]?.includes("likely intended") || data.wordNotes[token]?.includes("appears to intend") ? "Possible form · " : "Form matches · ") +
+                  (match.length === 1 && match[0] === "Infinitive"
+                    ? table.label.replace(" indicative", "") + " infinitive"
+                    : table.label + " · " + match.join(" or "));
+            const warning = (ambiguous ? "Several analyses are possible; choose the grammar table that fits the sentence. " : "") +
+                (accentVariant ? "Matched with accent variation; check the reading context. " : "") +
+                (table.source === "morpheus" ? "Forms verified by the local morphological analyzer; some paradigms may have unfilled slots." : "");
+            const contextual = data.wordNotes[token];
+            if (contextual) caseNote(contextual + (warning ? " " + warning : ""), "In this sentence");
+            else if (warning) caseNote(warning, "Grammar notes");
+            else if (!note) caseNote(table.kind === "case"
+                ? "These are case forms of this word; the appropriate case depends on the sentence."
+                : "Finite verb forms have person and number; infinitives do not.", "Grammar");
+            for (const [label, forms] of table.rows) {
+                const row = document.createElement("details");
+                const summary = document.createElement("summary");
+                const value = document.createElement("span");
+                const hint = document.createElement("p");
+                summary.textContent = label;
+                value.lang = "grc";
+                value.textContent = forms.join(" / ");
+                summary.append(value);
+                if (match.includes(label)) row.className = "match";
+                hint.textContent = table.label + " · " + label;
+                summary.onclick = () => preview(row, value.textContent, meaning, table.label + " · " + label);
+                row.append(summary, hint);
+                list.append(row);
+            }
+        }
+        picker.onchange = () => draw(true);
+        draw();
+        return true;
+    }
+    function renderSourceAnalysis(word) {
+        const values = additionalMorphology?.lexical[exact(word)] || [];
+        if (!values.length) return false;
+        const indeclinables = values.filter(v => /indeclinable/i.test(v.parse));
+        const items = (indeclinables.length ? indeclinables : values).slice(0, 6);
+        byId("wordMeaning").textContent = [...new Set(items.map(a => a.lemma + (a.gloss ? " · " + a.gloss : "")))].join(" / ");
+        byId("wordParse").textContent = [...new Set(items.map(a => a.parse))].join(" / ");
+        caseNote(indeclinables.length
+            ? "This word does not take grammatical case or conjugation."
+            : "The source identifies this form, but a reliable full paradigm was not found. No missing forms have been invented.", "Grammar");
+        showSource({source: items[0].source || "kaikki"});
+        return true;
+    }
+
     function select(button) {
         for (const item of strip.querySelectorAll("button")) {
             item.setAttribute("aria-pressed", String(item === button));
@@ -536,7 +669,7 @@
         selected = button;
         previewing = false;
         const entries = lookup.get(exact(word)) || forms.get(k) || [];
-        picker.hidden = credit.hidden = true;
+        picker.hidden = credit.hidden = sourceCredit.hidden = true;
         picker.setAttribute("aria-label", "Declension table");
         picker.onchange = null;
         picker.replaceChildren();
@@ -546,6 +679,11 @@
         translateWord(word);
         caseNote();
         const note = notes.get(exact(word));
+        const existingVerb = verbForms.get(exact(word));
+        if (dialog.dataset.mode === "passage" &&
+            (!entries.length && !existingVerb || note) &&
+            !/preposition|adverb|particle|conjunction|interjection|indeclinable/i.test(note?.[1] || "") &&
+            renderAdditional(word, list, note)) return;
         if (note) {
             byId("wordMeaning").textContent = dialog.dataset.mode === "passage" && note[0].includes(" · ")
                 ? "Dictionary form · " + note[0].split(" · ")[0] : note[0];
@@ -589,6 +727,7 @@
             }
             return renderVerb(verb, list);
         }
+        if (dialog.dataset.mode === "passage" && !entries.length && renderSourceAnalysis(word)) return;
         if (dialog.dataset.mode === "passage" && !entries.length && passageInfinitives.has(exact(word))) {
             byId("wordMeaning").textContent = "";
             byId("wordParse").textContent = "Infinitive";
