@@ -1,0 +1,20 @@
+const assert=require("node:assert/strict"),vm=require("node:vm"),fs=require("node:fs");
+const html=fs.readFileSync(__dirname+"/index.html","utf8"),script=html.match(/<script>\n([\s\S]*?)<\/script>/)[1];
+const gradient={addColorStop(){}},ctx=new Proxy({createLinearGradient(){return gradient}},{get(t,k){return t[k]??(()=>{})},set(t,k,v){t[k]=v;return true}});
+const elements=new Map(),document={hidden:false,listeners:{},getElementById(id){if(!elements.has(id))elements.set(id,{id,textContent:"",dataset:{},listeners:{},clientWidth:320,clientHeight:533,width:360,height:600,tagName:id==="game"?"CANVAS":"BUTTON",getContext(){return ctx},addEventListener(k,v){this.listeners[k]=v},focus(){}});return elements.get(id)},addEventListener(k,v){this.listeners[k]=v}};
+const storage=new Map([["skyHopper.best.v1","3"]]);const sandbox={document,window:{devicePixelRatio:2,addEventListener(){}},localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},requestAnimationFrame:()=>{},console,Math};
+vm.createContext(sandbox);vm.runInContext(script+"\n globalThis.test={flight,Flight,sync,flap,restart,togglePause};",sandbox);const {flight,Flight,sync}=sandbox.test;
+const el=id=>document.getElementById(id);
+assert.equal(flight.mode,"ready");assert.equal(el("best").textContent,3);el("start").listeners.click();assert.equal(flight.mode,"playing");assert.equal(el("overlay").hidden,true);
+el("pause").listeners.click();assert.equal(flight.mode,"paused");assert.equal(el("pause").textContent,"Resume");el("start").listeners.click();assert.equal(flight.mode,"playing");
+el("game").listeners.pointerdown({isPrimary:true,button:0,preventDefault(){}});assert.equal(flight.vy,-320);
+el("restart").listeners.click();assert.equal(flight.mode,"ready");document.listeners.keydown({code:"Space",target:{tagName:"BODY"},preventDefault(){}});assert.equal(flight.mode,"playing");
+for(let i=0;i<500&&flight.mode==="playing";i++)flight.step(1/120);
+sync();assert.equal(flight.mode,"over");assert.equal(el("headline").textContent,"Score: 0");assert.equal(el("start").textContent,"Fly again");el("start").listeners.click();assert.equal(flight.mode,"playing");
+flight.score=5;sync();assert.equal(storage.get("skyHopper.best.v1"),"5");assert.equal(el("best").textContent,5);
+const p=new Flight(()=>.5);p.flap();
+for(let i=0;i<120*80&&p.mode==="playing"&&p.score<12;i++){if(p.y>300&&p.vy>25)p.flap();p.step(1/120)}
+assert.equal(p.score,12);assert.equal(p.mode,"playing");
+const q=new Flight(()=>.5);q.flap();q.gates[0].x=84;q.y=40;q.step(1/120);assert.equal(q.mode,"over");
+document.hidden=true;document.listeners.visibilitychange();assert.equal(flight.mode,"paused");
+console.log("PASS: game starts, touch and keyboard flap, scoring 12 gates, collision, game over, replay, pause, restart, high score persistence, and visibility auto-pause");

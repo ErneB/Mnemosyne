@@ -1,0 +1,64 @@
+body:has(#breakdown[open]) { overflow:hidden }
+#breakdown {
+    width:min(620px, 94vw); max-width:none; max-height:90dvh; padding:0;
+    border:0; border-radius:var(--radius); color:var(--text);
+    background:var(--surface); box-shadow:0 20px 80px #00000088;
+}
+#breakdown::backdrop { background:#000000b3; backdrop-filter:blur(3px) }
+#breakdown header {
+    display:flex; align-items:center; justify-content:space-between;
+    padding:8px 12px 8px 20px; border-bottom:1px solid var(--border);
+    position:sticky; top:0; background:var(--surface); z-index:1;
+}
+#breakdown h2 { margin:0; font-size:1.375rem }
+#breakdown button {
+    border:0; border-radius:10px; background:var(--background);
+    min-height:44px; min-width:44px; color:inherit; font-size:1.75rem; line-height:1.35;
+}
+#breakdown .analysisBody { padding:16px clamp(12px, 3vw, 24px) 22px; text-align:center }
+#breakdown [lang=grc] { font-family:Georgia, "Times New Roman", serif }
+#wordStrip { display:flex; justify-content:center; flex-wrap:wrap; gap:5px; align-items:center }
+#wordStrip button { font-family:inherit; padding:4px 9px; overflow-wrap:anywhere; max-width:100% }
+#wordStrip button[aria-pressed=true] { background:var(--gold); color:var(--ink) }
+#breakdown p { margin:6px 0; line-height:1.45; color:var(--muted); font-size:1.125rem }
+#breakdown #sentenceMeaning { margin:12px 0 16px }
+#breakdown section { padding:16px 6px; background:var(--background); border-radius:14px }
+#breakdown h3 { color:var(--gold); margin:0; font-weight:500; font-size:clamp(2.375rem, 10vw, 3.25rem); line-height:1.3; overflow-wrap:anywhere }
+#breakdown #wordParse { color:var(--gold); font-weight:600 }
+#caseList { margin-top:12px; text-align:left }
+#caseList details { border-bottom:1px solid var(--border) }
+#caseList summary {
+    position:relative; display:flex; flex-wrap:wrap; align-items:center;
+    gap:4px 12px; padding:12px 8px 12px 24px; cursor:pointer;
+    font-size:1.125rem; font-weight:600; line-height:1.4; overflow-wrap:anywhere;
+}
+#caseList summary::-webkit-details-marker { display:none }
+#caseList summary::before {
+    content:""; position:absolute; left:7px; top:calc(50% - 5px);
+    width:8px; height:8px; border:solid currentColor;
+    border-width:0 2px 2px 0; transform:rotate(-45deg);
+}
+#caseList details[open] summary::before { transform:rotate(45deg) }
+#caseList summary span {
+    margin-left:auto; max-width:100%; text-align:right;
+    font-size:clamp(1.5rem, 5vw, 1.75rem); font-weight:400;
+}
+#caseList .match { background:var(--gold-soft); border-radius:10px; color:var(--gold) }
+#caseList p { padding:0 8px 12px; margin:0; font-size:1.125rem }
+
+.passageMode #flashcardText { cursor:default }
+.passageWord {
+    display:inline; padding:0; margin:0; border:0; border-radius:5px;
+    font:inherit; color:inherit; background:transparent; vertical-align:baseline;
+    max-width:100%; overflow-wrap:anywhere; cursor:pointer;
+}
+.passageWord:is(:hover,:focus-visible,:active) {
+    color:var(--gold); background:var(--gold-soft);
+}
+
+.vocabularyMode #flashcardText { cursor:default }
+.vocabularyMode #flashcardText .passageWord { font:inherit; white-space:inherit }
+#breakdown select:not([hidden]) { display:block; margin:12px auto; max-width:100%; width:100%; border:1px solid var(--gold-line); background:var(--gold-soft); color:var(--gold); border-radius:10px; padding:10px; font:inherit; font-size:1.125rem }
+#breakdown [hidden] { display:none }
+#breakdown a { color:var(--gold) }
+#breakdown .analysisBody > p:last-child { font-size:0.875rem; margin-top:16px }

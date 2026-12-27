@@ -14,16 +14,29 @@
         content="width=device-width, initial-scale=1"
     >
 
-    <meta name="theme-color" content="#f8fafc">
+    <meta name="theme-color" content="#090909">
 
     <title>Mnemosyne | Greek Vocabulary</title>
 
     <!-- Shared stylesheet -->
     
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=9231f3c1">
 
-<script src="vocabulary.js" defer></script>
 
+<link rel="stylesheet" href="breakdown.css?v=3c47c719">
+<script src="breakdown.js?v=c2d6b758" defer></script>
+<script src="vocabulary.js?v=vocab1" defer></script>
+    <script src="pronunciation.js?v=616db16f" defer></script>
+    <style>
+        #breakdown #wordPronunciation, #cardPronunciation {
+            font: 600 clamp(1.2rem, 4.5vw, 1.55rem)/1.4 system-ui, sans-serif;
+            color: var(--text); overflow-wrap: anywhere; text-align: center;
+        }
+        .vocabularyMode #flashcardBox { flex-direction:column; align-items:center }
+        .app.vocabularyMode #flashcardBox #flashcardText.greekText { min-height:0; padding-bottom:6px }
+        #cardPronunciation { width:78%; padding: 4px 0 18px }
+        .vocabularyMode .flashcardArea > .cardControls { margin-top: 12px; }
+    </style>
 </head>
 
 <body>
@@ -51,6 +64,7 @@
         <option value="passage.html">
             Passages
         </option>
+            <option value="bible.html">Bible Mode</option>
     </select>
 
 </nav>
@@ -174,13 +188,9 @@
         &#10094;
     </div>
 
-    <!-- CENTER: Reveal translation -->
-    <div
-        id="flashcardText"
-        onclick="flipCard()"
-    >
-        Loading...
-    </div>
+    <!-- Greek words open their own analysis. -->
+    <div id="flashcardText">Loading...</div>
+    <div id="cardPronunciation" aria-label="Erasmian pronunciation" hidden></div>
 
     <!-- RIGHT: Next vocabulary word -->
     <div
@@ -192,6 +202,27 @@
 
 </div>
 
+
+            <!-- ====================================
+                 5. CARD CONTROLS
+            ==================================== -->
+
+            <section
+                class="cardControls"
+                aria-label="Card controls"
+            >
+
+                <button
+                    type="button"
+                    class="actionButton"
+                    id="revealButton"
+                    onclick="flipCard()"
+                >
+                    Translate
+                </button>
+
+
+            </section>
 
             <!-- Card progress -->
 
@@ -218,48 +249,6 @@
         </section>
 
         <!-- ====================================
-             5. CARD CONTROLS
-        ==================================== -->
-
-        <section
-            class="cardControls"
-            aria-label="Card controls"
-        >
-
-            <button
-                type="button"
-                class="actionButton"
-                id="revealButton"
-                onclick="flipCard()"
-            >
-                Reveal Answer
-            </button>
-
-            <div class="navigationButtons">
-
-                <button
-                    type="button"
-                    class="actionButton"
-                    id="previousButton"
-                    onclick="previousCard()"
-                >
-                    ← Previous
-                </button>
-
-                <button
-                    type="button"
-                    class="actionButton"
-                    id="nextButton"
-                    onclick="nextCard()"
-                >
-                    Next →
-                </button>
-
-            </div>
-
-        </section>
-
-        <!-- ====================================
              6. FOOTER
         ==================================== -->
 
@@ -269,5 +258,22 @@
 
     </main>
 
+<dialog id="breakdown" aria-labelledby="breakdownTitle">
+        <header>
+            <h2 id="breakdownTitle">Word breakdown</h2>
+            <form method="dialog"><button aria-label="Close breakdown" autofocus>×</button></form>
+        </header>
+        <div class="analysisBody">
+            <div id="wordStrip" lang="grc" aria-label="Select a Greek word"></div>
+            <p id="sentenceMeaning"></p>
+            <section aria-live="polite">
+                <h3 id="activeWord" lang="grc"></h3>
+                <p id="wordPronunciation" aria-label="Erasmian pronunciation" hidden></p>
+                <p id="wordMeaning"></p>
+                <p id="wordParse"></p>
+            </section>
+            <div id="caseList"></div>
+        </div>
+    </dialog>
 </body>
 </html>

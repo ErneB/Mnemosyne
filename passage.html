@@ -14,15 +14,26 @@
         content="width=device-width, initial-scale=1"
     >
 
-    <meta name="theme-color" content="#f8fafc">
+    <meta name="theme-color" content="#090909">
 
     <title>Mnemosyne | Passage Mode</title>
 
     <!-- Shared stylesheet -->
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=9231f3c1">
 
     <!-- Passage JavaScript -->
-    <script src="passage.js" defer></script>
+    <script src="passage.js?v=1679b79a" defer></script>
+    <link rel="stylesheet" href="breakdown.css?v=3c47c719">
+    <script src="passage-glosses.js?v=f5af8192" defer></script>
+    <script src="breakdown.js?v=c2d6b758" defer></script>
+    <script src="pronunciation.js?v=616db16f" defer></script>
+    <style>
+        #breakdown #wordPronunciation, #cardPronunciation {
+            font: 600 clamp(1.2rem, 4.5vw, 1.55rem)/1.4 system-ui, sans-serif;
+            color: var(--text); overflow-wrap: anywhere; text-align: center;
+        }
+        
+    </style>
 </head>
 
 <body>
@@ -50,6 +61,7 @@
 <option value="passage.html" selected>
     Passages
 </option>
+            <option value="bible.html">Bible Mode</option>
     </select>
 
 </nav>
@@ -146,16 +158,7 @@
 
                 <div class="flashcardTextArea">
 
-                    <span
-                        id="flashcardText"
-                        role="button"
-                        tabindex="0"
-                        aria-label="Translate current sentence"
-                        onclick="translateSentence()"
-                        onkeydown="handleSentenceKeydown(event)"
-                    >
-                        Loading passage...
-                    </span>
+                    <span id="flashcardText">Loading passage...</span>
 
                 </div>
 
@@ -181,7 +184,7 @@
 
         <section
             class="studyButtons"
-            aria-label="Translation controls"
+            aria-label="Sentence controls"
         >
 
             <button
@@ -206,7 +209,7 @@
 
             <h2>Full Passage</h2>
 
-            <div id="fullPassage"></div>
+            <div id="fullPassage" lang="grc"></div>
 
         </section>
 
@@ -220,5 +223,25 @@
 
     </main>
 
+    <dialog id="breakdown" aria-labelledby="breakdownTitle">
+        <header>
+            <h2 id="breakdownTitle">Sentence breakdown</h2>
+            <form method="dialog"><button aria-label="Close breakdown" autofocus>×</button></form>
+        </header>
+        <div class="analysisBody">
+            <div id="wordStrip" lang="grc" aria-label="Select a Greek word"></div>
+            <p id="sentenceMeaning"></p>
+            <section aria-live="polite">
+                <h3 id="activeWord" lang="grc"></h3>
+                <p id="wordPronunciation" aria-label="Erasmian pronunciation" hidden></p>
+                <p id="wordTranslation" lang="en" aria-label="Word translation" hidden
+                   style="font-size:1.5rem; font-weight:600; color:var(--text); overflow-wrap:anywhere"></p>
+                <p id="wordMeaning"></p>
+                <p id="wordParse"></p>
+                <p id="caseNote" hidden lang="en" style="margin:12px 8px 0; padding:12px; text-align:left; border-left:3px solid var(--gold); color:var(--text); background:var(--gold-soft)"></p>
+            </section>
+            <div id="caseList"></div>
+        </div>
+    </dialog>
 </body>
 </html>

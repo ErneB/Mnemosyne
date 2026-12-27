@@ -292,10 +292,12 @@ function displaySentence() {
             "flashcardText"
         );
 
-    flashcardText.textContent =
-        showingTranslation
-            ? sentence.english
-            : sentence.greek;
+    flashcardText.lang = showingTranslation ? "en" : "grc";
+    if (showingTranslation) {
+        flashcardText.textContent = sentence.english;
+    } else {
+        renderGreekWords(flashcardText, sentence.greek);
+    }
 
     document.getElementById(
         "sentenceCounter"
@@ -409,26 +411,6 @@ function updateNavigationButtons() {
 
 
 /* =========================================
-   13. KEYBOARD TRANSLATION
-========================================= */
-
-function handleSentenceKeydown(event) {
-
-    if (
-        event.key === "Enter" ||
-        event.key === " "
-    ) {
-
-        event.preventDefault();
-
-        translateSentence();
-
-    }
-
-}
-
-
-/* =========================================
    14. BUILD FULL PASSAGE
 ========================================= */
 
@@ -455,8 +437,27 @@ function displayFullPassage() {
             span.id =
                 `sentence-${index}`;
 
-            span.textContent =
-                sentence.greek;
+            span.textContent = sentence.greek;
+            span.setAttribute("role", "button");
+            span.setAttribute("aria-controls", "flashcardText");
+            span.tabIndex = 0;
+            span.onclick = () => {
+                currentSentenceIndex = index;
+                showingTranslation = false;
+                displaySentence();
+
+                const card = document.getElementById("flashcardBox");
+                const bounds = card.getBoundingClientRect();
+                if (bounds.top < 0 || bounds.bottom > window.innerHeight) {
+                    card.scrollIntoView({ block: "center" });
+                }
+            };
+            span.onkeydown = event => {
+                if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    if (!event.repeat) span.click();
+                }
+            };
 
             passageContainer.appendChild(span);
 
@@ -486,6 +487,7 @@ function highlightSentence() {
     allSentences.forEach(
         (sentence, index) => {
 
+            sentence.setAttribute("aria-current", String(index === currentSentenceIndex));
             sentence.classList.toggle(
                 "activeSentence",
                 index === currentSentenceIndex
@@ -501,4 +503,4 @@ function highlightSentence() {
    16. START APPLICATION
 ========================================= */
 
-loadPassages();
+document.addEventListener("DOMContentLoaded", loadPassages);
