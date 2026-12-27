@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#142739"><title>Sky Hopper • Arcade</title>
+<style>
+:root{color-scheme:dark;font-family:ui-rounded,"Avenir Next",system-ui,sans-serif;color:#f7f3e9;background:#122535}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;padding:max(12px,env(safe-area-inset-top)) 14px max(12px,env(safe-area-inset-bottom));background:radial-gradient(ellipse at 50% 10%,#264b60 0,#142739 51%,#0b1725 100%)}
+main{width:min(100%,430px);display:flex;flex-direction:column;gap:10px;align-items:stretch}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 4px}.eyebrow{font-size:10px;letter-spacing:.22em;font-weight:850;color:#a8c6cf;text-transform:uppercase}h1{font-size:clamp(23px,6vw,30px);line-height:1;margin:4px 0 0;letter-spacing:-.05em}.best{border:1px solid #527183;border-radius:13px;padding:8px 14px;background:#203b4c;min-width:82px;text-align:center;box-shadow:inset 0 1px #65829255}.best span{display:block;color:#c1d1ce;font-size:10px;font-weight:800;letter-spacing:.15em}.best strong{font-size:23px;line-height:1.15;color:#f9d680;font-variant-numeric:tabular-nums}
+#stage{position:relative;align-self:center;width:min(100%,calc((100svh - 158px)*.6),390px);aspect-ratio:3/5;border:3px solid #7896a7;border-radius:22px;overflow:hidden;box-shadow:0 18px 50px #0006,0 0 0 4px #101f2e;touch-action:none;user-select:none;-webkit-user-select:none;background:#78bcd1}
+canvas{display:block;width:100%;height:100%;touch-action:none;outline:none}canvas:focus-visible{outline:3px solid white;outline-offset:-4px}
+#overlay{position:absolute;inset:0;display:grid;place-items:center;padding:18px;pointer-events:none;background:linear-gradient(transparent 15%,#16374730 65%,#16374710)}#overlay[hidden]{display:none}
+.panel{width:100%;text-align:center;border:1px solid #fff9;background:#102a3de8;box-shadow:0 12px 35px #0d2c4266,inset 0 1px #ffffff40;border-radius:22px;padding:21px 17px 17px;color:#fff6df;pointer-events:auto}
+.badge{display:inline-block;background:#f6d17d;color:#263c44;border-radius:999px;font-size:10px;letter-spacing:.13em;font-weight:900;padding:6px 11px}h2{font-size:clamp(27px,7vw,36px);letter-spacing:-.055em;line-height:1.02;margin:12px 0 9px}p{font-size:13px;line-height:1.52;color:#d7e5e9;margin:0 0 17px}#start{background:#f7cf74;color:#193540;box-shadow:0 4px 0 #ba813c;display:block;width:100%;border:0;font-size:16px;font-weight:850;border-radius:13px;padding:13px 9px;cursor:pointer}#start:active{transform:translateY(2px);box-shadow:0 2px 0 #ba813c}button:focus-visible{outline:3px solid white;outline-offset:3px}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:0 2px}.hint{font-size:11px;color:#adc4ce;flex:1;min-width:110px}.action{border:1px solid #507184;background:#20394c;color:#e3eef0;padding:10px 13px;font:inherit;font-size:12px;font-weight:750;border-radius:11px;cursor:pointer;min-height:40px}.action:disabled{opacity:.44;cursor:default}
+@media(max-height:360px){body{display:block}main{margin:auto}#stage{width:240px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body><main>
+<header><div><div class="eyebrow">Pocket Arcade · 01</div><h1>Sky Hopper</h1></div><div class="best"><span>BEST</span><strong id="best">0</strong></div></header>
+<div id="stage"><canvas id="game" width="360" height="600" tabindex="0" aria-label="Sky Hopper. Tap or press Space to fly through the gates."></canvas>
+<div id="overlay"><section class="panel"><span class="badge" id="badge">READY FOR TAKEOFF</span><h2 id="headline">Find your wings.</h2><p id="detail">Tap to flap through the floating gates. Each gate earns a point!</p><button id="start">Start flying</button></section></div></div>
+<div class="controls"><span class="hint">Tap / Space / ↑ to flap</span><button class="action" id="pause" disabled>Pause</button><button class="action" id="restart">Restart</button></div>
+<span id="live" role="status" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></span>
+</main>
+<script>
+"use strict";
+// Logical coordinates and fixed-time physics independent of display size.
+const W=360,H=600,FLOOR=548,BIRD_X=96,R=13,GATE_W=63,SPACING=216;
+class Flight {
+  constructor(random=Math.random){this.random=random;this.reset()}
+  reset(){this.mode="ready";this.y=270;this.vy=0;this.score=0;this.clock=0;this.gates=[];this.nextCenter=275}
+  addGate(x){const gap=Math.max(140,188-this.score*1.3);
+    this.nextCenter=Math.max(135,Math.min(FLOOR-133,this.nextCenter+(this.random()-.5)*180));
+    this.gates.push({x,center:this.nextCenter,gap,passed:false})}
+  flap(){if(this.mode==="over"||this.mode==="ready"){this.reset();this.mode="playing";this.addGate(W+24)}else if(this.mode==="paused"){this.mode="playing";return}
+    if(this.mode==="playing")this.vy=-320}
+  togglePause(){if(this.mode==="playing")this.mode="paused";else if(this.mode==="paused")this.mode="playing"}
+  step(dt){if(this.mode!=="playing")return;this.clock+=dt;this.vy=Math.min(540,this.vy+930*dt);this.y+=this.vy*dt;
+    const speed=Math.min(195,132+this.score*2.2);
+    for(const g of this.gates)g.x-=speed*dt;
+    if(this.y-R<0||this.y+R>=FLOOR){this.mode="over";this.y=Math.max(R,Math.min(FLOOR-R,this.y));return}
+    for(const g of this.gates){const hitX=BIRD_X+R>g.x&&BIRD_X-R<g.x+GATE_W;
+      if(hitX&&(this.y-R<g.center-g.gap/2||this.y+R>g.center+g.gap/2)){this.mode="over";return}
+      if(!g.passed&&g.x+GATE_W<BIRD_X-R){g.passed=true;this.score++}}
+    this.gates=this.gates.filter(g=>g.x+GATE_W>=-5);
+    if(!this.gates.length||this.gates.at(-1).x<W+24-SPACING)this.addGate(this.gates.length?this.gates.at(-1).x+SPACING:W+24)}
+}
+// View and game controls.
+const $=id=>document.getElementById(id),canvas=$("game"),ctx=canvas.getContext("2d"),flight=new Flight();
+const bestKey="skyHopper.best.v1";let best=0;
+try{best=Math.max(0,Number.parseInt(localStorage.getItem(bestKey),10)||0)}catch{}
+let lastMode="",lastScore=-1,record=false,visualTime=0;
+function saveBest(){if(flight.score>best){best=flight.score;record=true;try{localStorage.setItem(bestKey,String(best))}catch{}}$("best").textContent=best}
+function sync(force=false){saveBest();if(!force&&lastMode===flight.mode&&lastScore===flight.score)return;
+  lastMode=flight.mode;lastScore=flight.score;$("pause").disabled=!["playing","paused"].includes(flight.mode);$("pause").textContent=flight.mode==="paused"?"Resume":"Pause";
+  $("overlay").hidden=flight.mode==="playing";
+  if(flight.mode==="ready"){$("badge").textContent="READY FOR TAKEOFF";$("headline").textContent="Find your wings.";$("detail").textContent="Tap to flap through the floating gates. Each gate earns a point!";$("start").textContent="Start flying"}
+  if(flight.mode==="paused"){$("badge").textContent="TAKE A BREATHER";$("headline").textContent="Paused";$("detail").textContent="Your flight is safe. Tap resume when you’re ready.";$("start").textContent="Resume"}
+  if(flight.mode==="over"){$("badge").textContent=record?"NEW PERSONAL BEST":"FLIGHT COMPLETE";$("headline").textContent="Score: "+flight.score;$("detail").textContent="Best: "+best+" · Ready for another flight?";$("start").textContent="Fly again"}
+  $("live").textContent=flight.mode==="over"?"Flight ended. Score "+flight.score+". Best "+best:flight.mode==="playing"?"Score "+flight.score:flight.mode;
+  canvas.dataset.mode=flight.mode;canvas.dataset.score=flight.score;
+}
+function flap(){if(["ready","over"].includes(flight.mode))record=false;flight.flap();sync();canvas.focus({preventScroll:true})}
+function togglePause(){flight.togglePause();sync()}
+function restart(){record=false;flight.reset();sync()}
+$("start").addEventListener("click",flap);$("restart").addEventListener("click",restart);$("pause").addEventListener("click",togglePause);
+canvas.addEventListener("pointerdown",e=>{if(!e.isPrimary||e.button!==0)return;e.preventDefault();flap()});
+document.addEventListener("keydown",e=>{if(e.repeat)return;if(e.code==="Space"||e.code==="ArrowUp"){if(e.code==="Space"&&e.target.tagName==="BUTTON")return;e.preventDefault();flap()}
+  else if(e.code==="KeyP"){e.preventDefault();togglePause()}else if(e.code==="KeyR"){e.preventDefault();restart()}});
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&flight.mode==="playing")togglePause()});
+function resize(){const d=Math.min(3,window.devicePixelRatio||1),w=Math.round(canvas.clientWidth*d),h=Math.round(canvas.clientHeight*d);if(w&&h&&(canvas.width!==w||canvas.height!==h)){canvas.width=w;canvas.height=h}ctx.setTransform(canvas.width/W,0,0,canvas.height/H,0,0);draw()}
+window.addEventListener("resize",resize);if(window.ResizeObserver)new ResizeObserver(resize).observe(canvas);
+function shape(x,y,a,b,color){ctx.fillStyle=color;ctx.beginPath();ctx.ellipse(x,y,a,b,0,0,Math.PI*2);ctx.fill()}
+function rect(x,y,w,h,color){ctx.fillStyle=color;ctx.fillRect(x,y,w,h)}
+function rounded(x,y,w,h,r,color){ctx.fillStyle=color;ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fill()}
+function cloud(x,y,s){ctx.globalAlpha=.74;shape(x,y,31*s,10*s,"#fff6df");shape(x+19*s,y-9*s,18*s,14*s,"#fff6df");shape(x-13*s,y-7*s,18*s,12*s,"#fff6df");ctx.globalAlpha=1}
+function ridge(y,amp,color,offset){ctx.beginPath();ctx.moveTo(0,H);ctx.lineTo(0,y);for(let x=0;x<=W+20;x+=20)ctx.lineTo(x,y+Math.sin(x*.014+offset)*amp+Math.cos(x*.03+offset)*amp*.28);ctx.lineTo(W,H);ctx.closePath();ctx.fillStyle=color;ctx.fill()}
+function gate(g){let top=g.center-g.gap/2,bot=g.center+g.gap/2;
+  const pillar=(x,y,h,edgeTop)=>{let grad=ctx.createLinearGradient(x,0,x+GATE_W,0);grad.addColorStop(0,"#264c61");grad.addColorStop(.22,"#427c8a");grad.addColorStop(.58,"#68a1a2");grad.addColorStop(1,"#2a596c");rect(x+5,y,GATE_W-10,h,grad);
+    rect(x+12,y,3,h,"#a8c8c355");const cap=edgeTop?y+h-18:y;rounded(x,cap,GATE_W,18,4,"#1d4354");rounded(x+3,cap+3,GATE_W-6,11,3,"#d6ae65");
+    rect(x+7,cap+7,GATE_W-14,2,"#f7d98c")};
+  pillar(g.x,0,top,true);pillar(g.x,bot,FLOOR-bot,false);
+}
+function bird(y,angle){ctx.save();ctx.translate(BIRD_X,y);ctx.rotate(angle);
+  // Tail, scarf, warm golden body and animated wing.
+  ctx.fillStyle="#6c6a37";ctx.beginPath();ctx.moveTo(-11,1);ctx.lineTo(-25,-7);ctx.lineTo(-21,9);ctx.closePath();ctx.fill();
+  ctx.fillStyle="#d34e49";ctx.beginPath();ctx.moveTo(-4,2);ctx.quadraticCurveTo(-14,7,-29,2);ctx.lineTo(-25,13);ctx.quadraticCurveTo(-13,12,-4,6);ctx.fill();
+  shape(0,0,17,13,"#865b32");shape(0,-1,15.5,11.5,"#ffd16b");shape(4,-4,10,8,"#ffe7a3");
+  ctx.save();ctx.translate(-7,3);ctx.rotate(Math.sin(visualTime*18)*.42);shape(-3,2,10,6,"#d9943a");shape(-4,1,8,4,"#f5b94e");ctx.restore();
+  shape(8,-4,3.7,4.1,"#fffdf4");shape(9,-4,2,2.6,"#192d3a");shape(10,-5,.65,.65,"#fff");
+  ctx.fillStyle="#ef8545";ctx.beginPath();ctx.moveTo(14,-1);ctx.lineTo(23,2);ctx.lineTo(14,6);ctx.closePath();ctx.fill();
+  ctx.restore()
+}
+function draw(){const drift=flight.clock*15;
+  const sky=ctx.createLinearGradient(0,0,0,H);sky.addColorStop(0,"#75bfda");sky.addColorStop(.63,"#c1daca");sky.addColorStop(1,"#f6c798");rect(0,0,W,H,sky);
+  shape(282,112,49,49,"#fff1c1aa");shape(282,112,37,37,"#ffe9a8");
+  for(let i=0;i<4;i++)cloud(((i*128+39-drift*.7)%510+510)%510-60,70+i%3*51,.8+i%2*.3);
+  ridge(395,39,"#8fb8b8",drift*.005);ridge(460,45,"#709a9d",drift*.009);
+  for(let i=0;i<9;i++){const x=((i*55-drift)%500+500)%500-35;const h=28+(i*17)%54;rect(x,FLOOR-h-12,33,h,"#537b83");rect(x+7,FLOOR-h-4,3,10,"#f5d69e");rect(x+18,FLOOR-h-4,3,10,"#f5d69e")}
+  for(const g of flight.gates)gate(g);
+  rect(0,FLOOR,W,H-FLOOR,"#335b62");rect(0,FLOOR,W,5,"#f5d78f");rect(0,FLOOR+5,W,5,"#8aa99b");
+  for(let i=0;i<=8;i++){const x=((i*52-drift*3)%420+420)%420-25;ctx.fillStyle="#477177";ctx.beginPath();ctx.moveTo(x,FLOOR+13);ctx.lineTo(x+28,FLOOR+13);ctx.lineTo(x+18,H);ctx.lineTo(x-10,H);ctx.fill()}
+  if(flight.mode==="ready")bird(flight.y+Math.sin(visualTime*3)*6,-.1);else bird(flight.y,Math.max(-.45,Math.min(.85,flight.vy/500)));
+  if(flight.mode==="playing"||flight.mode==="paused"){ctx.font="900 44px system-ui,sans-serif";ctx.textAlign="center";ctx.lineWidth=6;ctx.strokeStyle="#193c50aa";ctx.strokeText(String(flight.score),W/2,66);ctx.fillStyle="#fff5d9";ctx.fillText(String(flight.score),W/2,66)}
+}
+let last=0,acc=0;function loop(now){const dt=last?Math.min(.05,(now-last)/1000):0;last=now;visualTime+=dt;acc+=dt;
+  while(acc>=1/120){flight.step(1/120);acc-=1/120}sync();draw();requestAnimationFrame(loop)}
+sync(true);resize();requestAnimationFrame(loop);
+</script>
+</body></html>
