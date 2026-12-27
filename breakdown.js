@@ -105,6 +105,26 @@
         .replace(/\u0300/g, "\u0301").normalize("NFC");
     // Present indicative, singular then plural. Slash separates variants.
     const verbForms = new Map();
+    const verbTables = new Map();
+    function registerVerbTable(lemma, gloss, line, tense = "Present indicative",
+                               voice = lemma.endsWith("μαι") ? "middle/passive forms" : "active",
+                               translations = null) {
+        const forms = line.split(" ");
+        const table = {lemma, gloss, forms, tense, voice, translations};
+        if (!verbTables.has(lemma)) verbTables.set(lemma, []);
+        const tables = verbTables.get(lemma);
+        const prior = tables.findIndex(t => t.tense === tense && t.voice === voice);
+        if (prior === -1) tables.push(table);
+        else tables[prior] = table;
+        const register = (word, index) => verbForms.set(exact(word), {...table, index});
+        if (tense === "Present indicative") register(lemma, 0);
+        forms.forEach((form, i) => {
+            for (const variant of form.split("/")) {
+                register(variant.replace("(ν)", ""), i);
+                if (variant.endsWith("(ν)")) register(variant.replace("(ν)", "ν"), i);
+            }
+        });
+    }
     for (const [lemma, gloss, line] of [
         ["ἐκβαίνω","I step out","ἐκβαίνω ἐκβαίνεις ἐκβαίνει ἐκβαίνομεν ἐκβαίνετε ἐκβαίνουσι(ν)"],
         ["ἐλαύνω","I drive","ἐλαύνω ἐλαύνεις ἐλαύνει ἐλαύνομεν ἐλαύνετε ἐλαύνουσι(ν)"],
@@ -329,17 +349,14 @@
         ["τελευτάω","I end / Die","τελευτῶ τελευτᾷς τελευτᾷ τελευτῶμεν τελευτᾶτε τελευτῶσι(ν)"],
         ["λυπέω","I grieve / Vex / Cause pain; passive: I am grieved or distressed","λυπῶ λυπεῖς λυπεῖ λυποῦμεν λυπεῖτε λυποῦσι(ν)"],
         ["πολιορκέω","I besiege","πολιορκῶ πολιορκεῖς πολιορκεῖ πολιορκοῦμεν πολιορκεῖτε πολιορκοῦσι(ν)"]
-    ]) {
-        const forms = line.split(" ");
-        const register = (word, index) => verbForms.set(exact(word), {lemma, gloss, forms, index});
-        register(lemma, 0);
-        forms.forEach((form, i) => {
-            for (const variant of form.split("/")) {
-                register(variant.replace("(ν)", ""), i);
-                if (variant.endsWith("(ν)")) register(variant.replace("(ν)", "ν"), i);
-            }
-        });
-    }
+    ]) registerVerbTable(lemma, gloss, line);
+    // κελεύω: aorist active indicative, including movable nu in the third singular.
+    // Attested forms checked against Perseus/Scaife ATLAS, lemma 2349.
+    registerVerbTable("κελεύω", "I order / Command / Tell someone to do something",
+        "ἐκέλευσα ἐκέλευσας ἐκέλευσε(ν) ἐκελεύσαμεν ἐκελεύσατε ἐκέλευσαν",
+        "Aorist indicative", "active",
+        ["I ordered", "You ordered (singular)", "He, she or it ordered",
+         "We ordered", "You ordered (plural)", "They ordered"]);
     for (const form of ["ἐστι", "ἐστιν", "ἔστι", "ἔστιν"]) {
         verbForms.set(form, verbForms.get("ἐστί"));
     }
@@ -366,32 +383,51 @@
         byId("wordParse").textContent = parse;
     }
 
-    function renderVerb({lemma, gloss, forms, index}, list) {
+    function renderVerb(verb, list) {
+        const {lemma, index} = verb;
         const persons = ["1st singular", "2nd singular", "3rd singular",
                          "1st plural", "2nd plural", "3rd plural"];
         const subjects = ["I", "You (one person)", "He, she or it", "We", "You (several people)", "They"];
-        const voice = lemma.endsWith("μαι") ? "middle/passive forms" : "active";
-        byId("wordMeaning").textContent = (dialog.dataset.mode === "passage" ? "Dictionary entry · " : "") + lemma + " · " + gloss;
-        byId("wordParse").textContent = "Present indicative · " + voice + " · " + persons[index];
-        forms.forEach((form, i) => {
-            const row = document.createElement("details");
-            const summary = document.createElement("summary");
-            const label = document.createElement("span");
-            const hint = document.createElement("p");
-            summary.textContent = persons[i];
-            label.lang = "grc";
-            label.textContent = form.replace("/", " / ");
-            summary.append(label);
-            if (i === index) row.className = "match";
-            hint.textContent = lemma === "βούλομαι"
-                ? ["I want", "You want (singular)", "He, she or it wants", "We want", "You want (plural)", "They want"][i]
-                : "Subject · " + subjects[i];
-            summary.onclick = () => preview(row, label.textContent,
-                lemma + " · " + (lemma === "βούλομαι" ? hint.textContent : gloss),
-                "Present indicative · " + voice + " · " + persons[i]);
-            row.append(summary, hint);
-            list.append(row);
-        });
+        const choices = verbTables.get(lemma) || [verb];
+        let currentIndex = index;
+        const parse = (table, i) => table.tense + " · " + table.voice + " · " + persons[i];
+        function draw(table, switching = false) {
+            list.replaceChildren();
+            byId("wordMeaning").textContent = (dialog.dataset.mode === "passage" ? "Dictionary entry · " : "") + lemma + " · " + table.gloss;
+            byId("wordParse").textContent = parse(table, currentIndex);
+            table.forms.forEach((form, i) => {
+                const row = document.createElement("details");
+                const summary = document.createElement("summary");
+                const label = document.createElement("span");
+                const hint = document.createElement("p");
+                summary.textContent = persons[i];
+                label.lang = "grc";
+                label.textContent = form.replace("/", " / ");
+                summary.append(label);
+                if (i === currentIndex) row.className = "match";
+                hint.textContent = table.translations?.[i] || (lemma === "βούλομαι"
+                    ? ["I want", "You want (singular)", "He, she or it wants", "We want", "You want (plural)", "They want"][i]
+                    : "Subject · " + subjects[i]);
+                const meaning = lemma + " · " + (table.translations || lemma === "βούλομαι" ? hint.textContent : table.gloss);
+                summary.onclick = () => {
+                    currentIndex = i;
+                    preview(row, label.textContent, meaning, parse(table, i));
+                };
+                row.append(summary, hint);
+                list.append(row);
+                if (switching && i === currentIndex) {
+                    preview(row, label.textContent, meaning, parse(table, i));
+                }
+            });
+        }
+        picker.setAttribute("aria-label", "Conjugation table");
+        if (choices.length > 1) {
+            for (const [i, table] of choices.entries()) picker.add(new Option(table.tense + " · " + table.voice, i));
+            picker.hidden = false;
+            picker.selectedIndex = choices.findIndex(table => table.tense === verb.tense && table.voice === verb.voice);
+            picker.onchange = () => draw(choices[picker.selectedIndex], true);
+        }
+        draw(verb);
     }
 
     // Passage forms outside the six finite present indicative forms.
@@ -484,6 +520,8 @@
         previewing = false;
         const entries = lookup.get(exact(word)) || forms.get(k) || [];
         picker.hidden = credit.hidden = true;
+        picker.setAttribute("aria-label", "Declension table");
+        picker.onchange = null;
         picker.replaceChildren();
         const list = byId("caseList");
         list.replaceChildren();
@@ -518,7 +556,14 @@
         // Preserve case analyses for ambiguous forms such as μάχῃ.
         const verb = verbForms.get(exact(word));
         if (verb && !entries.length) {
-            caseNote("This verb form marks person and number instead of case.");
+            const tokens = [...strip.querySelectorAll("button")];
+            const previousWord = tokens[tokens.indexOf(button) - 1]?.textContent;
+            if (dialog.dataset.mode === "passage" && verb.lemma === "κελεύω" &&
+                previousWord && exact(previousWord) === "χαίρειν") {
+                caseNote("Literally ‘he bade [them] rejoice’; χαίρειν κελεύω is an idiom meaning to greet or bid farewell. Here he bids farewell. The finite verb is conjugated for person and number.", "In this sentence");
+            } else {
+                caseNote("This verb form marks person and number instead of case.");
+            }
             return renderVerb(verb, list);
         }
         if (dialog.dataset.mode === "passage" && !entries.length && passageInfinitives.has(exact(word))) {
